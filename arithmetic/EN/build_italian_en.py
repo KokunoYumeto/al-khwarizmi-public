@@ -104,7 +104,7 @@ the heading of the text, the folio marks of the manuscript in the margin and six
 repository transcribes it (\texttt{../anchors.tsv}), with its English; the Latin he quotes stands in italics with an
 English rendering in parentheses. The Latin text of the treatise is not translated here: J. N. Crossley and A. S.
 Henry translated the Cambridge manuscript into English («Thus Spake al-Khwārizmī», \textit{Historia Mathematica} 17,
-1990). AI-translated (Claude), 2026; no person has proofread it. Dedicated to the public domain (CC0 1.0).}
+1990). AI-translated (Claude Opus 5.5 at effort max), 2026; no person has proofread it. Dedicated to the public domain (CC0 1.0).}
 \medskip
 """ + "\n".join(body) + "\n\\end{document}\n"
     (HERE / "italian_en.tex").write_text(doc, encoding="utf-8", newline="\n")

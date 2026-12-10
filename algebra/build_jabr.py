@@ -250,7 +250,7 @@ def front(n_text, n_frames):
         r"not reproduced. The edition corrects what its editors judged obvious copying errors of the manuscript "
         r"without marking them (preface, frame 012); this transcription follows the edition as printed.",
         r"\par\smallskip\noindent al-Khwārizmī’s text is in the public domain, and this transcription is dedicated "
-        r"to the public domain (CC0 1.0). It is AI-integrated work (Claude); no person has proofread it. "
+        r"to the public domain (CC0 1.0). It was made by AI, by Claude Opus 5.5 (Anthropic) at effort max; no person has proofread it. "
         rf"This file holds {n_text} lines from {n_frames} frames.\par\clearpage"])
 
 

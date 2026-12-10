@@ -177,7 +177,7 @@ def inline(s, notes=None, tn=None):
 
 PREAMBLE = r"""\documentclass[11pt]{article}
 \usepackage[a4paper,left=28mm,right=32mm,top=25mm,bottom=25mm,marginparwidth=18mm,marginparsep=4mm]{geometry}
-\usepackage{fontspec,amsmath,amssymb,xcolor,needspace,array,booktabs}
+\usepackage{fontspec,amsmath,amssymb,xcolor,needspace,array,booktabs,graphicx}
 \usepackage{manyfoot,perpage}
 \usepackage[unicode,hidelinks]{hyperref}
 \usepackage{polyglossia}
@@ -196,6 +196,8 @@ PREAMBLE = r"""\documentclass[11pt]{article}
 \hypersetup{pdftitle={H. Suter, the German matter of his edition of al-Khwarizmi's astronomical tables: an English translation},pdfauthor={H. Suter}}
 \setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}
 \tracinglostchars=2
+\newsavebox{\TabBox}
+\newcommand{\FitTable}[1]{\sbox{\TabBox}{#1}\ifdim\wd\TabBox>\linewidth\resizebox{\linewidth}{!}{\usebox{\TabBox}}\else\usebox{\TabBox}\fi}
 \newcommand{\Pg}[1]{\marginpar{\footnotesize\color{gray}#1}}
 \newcommand{\Entry}[1]{\par{\parskip=0.2em\relax\noindent\hangindent=1.5em\hangafter=1 #1\par}}
 \newcommand{\PartHead}[2]{\clearpage\pdfbookmark[0]{#1}{part-#2}{\centering\LARGE #1\par}\bigskip}
@@ -225,7 +227,7 @@ def front(done):
         r"which keep Suter's transcription. Suter's footnotes are numbered; the notes of the translator are lettered: they record a "
         r"misprint set right, with the reading of the print, a slip in Suter's reckoning, checked against his "
         r"numbers, and the figures of the print, which are not reproduced. The pages of Suter's book are given in the margin.",
-        r"\par\smallskip\noindent " + done + ". It is AI-translated (Claude), 2026; no person has proofread it. "
+        r"\par\smallskip\noindent " + done + ". It is AI-translated (Claude Opus 5.5 at effort max), 2026; no person has proofread it. "
         r"Suter's work is in the public domain; the translation is dedicated to the public domain (CC0 1.0).",
         r"\par\clearpage"])
 
@@ -240,7 +242,7 @@ def table_tex(b, notes, tn):
     n = max(sum(span(c)[0] for c in r) for r in rows)
     spec = b.get("spec") or "l" * n
     size = b.get("size") or "small"
-    out, texts, ttexts = [r"\begin{center}" + "\\" + size + r"\begin{tabular}{" + spec + "}"], [], []
+    out, texts, ttexts = [r"\begin{center}" + "\\" + size + r"\FitTable{\begin{tabular}{" + spec + "}"], [], []
 
     def cell(c):
         parts = []
@@ -266,10 +268,13 @@ def table_tex(b, notes, tn):
         head = r.startswith("! ")
         cells = [span(c) for c in re.split(r"\s*\|\s*", r[2:] if head else r)]
         cells += [(1, "")] * (n - sum(k for k, _ in cells))
-        cells = [lines(c, head) if k == 1 else r"\multicolumn{" + str(k) + "}{c}{" + lines(c, head) + "}"
+        # a cell that spans columns and holds a sentence is a paragraph of 0.9\linewidth, so that it does not
+        # widen the table beyond the line
+        cells = [lines(c, head) if k == 1 else r"\multicolumn{" + str(k) + "}{" +
+                 (r"p{0.9\linewidth}" if max(len(p) for p in c.split(" // ")) > 80 else "c") + "}{" + lines(c, head) + "}"
                  for k, c in cells]
         out.append(" & ".join(cells) + r" \\")
-    out.append(r"\end{tabular}\end{center}")
+    out.append(r"\end{tabular}}\end{center}")
     if texts:
         out.append(r"\addtocounter{footnote}{-" + str(len(texts)) + "}" + "".join(
             r"\stepcounter{footnote}\footnotetext{" + t + "}" for t in texts))

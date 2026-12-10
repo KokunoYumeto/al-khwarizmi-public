@@ -65,6 +65,8 @@ The audit was run by the same AI that made the transcriptions. It replays and ch
 
 The commits named here are commits of the project's working repository; [KokunoYumeto/al-khwarizmi-public](https://github.com/KokunoYumeto/al-khwarizmi-public) holds a snapshot of the same files.
 
+On 10 December 2026 the credit lines of the builders, the TeX and the PDFs of the five lanes and of the four English translations were changed to name the AI model with its setting (Claude Opus 5.5 at effort max), and the layout was changed so that no table runs out into the margin: the tables of the Zīj that are wider than the line, and the wide tables of the English translation of Suter, are scaled down to the line, and a cell of the English Suter that spans columns and holds a sentence is set as a paragraph; the arithmetic, the calendar and the Zīj have more stretch for the lines of their critical notes. The builder of the Zīj was run with its check of the source images taken out: it wrote the same files as before, apart from the layout. The PDFs of the five lanes were compiled again from their TeX with the settings of each `make_pdf.py`. The receipt records the files as they were on 22 October 2026.
+
 ## Files
 
 | File | Content |
@@ -76,4 +78,4 @@ The commits named here are commits of the project's working repository; [KokunoY
 | `INTEGRATION_CHECKPOINT.json` | the checkpoint of the integration |
 | `AUDIT_RECEIPT.json` | the receipt of the cold audit |
 
-AI-integrated work (Claude), 2026. Dedicated to the public domain (CC0 1.0).
+Made by AI (Claude Opus 5.5 at effort max), 2026. Dedicated to the public domain (CC0 1.0).

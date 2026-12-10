@@ -14,4 +14,4 @@ Read [italian_en.pdf](italian_en.pdf) (3 pages): each line as transcribed, besid
 ## Credits
 
 - Baldassarre Boncompagni: the edition (1857), in the public domain.
-- The English: AI-translated (Claude), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).
+- The English: AI-translated (Claude Opus 5.5 at effort max), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).

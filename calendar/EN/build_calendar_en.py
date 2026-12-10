@@ -144,7 +144,7 @@ translator's notes are lettered. They record where the translation follows a cor
 evidence; where the print's figure is kept and the computation gives another; and the readings that stay unresolved.
 The corrections rest on the critical notes of the transcription (\texttt{../critical\_findings.tsv}), which check the
 figures by the arithmetic of the calendar and by F. de Blois's account of the manuscript. Words in square brackets are
-supplied. AI-translated (Claude), 2026; no person has proofread it. Dedicated to the public domain (CC0 1.0).}
+supplied. AI-translated (Claude Opus 5.5 at effort max), 2026; no person has proofread it. Dedicated to the public domain (CC0 1.0).}
 \bigskip
 
 """

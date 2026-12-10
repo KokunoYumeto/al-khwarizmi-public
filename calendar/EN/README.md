@@ -23,4 +23,4 @@ Read [calendar_en.pdf](calendar_en.pdf) (7 pages).
 ## Credits
 
 - Muḥammad ibn Mūsā al-Khwārizmī: the treatise (9th century). The Hyderabad edition (Dāʾirat al-Maʿārif al-ʿUthmāniyya, 1947) names no editor; its text is in the public domain.
-- The translation: AI-translated (Claude), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).
+- The translation: AI-translated (Claude Opus 5.5 at effort max), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).

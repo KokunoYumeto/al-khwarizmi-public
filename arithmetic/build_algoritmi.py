@@ -158,6 +158,7 @@ def parse(path):
 PREAMBLE = r"""\documentclass[11pt]{article}
 \usepackage[a4paper,left=26mm,right=34mm,top=22mm,bottom=22mm]{geometry}
 \usepackage{fontspec,needspace,xcolor}
+\setlength{\emergencystretch}{3em}
 \usepackage[unicode,hidelinks]{hyperref}
 \usepackage{polyglossia}
 \setmainlanguage{english}
@@ -209,7 +210,7 @@ def front(n_text, n_notes, n_frames):
         r"the page records, not reproduced. Where the print is in error, the transcription keeps it; the critical "
         r"notes at the end, which are not part of the transcription, propose the correction.",
         r"\par\smallskip\noindent The Latin text and the edition are in the public domain, and this transcription is "
-        r"dedicated to the public domain (CC0 1.0). It is AI-integrated work (Claude); no person has proofread it. "
+        r"dedicated to the public domain (CC0 1.0). It was made by AI, by Claude Opus 5.5 (Anthropic) at effort max; no person has proofread it. "
         rf"This file holds {n_text} lines of the text and {n_notes} lines of the footnotes from {n_frames} frames."
         r"\par\clearpage"])
 

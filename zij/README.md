@@ -13,7 +13,7 @@ The Arabic *Zīj al-Sindhind* of al-Khwārizmī is lost. Suter's book edits a de
 - [tafeln_1914_latin.pdf](tafeln_1914_latin.pdf): the Latin text and tables of the recension, with the editor's apparatus (pp. 1–31 and 109–231). The text, pp. 1–31, and the tables, pp. 109–231 (Tab. 1–116), are complete.
 - [tafeln_1914_suter.pdf](tafeln_1914_suter.pdf): Suter's German matter (title, contents, foreword, introduction, commentary, corrections, glossary, index) and the pages without text.
 
-Suter's German matter is translated into English, line by line, in [EN/](EN/) ([EN/suter_en.pdf](EN/suter_en.pdf)): AI-translated (Claude), 2026, not proofread by a person.
+Suter's German matter is translated into English, line by line, in [EN/](EN/) ([EN/suter_en.pdf](EN/suter_en.pdf)): AI-translated (Claude Opus 5.5 at effort max), 2026, not proofread by a person.
 
 The two layers are kept apart and never merged into one reader.
 
@@ -45,4 +45,4 @@ The 296 JP2 images are those of the Internet Archive item b24872489; the invento
 
 ## Licence
 
-The Latin text and Suter's edition are in the public domain. The transcription, records and scripts are AI-integrated work (Claude) and are dedicated to the public domain (CC0 1.0); no person has proofread them.
+The Latin text and Suter's edition are in the public domain. The transcription, records and scripts were made by AI (Claude Opus 5.5 at effort max) and are dedicated to the public domain (CC0 1.0); no person has proofread them.

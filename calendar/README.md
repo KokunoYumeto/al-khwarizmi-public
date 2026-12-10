@@ -21,7 +21,7 @@ Muḥammad ibn Mūsā al-Khwārizmī's treatise on the Jewish calendar, as print
 - **The running heads, the page numbers, the catchwords** (on pp. 2, 4, 6 and 8) and the foot marks «(١)» of pp. 4 and 9, which no mark in the text refers to: recorded in the page records, not transcribed as lines.
 - **Copy matter**: a number written in ink on the title page of the treatise (PDF 2), and the stamp «To: www.al-mostafa.com» at the foot of the last page of the treatise (PDF 10), added to this digital copy (`copy_provenance.tsv`).
 - **The manuscript.** The treatise survives in one manuscript, copied in Mosul in 632 H (1234) and now in the Khuda Bakhsh Library at Patna; it was not available here. This transcription is of the printed edition, not of the manuscript.
-- **Translation**: an English translation of every line is in [EN/](EN/) ([EN/calendar_en.pdf](EN/calendar_en.pdf); AI-translated, Claude); its build checks it line by line against `anchors.tsv`.
+- **Translation**: an English translation of every line is in [EN/](EN/) ([EN/calendar_en.pdf](EN/calendar_en.pdf); AI-translated, Claude Opus 5.5 at effort max); its build checks it line by line against `anchors.tsv`.
 
 ## The critical notes
 
@@ -68,4 +68,4 @@ Seven readings remain unresolved (`unresolved_readings.tsv`): «والصاحة»
 - The Dāʾirat al-Maʿārif al-ʿUthmāniyya, Hyderabad: the edition (1947/1948); no editor is named.
 - Arabic Wikisource: the scan of the collection; the scan bears the stamp of al-mostafa.com.
 - François de Blois, "Some early Islamic and Christian sources regarding the Jewish calendar (9th to 11th centuries)", in Sacha Stern and Charles Burnett (eds), *Time, Astronomy, and Calendars in the Jewish Tradition* (Leiden: Brill, 2014), pp. 65–78: consulted for the critical notes.
-- Transcription, records and scripts: AI-integrated work (Claude), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).
+- Transcription, records and scripts: made by AI (Claude Opus 5.5 at effort max), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).

@@ -11,7 +11,7 @@ The Arabic arithmetic of al-Khwārizmī is lost. This Latin text is a witness of
 ## Read
 
 - [algoritmi_1857.pdf](algoritmi_1857.pdf): the transcription, frame by frame.
-- [EN/italian_en.pdf](EN/italian_en.pdf): Boncompagni's Italian (the title page, the heading, the folio marks in the margin and the six footnotes) in English, AI-translated (Claude). The Latin text is translated into English by J. N. Crossley and A. S. Henry (*Historia Mathematica* 17, 1990).
+- [EN/italian_en.pdf](EN/italian_en.pdf): Boncompagni's Italian (the title page, the heading, the folio marks in the margin and the six footnotes) in English, AI-translated (Claude Opus 5.5 at effort max). The Latin text is translated into English by J. N. Crossley and A. S. Henry (*Historia Mathematica* 17, 1990).
 
 ## What is reproduced
 
@@ -39,4 +39,4 @@ The 30 frames are the BSB/MDZ images of bsb10525392 (IIIF manifest and inventory
 
 ## Licence
 
-The Latin text and Boncompagni's edition are in the public domain. The transcription, records and scripts are AI-integrated work (Claude) and are dedicated to the public domain (CC0 1.0); no person has proofread them.
+The Latin text and Boncompagni's edition are in the public domain. The transcription, records and scripts were made by AI (Claude Opus 5.5 at effort max) and are dedicated to the public domain (CC0 1.0); no person has proofread them.

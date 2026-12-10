@@ -288,7 +288,7 @@ def front(n_text, n_frames):
         r"reproduced. Where the print is in error, the transcription keeps it; the critical notes at the end, which "
         r"are not part of the transcription, propose the correction.",
         r"\par\smallskip\noindent al-Khwārizmī’s text is in the public domain, and this transcription is dedicated "
-        r"to the public domain (CC0 1.0). It is AI-integrated work (Claude); no person has proofread it. "
+        r"to the public domain (CC0 1.0). It was made by AI, by Claude Opus 5.5 (Anthropic) at effort max; no person has proofread it. "
         rf"This file holds {n_text} lines from {n_frames} frames.\par\clearpage"])
 
 

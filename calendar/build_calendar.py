@@ -177,6 +177,7 @@ def parse(path):
 PREAMBLE = r"""\documentclass[11pt]{article}
 \usepackage[a4paper,left=26mm,right=30mm,top=22mm,bottom=22mm]{geometry}
 \usepackage{fontspec,needspace,xcolor}
+\setlength{\emergencystretch}{3em}
 \usepackage[unicode,hidelinks]{hyperref}
 \usepackage{polyglossia}
 \setmainlanguage{english}
@@ -225,7 +226,7 @@ def front(n_text, n_pages):
         r"notes at the end, which are not part of the transcription, propose corrections where the arithmetic of the "
         r"calendar, or the text itself, shows the print to be wrong.",
         r"\par\smallskip\noindent The text is in the public domain, and this transcription is dedicated to the public "
-        r"domain (CC0 1.0). It is AI-integrated work (Claude); no person has proofread it. "
+        r"domain (CC0 1.0). It was made by AI, by Claude Opus 5.5 (Anthropic) at effort max; no person has proofread it. "
         rf"This file holds {n_text} lines from {n_pages} PDF pages.\par\clearpage"])
 
 

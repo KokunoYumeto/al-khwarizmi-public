@@ -133,4 +133,4 @@ A diplomatic transcription of the Berlin texts from the images would be a new la
 
 ## Licence
 
-The records and the script are AI-integrated work (Claude) and are dedicated to the public domain (CC0 1.0). The study's text and the images of the manuscripts are not reproduced here.
+The records and the script were made by AI (Claude Opus 5.5 at effort max) and are dedicated to the public domain (CC0 1.0). The study's text and the images of the manuscripts are not reproduced here.

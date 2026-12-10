@@ -25,4 +25,4 @@ Heinrich Suter's *Die astronomischen Tafeln des Muḥammed ibn Mūsā al-Khwāri
 
 ## Licence
 
-Suter's work is in the public domain (Suter died in 1922, Bjørnbo in 1911). The translation is AI-translated (Claude), 2026; no person has proofread it. It is dedicated to the public domain (CC0 1.0).
+Suter's work is in the public domain (Suter died in 1922, Bjørnbo in 1911). The translation is AI-translated (Claude Opus 5.5 at effort max), 2026; no person has proofread it. It is dedicated to the public domain (CC0 1.0).

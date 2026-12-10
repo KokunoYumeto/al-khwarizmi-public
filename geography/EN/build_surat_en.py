@@ -273,7 +273,7 @@ editor's corrections of it that the translation follows (his additions and corre
 stay open. The qualifier \textit{mukhayyar} (\textarabic{مخيّر}) of some colours of the mountains is left
 untranslated; its sense here is not certain.
 
-AI-translated (Claude), 2026, from the transcription in this repository; no person has proofread it.
+AI-translated (Claude Opus 5.5 at effort max), 2026, from the transcription in this repository; no person has proofread it.
 al-Khwārizmī's text is in the public domain. To the extent that any rights exist in this AI-produced translation,
 they are dedicated to the public domain under CC0 1.0. The dedication does not concern Mžik's edition or its German
 matter.}

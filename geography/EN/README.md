@@ -29,4 +29,4 @@ Read [surat_en.pdf](surat_en.pdf) (79 pages).
 
 - Muḥammad ibn Mūsā al-Khwārizmī: the *Kitāb ṣūrat al-arḍ* (9th century), in the public domain.
 - Hans von Mžik: the edition (1926), from the unique manuscript of the Bibliothèque de l'Université et Régionale in Strasbourg (Cod. 4247). His running numbers, his numbers from Suhrāb and his supplements are kept as described above. His German introduction and footnotes are not translated: they are his own writing, and he died in 1961, so they are protected in the EU until the end of 2031.
-- The translation: AI-translated (Claude), 2026. No person has proofread it. To the extent that any rights exist in this AI-produced translation, they are dedicated to the public domain under CC0 1.0; the dedication does not concern Mžik's edition or its German matter.
+- The translation: AI-translated (Claude Opus 5.5 at effort max), 2026. No person has proofread it. To the extent that any rights exist in this AI-produced translation, they are dedicated to the public domain under CC0 1.0; the dedication does not concern Mžik's edition or its German matter.

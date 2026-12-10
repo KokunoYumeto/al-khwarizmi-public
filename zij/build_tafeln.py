@@ -26,7 +26,7 @@ Page files (pages/AK07-J####.txt, one per JP2 image, #### the JP2 index 0000-029
                         next @tw (without it the columns are equal); a cell followed by empty cells takes their
                         widths too. Options before the widths: size=footnotesize|scriptsize (the type of the cells,
                         small by default) and span=F (the share of the line width the table takes, 0.98 by
-                        default; above 1 a wide table runs into the right margin)
+                        default; a table wider than that is scaled down to it, its columns in proportion)
   @cl TEXT, @cr TEXT    a line of the left or the right column of a passage printed in two columns; the left column
                         is transcribed first, then the right
   @n TEXT               a printed line of the footnotes (anchored N01, N02, ...)
@@ -296,7 +296,8 @@ def parse(path):
 PREAMBLE = r"""\documentclass[11pt]{article}
 \usepackage[a4paper,left=30mm,right=34mm,top=22mm,bottom=22mm]{geometry}
 \usepackage{amssymb}
-\usepackage{fontspec,needspace,xcolor}
+\usepackage{fontspec,needspace,xcolor,graphicx}
+\setlength{\emergencystretch}{3em}
 \usepackage[unicode,hidelinks]{hyperref}
 \usepackage{polyglossia}
 \setmainlanguage{english}
@@ -360,7 +361,7 @@ METHOD = (
     r"end, which are not part of the transcription, propose the correction.")
 LICENCE = (
     r"\par\smallskip\noindent The Latin text and Suter’s edition are in the public domain, and this transcription is "
-    r"dedicated to the public domain (CC0 1.0). It is AI-integrated work (Claude); no person has proofread it. ")
+    r"dedicated to the public domain (CC0 1.0). It was made by AI, by Claude Opus 5.5 (Anthropic) at effort max; no person has proofread it. ")
 
 
 def front(which, n_text, n_notes, n_frames):
@@ -420,8 +421,10 @@ def render(r, fid, label, tex, anchors, records_lines):
             cells = "".join(r"\parbox[t]{\dimexpr" + f"{unit * n:.4f}" + r"\linewidth-0.5em\relax}{\raggedright" + size +
                             r"\mbox{}" + latex(c) + r"}\hspace{0.5em}" for c, n in groups)
             if ln.get("tspan", 0.98) > 0.98:
-                # a table wider than the line: one unbreakable box, which runs on into the right margin
-                cells = r"\mbox{" + cells + "}"
+                # a table wider than the line: one unbreakable box, tspan \linewidth wide in every row, scaled
+                # by 0.98/tspan to the width of the other tables, so that it stays inside the line and its
+                # columns stay aligned
+                cells = r"\scalebox{" + f"{0.98 / ln['tspan']:.4f}" + r"}{\mbox{" + cells + "}}"
             tex.append(r"\EdL{" + str(k) + "}{" + aid + "}{" + cells + "}{" + marg + "}")
         else:
             macro = {"text": r"\EdL", "indent": r"\EdLp", "centre": r"\EdLc", "heading": r"\EdLh", "right": r"\EdLr",
