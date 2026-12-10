@@ -298,6 +298,27 @@ PREAMBLE = r"""\documentclass[11pt]{article}
 \usepackage{amssymb}
 \usepackage{fontspec,needspace,xcolor,graphicx}
 \setlength{\emergencystretch}{3em}
+% a cell of a table row: a \parbox of the column's width, its text ragged right. \mbox{} gives an empty cell its
+% width; \nobreak\hspace{0pt} after it lets TeX hyphenate the first word (TeX never hyphenates a word that
+% follows a box) without a line break before that word, and
+% \nobreak before a superscript lets it hyphenate the word before the superscript (TeX never hyphenates a word that is
+% followed by a formula, and \textsuperscript is one). The cell is first set in a scratch box to measure its widest
+% line; where that line runs past the cell by more than 2pt (less stays within the 0.5em kept clear at the cell's
+% right), the cell is set one size smaller, and two sizes smaller where one is not enough.
+\newlength{\CellMax}
+\newsavebox{\CellBox}
+\newcommand{\CellSupNB}{\nobreak\CellSup}
+\AtBeginDocument{\let\CellSup\textsuperscript}
+\newcommand{\CellDown}[1]{\ifx#1\normalsize\let\CellSize\small\else\ifx#1\small\let\CellSize\footnotesize\else%
+\ifx#1\footnotesize\let\CellSize\scriptsize\else\ifx#1\scriptsize\let\CellSize\tiny\fi\fi\fi\fi}
+\newcommand{\CellMeasure}[3]{\setbox\CellBox=\vbox{\hsize=#1\relax\linewidth=\hsize\parindent=0pt\leftskip=0pt%
+\everypar{}\let\textsuperscript\CellSupNB\raggedright#2\hbadness=10000\hfuzz=\maxdimen\mbox{}\nobreak\hspace{0pt}#3\par%
+\global\CellMax=0pt\loop\setbox0=\lastbox\ifhbox0 \setbox2=\hbox{\unhcopy0}\ifdim\wd2>\CellMax%
+\global\CellMax=\wd2\fi\unskip\unpenalty\unskip\repeat}}
+\newcommand{\Cell}[3]{\let\CellSize#2\CellMeasure{#1}{\CellSize}{#3}%
+\ifdim\CellMax>\dimexpr#1+2pt\relax\CellDown\CellSize\CellMeasure{#1}{\CellSize}{#3}%
+\ifdim\CellMax>\dimexpr#1+2pt\relax\CellDown\CellSize\fi\fi%
+\parbox[t]{#1}{\let\textsuperscript\CellSupNB\raggedright\CellSize\mbox{}\nobreak\hspace{0pt}#3}}
 \usepackage[unicode,hidelinks]{hyperref}
 \usepackage{polyglossia}
 \setmainlanguage{english}
@@ -415,11 +436,12 @@ def render(r, fid, label, tex, anchors, records_lines):
                 else:
                     groups[-1][1] += wi
             unit = ln.get("tspan", 0.98) / sum(w)
-            # \mbox{} makes an empty cell a line of the full width (an empty \parbox would have no width); each cell
-            # keeps 0.5em clear at its right, so that the text of a full cell does not run into the next one
+            # \Cell (in the preamble) sets the cell as a \parbox of its width, one or two sizes smaller where a word
+            # would still run more than 2pt out of it; each cell keeps 0.5em clear at its right, so that the text of a
+            # full cell does not run into the next one
             size = "\\" + ln.get("tsize", "small")
-            cells = "".join(r"\parbox[t]{\dimexpr" + f"{unit * n:.4f}" + r"\linewidth-0.5em\relax}{\raggedright" + size +
-                            r"\mbox{}" + latex(c) + r"}\hspace{0.5em}" for c, n in groups)
+            cells = "".join(r"\Cell{\dimexpr" + f"{unit * n:.4f}" + r"\linewidth-0.5em\relax}{" + size + "}{" +
+                            latex(c) + r"}\hspace{0.5em}" for c, n in groups)
             if ln.get("tspan", 0.98) > 0.98:
                 # a table wider than the line: one unbreakable box, tspan \linewidth wide in every row, scaled
                 # by 0.98/tspan to the width of the other tables, so that it stays inside the line and its
