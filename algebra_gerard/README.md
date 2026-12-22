@@ -29,4 +29,4 @@ Gerard of Cremona (d. 1187) translated al-Khwārizmī's *Kitāb al-jabr wa-l-muq
 
 ## Credits and licence
 
-al-Khwārizmī (fl. c. 820), Gerard of Cremona (d. 1187) and Guillaume Libri (1803–1869): the text, in the public domain. The transcription, the English translation, the notes and the drawings were made by AI (Claude Opus 5.6 at effort max, December 2026), under the coordination of Floris Alderliefste; no person has proofread them. They are dedicated to the public domain (CC0 1.0).
+al-Khwārizmī (fl. c. 820), Gerard of Cremona (d. 1187) and Guillaume Libri (1803–1869): the text, in the public domain. The transcription, the English translation, the notes and the drawings were made by AI (Claude Opus 5.6 at effort max, December 2026), under the coordination of Floris Alderliefste. They are dedicated to the public domain (CC0 1.0).

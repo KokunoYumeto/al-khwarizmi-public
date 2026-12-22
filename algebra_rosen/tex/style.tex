@@ -39,11 +39,11 @@
 \newcommand{\WorkKey}{}\newcommand{\WorkName}{}\newcommand{\WorkLangs}{}\newcommand{\Here}{en}\newcommand{\Other}{en}
 \def\L@ar{Arabic}\def\L@la{Latin}\def\L@en{English}\def\L@de{German}\def\L@it{Italian}
 \newcommand{\LangName}[1]{\csname L@#1\endcsname}
-\newcommand{\OpenWork}[3]{\renewcommand{\OtherKey}{\Cur\PgMarks}\renewcommand{\WorkKey}{#1}\renewcommand{\WorkName}{#2}\renewcommand{\WorkLangs}{#3}}
+\newcommand{\OpenWork}[3]{\clearpage\renewcommand{\OtherKey}{\Cur\PgMarks}\renewcommand{\WorkKey}{#1}\renewcommand{\WorkName}{#2}\renewcommand{\WorkLangs}{#3}}
 \newcommand{\Enter}[2]{\clearpage\renewcommand{\Here}{#1}\renewcommand{\Other}{#2}\setcounter{footnote}{0}\marks\UnMarks{}}
 \newcommand{\Cur}[1]{\ifFirstPage\firstmarks#1\else\topmarks#1\fi}
 \newcommand{\HeadLine}[2]{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\Go{cover}{\bfseries al-Khwārizmī}\quad #1\hfil #2}\kern4pt\Rule}}
-\newcommand{\OtherLinks}[1]{\@for\LC:=\WorkLangs\do{\ifx\LC\Here\else\quad\edef\@tempa{\WorkKey-\LC-#1}\Go{\@tempa}{\LangName{\LC}}\fi}}
+\newcommand{\OtherLinks}[1]{\@for\LC:=\WorkLangs\do{\ifx\LC\Here\else\edef\@tempa{\WorkKey-\LC-#1}\zref@ifrefundefined{\@tempa}{}{\quad\Go{\@tempa}{\LangName{\LC}}}\fi}}
 \newcommand{\UnitWord}{\if\relax\detokenize\expandafter{\firstmarks\UnMarks}\relax\else\enspace\textcolor{Hairline}{/}\enspace\firstmarks\UnMarks\fi}
 \def\ps@text{\def\@oddhead{\HeadLine{\WorkName\enspace\textcolor{Hairline}{/}\enspace\LangName{\Here}\UnitWord}{\GoContents\quad\textcolor{Hairline}{\textbar}\enspace p.~\Cur\PgMarks\OtherLinks{\OtherKey}}}\let\@evenhead\@oddhead\def\@oddfoot{\Foot}\let\@evenfoot\@oddfoot}
 \def\ps@textfirst{\ps@text\def\@oddhead{\HeadLine{\WorkName\enspace\textcolor{Hairline}{/}\enspace\LangName{\Here}}{\GoContents}}}
@@ -51,12 +51,12 @@
 \newcommand{\GuideLinks}{}
 \newcommand{\GoContents}{\zref@ifrefundefined{contents-\WorkKey}{\Go{contents}{Contents}}{\Go{contents-\WorkKey}{Contents}}}
 \newcommand{\Foot}{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}
-\long\def\@makefntext#1{\noindent\hangindent=1.7em\hangafter=1 \hb@xt@1.7em{\hss\@makefnmark\kern.35em}#1}
+\long\def\@makefntext#1{\lineskiplimit=1.2pt\lineskip=2pt\noindent\hangindent=1.7em\hangafter=1 \hb@xt@1.7em{\hss\@makefnmark\kern.35em}#1}
 \makeatother
 % ---- the margins: the pages of the print, at the height of the line
 \newcommand{\SideR}[1]{\vbox to 0pt{\vss\hbox to\hsize{\hfil\rlap{\hskip 4.5mm\normalfont\sffamily\footnotesize #1}}\kern\dp\strutbox}}
 \newcommand{\SideL}[1]{\vbox to 0pt{\vss\hbox to\hsize{\llap{\normalfont\sffamily\footnotesize #1\hskip 4.5mm}\hfil}\kern\dp\strutbox}}
-\newcommand{\Pg}[1]{\leavevmode\strut\AtKey{\WorkKey-\Here-#1}\marks\PgMarks{#1}\vadjust{\SideR{\Go{\WorkKey-\Other-#1}{#1}}}}
+\newcommand{\Pg}[1]{\leavevmode\strut\AtKey{\WorkKey-\Here-#1}\marks\PgMarks{#1}\vadjust{\SideR{\GoX{\WorkKey-\Other-#1}{#1}}}}
 \newcommand{\PgHid}[1]{\AtKey{\WorkKey-\Here-#1}\marks\PgMarks{#1}}
 % ---- headings, paragraphs, notes
 \newcommand{\BkPre}{}
