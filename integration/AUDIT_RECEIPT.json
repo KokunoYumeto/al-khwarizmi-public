@@ -1,12 +1,12 @@
 {
  "audit": "AK-I01 cold audit (new root; no patching)",
- "audited_head": "0f01207bd3747ea2626be7f1f1b2a433fe3dd1eb",
- "root_folder": "akh_cold_audit2",
- "started_utc": "2026-10-22T13:41:28Z",
- "finished_utc": "2026-10-22T13:42:57Z",
+ "audited_head": "ebb0a0b6d2815abb4f0ba3c7ac4bc84c90574cb7",
+ "root_folder": "fresh",
+ "started_utc": "2026-12-22T04:14:56Z",
+ "finished_utc": "2026-12-22T04:16:28Z",
  "environment": {
   "python": "3.13.9",
-  "platform": "Windows-11-10.0.26200-SP0",
+  "platform": "Windows-11-10.0.26300-SP0",
   "xelatex": "MiKTeX-XeTeX 4.18 (MiKTeX 26.5)",
   "pymupdf": "1.27.2.3"
  },
@@ -16,7 +16,7 @@
    "step": "clean clone",
    "result": "PASS",
    "detail": {
-    "head": "0f01207bd3747ea2626be7f1f1b2a433fe3dd1eb",
+    "head": "ebb0a0b6d2815abb4f0ba3c7ac4bc84c90574cb7",
     "status": "clean"
    }
   },
@@ -73,7 +73,7 @@
     "missing_characters": [
      0
     ],
-    "builder": "30 frames (1-30), 768 lines (732 of the text, 20 of the notes), 149 observations, 28 copy records, 22 critical notes"
+    "builder": "30 frames (1-30), 768 lines (732 of the text, 20 of the notes), 149 observations, 28 copy records, 53 critical notes"
    }
   },
   {
@@ -143,8 +143,8 @@
    "step": "render arithmetic/algoritmi_1857.pdf",
    "result": "PASS",
    "detail": {
-    "pages": 23,
-    "fonts": 3,
+    "pages": 28,
+    "fonts": 4,
     "unembedded": []
    }
   },
