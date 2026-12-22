@@ -1,0 +1,66 @@
+@unit T02
+@h 0039L13..0039L13
+Chapter 6. On the division of the circles.
+@p 0039L14..0039L18
+It follows that we should first say something, for the present purpose, of the circles of the planets. The circle (*rota*), which the Arabs call *felek*, is divided into 12 signs, the sign into 30 degrees, the degree into 60 *dakaicae*, which some call parts, the *dakaica* into 60 seconds, the second into 60 thirds, and in this way the size of the circle goes down as far as you like, even without end.
+@h 0039L19..0039L19
+Chapter 7.[^n]
+@n The manuscripts give two versions of this chapter, which Suter prints side by side: here first that of Chartres and Paris, then that of Oxford.
+@p 0039L20..0039L29 + 0040L01..0040L27
+**On the elwacat, that is, the mean of the planets, first for the land of Arin, then for the noon of any region.**[^n] For any moment, then, you will enter the table of the *elwacat* of any planet, first with the collected years, then with the single years, then with the months and days and hours and moments that have all already passed. Of what you find there you will reduce the smaller to their wholes, [p. 8] beginning from the last, the seconds. If from this reduction 12 signs have grown up, throw them away, and if any sign is left, note it below. Otherwise you will write in place of those 12 the figure of zero (*cifra*), τ. In the same way for the others. All that remains, noted below, will be the *elwacat* of that planet for the noon of the land of Arin, for which this method is made. Then subtract the longitude of your place from the longitude of the land of Arin, which is 90 degrees, and for the rest count an hour for every 15 degrees. What does not reach 15 multiply by four, and the product will be the number of moments. With these hours too, and likewise with these moments, you will enter the table of the *elwacat*. What you find there and here add to the *elwacat* that was for Arin, if your place is to the west; but if to the east, subtract it. So the mean position of any planet for the noon of your place will be weighed out.
+@n Arabic *al-wasaṭ*, “the mean”: the mean motion or the mean place of a planet (Suter, p. 41).
+@p 0039L30..0039L39 + 0040L28..0040L65
+**On finding the elwazat, that is, the mean of the planets.** Now it must be shown in what way the mean of any planet can be found. Enter then, for any time, the table of the mean with the number of collected years, then with the number of single years that have passed, I mean not counting the present one, and in the same way with the months and days and hours and parts, and take what is joined to them, first giving signs to signs, degrees to degrees, minutes to minutes and seconds to seconds, then reducing seconds to minutes, minutes to degrees, degrees to signs. What remains from these reductions will be put down. Thus if there are 70 seconds, 10 will remain; if 70 minutes, likewise 10; if 40 degrees, 10 rightly are left. But if from this reduction 12 signs have grown up, we shall neglect them. For what is left will be the mean of the planet that we are seeking, for the noon of the present day and of the land of Arin, for which this method is made. But if we are removed from it in longitude (?), the distance between our place and the land of Arin must be noted. When it has been weighed by how many degrees, or minutes too, our place is distant from Arin, an hour is to be given for each 15 degrees. What does not reach 15 is multiplied by four, and these are the moments of hours. The hours gathered from all these are to be held as lying between our noon and the noon of the land of Arin. And it must be known that, if the present place is to the east, as much as belongs to these hours is to be subtracted from the mean of the planets for the noon of the land of Arin; but if to the west, it is to be added. So the position of the planets for the noon of our place has been weighed out.
+@p 0041L01..0041L05
+[p. 9] [Note that the longitude of a clime is reckoned from the eastern or western *elmuchre* to the place, but the latitude from Arin to the place, equidistantly (?). *Elkuscus* shows the longitude (?).][^n]
+@n *Elmuchre* is the eastern or the western end of the inhabited half of the earth, *elkuscus* probably the arc (Suter's glossary). The passage stands in the margin of the Oxford manuscript.
+@p 0041L06..0041L13
+Note also that according to the Chaldeans[^n] 4 thousand paces of a camel make a mile, and that 33 miles and a third, that is, *thuld*, on the earth make half a degree in the sky, so that the whole circle of the earth contains 24 thousand miles. The reason (?): if one goes from any region straight to the south, then, when 66 miles and two thirds have been passed, a star noted in the former region will be seen to be one degree higher at the same moment of the hour. This being so, a degree and a half require 100 miles, fifteen degrees therefore a thousand, a sign therefore 2 thousand, and so twelve signs 24 thousand.
+@n By *Caldei* the Arabs are most probably meant (Suter, p. 43).
+@h 0041L14..0041L14
+Chapter 8. On finding the place of the sun.
+@p 0041L15..0041L20
+The place of the sun is to be sought as follows. First its *elwacat*, that is, the mean, is to be found for any hour. Then from the mean found the *elaug*, that is, the apogee (*sublimatio*) of the sun, is to be subtracted, that is, two signs, 17 degrees, 55 minutes; and what remains will be called the *elheza*, that is, the argument.[^n] With the number of this argument enter the *tadil*, that is, the equation (*examinatio*). What is joined there to this number is to be noted in the mind as well as in writing.
+@n *Al-khāṣṣa*, the motion proper to the planet: the anomaly, which the translator calls *argumentum* (Suter, p. 46).
+@p 0041L21..0041L23
+Then, if the argument is greater than six signs, the *tadil* is to be added to the *elwacat*; if less, it is to be subtracted from it. When this is done, the sign of the sun, and the degree, the minute and the second, will be found for you.
+@p 0041L24..0041L25 + 0042L01..0042L04
+From this give out, beginning with the first degree of Aries, a sign to each sign, a degree to the degree, a minute to the minute, and a second to the second. But if minutes [p. 10] are left over from the argument, one must enter again, adding one degree to the former degrees, and whatever has grown or lessened from this is to be given to those parts out of the equation itself.[^n] If there are fewer than 30 seconds, they will be neglected; if more than 30, they will be brought up to their whole.
+@n The rule is that of proportional parts; the wording of the Latin is corrupt here (Suter, p. 44).
+@p 0042L05..0042L07
+What comes out at the end of this division is the place that you seek. Know also that, if the argument is six signs, and zero follows in the degrees, that is, none, the *elwacat* itself shows the place that you want.
+@h 0042L08..0042L08
+Chapter 9. On finding the place of the moon.
+@p 0042L09..0042L14
+The place of the moon will be found as follows. For any hour enter the *elwacat* of the moon, and likewise its argument. Then enter the equation with the argument, and take what is joined to it. Then the parts are to be reduced to their wholes, as was said above. What belongs to the *elheca* out of the *tadil* is to be considered. If the *elheca* is greater than six signs, the *tadil* is to be added to the *elwacat*; if less, it is to be taken from it.
+@h 0042L15..0042L15
+Chapter 10. On finding the place of Saturn, Jupiter and Mars.
+@p 0042L16..0042L21 + 0043L01..0043L04
+The places of Saturn, Jupiter and Mars are to be sought as follows. First the *elwacat* of each of them, and also of the sun, is to be found. Then the *elwacat* of the planet itself is to be taken from the *elwacat* of the sun, and what remains is to be called the *elheca*. With this argument one must enter the equation of the defined apogee, if the *elheca* is less than six signs. But if it is greater, enter both the defined apogee and the *tadil* of the argument, and join this apogee [p. 11] with the equation of the argument; and the whole is to be named the equated apogee (*sublimatio examinata*).[^n] Then this equated apogee is to be taken from the *elwacat* of the planet, and what remains will be called the centre (*centrum*).
+@n Tables 27–56 have a column with this heading: the apogee less half the equation of the argument (Suter, pp. 49–50).
+@p 0043L05..0043L11
+With this centre one must enter the equation of the centre. Then, if the centre is greater than six signs, its equation is to be added to the centre itself and subtracted from the argument. But if the centre is less than six signs, its equation is to be taken from the centre and added to the argument. So, increased or lessened, they will be called the equated centre (*centrum examinatum*) and the equated argument (*argumentum examinatum*). Then with this equated argument enter the equation of the argument, and keep it.
+@p 0043L12..0043L16
+If the equated argument is greater than six signs, its equation is to be taken from the centre found; if less, it is to be added to it; and what arises from this is called *elhacil* by the Chaldeans; by us it can be called the result (*obtentum*) or the last centre. To this last centre the equated apogee is to be added. The sum will show you the place of the planet.
+@p 0043L17..0043L25
+Remember also to have this most readily at hand. If to any of them, argument or centre, with whose signs and degrees alone one enters the tables of the equation of the planets, some minutes are left over, one must enter again with the same signs and degrees, one degree being added. If the first equation exceeds the second by some minutes, or on the contrary the second the first, then as much of this difference as belongs to the minutes left above is to be subtracted from the first equation or added to it. What belongs to them take as follows: as many as those minutes are, so many *eltheniae*, i.e. seconds, belong to them out of each of these minutes of difference.
+@h 0044L01..0044L01
+[p. 12] Chapter 11. On finding the places of Venus and Mercury.
+@p 0044L02..0044L04
+The places of Venus and Mercury are to be sought in the same way as those of the planets named above, except that their argument is written in the book,[^n] and that they and the sun have one and the same *elwacat*.
+@n The tables of the mean motion of Venus and Mercury give the argument, not the mean place (Suter, p. 54).
+@h 0044L05..0044L05
+Chapter 12. On finding the place of the Dragon.
+@p 0044L06..0044L08
+The place of the Dragon is to be had as follows: its *elwacat* is noted and taken from 12 signs. What remains you will write down as the place of the Dragon.
+@h 0044L09..0044L09
+Chapter 13. On the station, the progression and the retrogradation of the planets.
+@p 0044L10..0044L18
+It must also be known at what hours the planets are progressive, at what hours retrograde and at what hours stationary, in this way. With the number of the equated centre of any of the five planets enter the table of the first station, and note what is joined to it. Then this first station is taken from 12 signs. What remains will be called *elmukaam eltheni*, that is, the second station. Then take the equated argument of the planet itself. If it is equal to either of the stations, the planet is stationary there. If it is between the two, that is, greater than the first and less than the second, the planet is retrograde. Otherwise it may be known without doubt to go directly forward.
+@h 0044L19..0044L19
+Chapter 14. On the interval of time, according to the stations just described.
+@p 0044L20..0044L24 + 0045L01..0045L04
+If you want to know for how long they have been retrograde, when any planet is retrograde, the first station and the argument found are to be taken, and also the argument that is proper to this inquiry;[^n] from it one infers in how much time the planet passes through that by which the equated argument exceeds the first station; for so long, we shall say, [p. 13] it has been retrograde. How much time there is until it becomes direct, have as follows. Consider by how much its equated argument is exceeded by the second station; then infer, by the argument proper to this matter, in how much time it passes through that. So what you seek will be found.
+@n Suter (p. 56) takes *argumentum* here for “procedure”: the difference is divided by the daily motion of the argument of the planet.
+@p 0045L05..0045L13
+But if you want to know of a progressive planet how much time has passed from its becoming direct until now, consider by how much its equated argument exceeds the second station, and in how much time it passes through that. This is what you have inquired. If it is not far from the first station, and the question is how far it is from it, consider by how much its equated argument is exceeded by the first station, and in how much time it passes through that. By this what you seek will come out. — In the present zīj the argument named above has been written down for each of the three upper planets. For Venus and Mercury only the arguments that are assigned to them in the book serve for this matter too.

@@ -1,0 +1,82 @@
+@unit T03
+@h 0045L14..0045L14
+Chapter 15. The door to the knowledge[^n] of the declination (*obliquatio*) of the sun.
+@n *Porta* translates the Arabic *bāb*, “gate” and “chapter” (Suter, p. 58).
+@p 0045L15..0045L17
+The way of finding by how much the sun has departed from the region of the equinoctial circle is this. Enter the table of its declination with the place of the sun found before; as much as is found there, so much has it moved away from the equinoctial.
+@p 0045L18..0045L27
+Counting from the beginning of Aries,[^n] if it is found within the first three signs, its *elmeil*, that is, its declination, will be ⟨gap⟩ northern and rising; if within the second three signs, northern but sinking; if it is found within the third three, or austral, ⟨gap⟩ southern and sinking; if within the remaining three, it will be southern but rising.
+@n Here too there are two versions, first that of Chartres and Paris, then that of Oxford.
+@p 0045L28..0045L36
+If it is found between the first degree of Aries and the third sign, it will be called *shemeli*, that is, on this side, and approaching; if between the third and the sixth, it will be called *shemeli* and departing; if between the sixth and the ninth, it will be called *genubi*, that is, on that side, and departing; but if between the ninth and the twelfth, it will be called right and approaching.[^n]
+@n *Shemeli* is northern, *genubi* southern; “right” (*dexter*) must also mean southern here.
+@h 0046L01..0046L01
+[p. 14] Chapter 16. On the latitude of the moon.
+@p 0046L02..0046L06
+The latitude of the moon is known as follows. When the place of the moon has been found, the *elwacat* of the Dragon is added to it; the sum is the argument, with which one enters the latitude of the moon, and takes what is found in the latitude of the moon. Know also that it is just so much from the Dragon to the place of the moon; and it will be as was said above of the sun, namely how its *elmeil* stands.
+@h 0046L07..0046L07
+Chapter 17. On the latitude of the three upper planets.
+@p 0046L08..0046L13
+The door of the latitude of the three upper planets. With the equated *elheca* of any of them enter the table of the first latitude, and put down the first latitude found there. Then the number of its Dragon is added to the place of the same planet found before, and the whole will be called the argument. With it enter the second latitude. Then the second latitude is to be divided by the first latitude. What falls to it is what you seek.
+@p 0046L14..0046L19
+For Venus and Mercury as follows. With its equated argument enter the first latitude; then the number of the Dragon of the one or the other of these planets is added to the *elwacat* of the sun and to the equated argument of the planet itself; and this whole will be the *elheca*. With it enter the second latitude. Then the second latitude is to be divided by the first latitude. What belongs to it is what you seek.
+@h 0046L20..0046L20
+Chapter 18. On the apogee (*sublimatio*) and perigee (*submissio*) of the planets.
+@p 0046L21..0046L24 + 0047L01..0047L06
+The *elaug* of the planets and their perigee are as follows. The apogee of the sun is this: two signs, 17 degrees and 55 minutes, no second; of Saturn 8 signs, 4 degrees, 55 minutes, in the rest nothing; of Jupiter 5 signs, 22 degrees, 32 minutes and nothing; of Mars [p. 15] 4 signs, 8 degrees, 24 minutes; of Venus 2 signs, 21 degrees, 15 minutes, 0 seconds; of Mercury 7 signs, 14 degrees, 54 minutes. The apogee of the moon is movable: in a day nothing among the signs, degrees nothing, 6 minutes, 40 seconds and 18 thirds and 48 fourths;[^n] in an hour nothing among the signs, among the degrees too nothing, among the minutes nothing, 16 seconds, 42 thirds and twenty-seven fourths.
+@n Rather 58 thirds, as the hourly motion requires (Suter, p. 64).
+@h 0047L07..0047L07
+Chapter 19. On the Dragons of the planets.
+@p 0047L08..0047L15
+The Dragons of the planets are these: of Saturn 3 signs, 13 degrees, 12 minutes; of Jupiter two signs, 22 degrees, 1 minute; of Mars no sign, 21 degrees, 54 minutes; the Dragon of Venus one sign, 29 degrees, 27 minutes; lastly the *eliauzehar*, that is, the Dragon, of Mercury no sign, 21 degrees, 10 minutes. The Dragon of the moon is movable: in a day no sign, no degree (sic), 3 minutes, 11 seconds, 48 thirds;[^n] in an hour no sign, no degree, and no minute, 7 seconds, fifty-seven thirds.
+@n Rather 10 seconds, as the hourly motion requires (Suter, p. 65).
+@h 0047L16..0047L16
+Chapter 20. On the daily motion of the moon.
+@p 0047L17..0047L20
+The motion of the moon in a day is no sign, 13 degrees, 10 minutes, 34 seconds, 52 thirds, 48 fourths; in an hour no sign, no degree, 32 minutes, 56 seconds, forty-seven thirds and fifty-two fourths.[^n]
+@n Rather 27 thirds and 12 fourths, as the daily motion requires (Suter, p. 65).
+@h 0047L21..0047L21
+Chapter 21. On the daily motion of the sun.
+@p 0047L22..0047L24
+The motion of the sun in a day is no sign, no degree, fifty-nine minutes, eight seconds;[^n] in an hour no sign, no degree, two minutes, 27 seconds, fifty thirds, twenty-five fourths.
+@n Ten thirds seem to have dropped out here (Suter, p. 65).
+@p 0048L01..0048L10
+[p. 16] [According to Ptolemy in the *Almagest*[^n] a year is of 365 days and 14 minutes and 48 seconds; a day of 59 minutes and 8 *minutiae* (sic) and 17 thirds and 13 fourths and 12 fifths and nearly 31 sixths; an hour of two minutes and 27 *minutiae* and 50 thirds and 43 fourths and three fifths and nearly one sixth; a month of 29 degrees and 34 minutes and 8 *minutiae* and 35 thirds[^n] and 36 fourths and 15 fifths and 30 sixths; the year of the Egyptians of 359 degrees and 45 minutes and 24 *minutiae* and 45 thirds and 21 fourths and 8 fifths and 35 sixths; and a collected year, which is 18 years, of 1350 (sic! rightly 355) degrees and 37 minutes and 25 *minutiae* and 36 thirds and 20 fourths and 34 fifths and 30 sixths; and this number remains from the adding together of 18 years when the complete cycles have been cast out.]
+@n In the Chartres manuscript only (Suter, p. 66). *Minutiae* are seconds here.
+@n Rather 36 thirds: thirty times the daily motion given above.
+@h 0048L11..0048L11
+Chapter 22. On the appearance of the moon on the evening of the twenty-ninth day.
+@p 0048L12..0048L25
+So far the equations of the planets, with what belongs to that consideration, have been written down. Now it is fitting to note something on the appearance of the moon. When it is asked, then, whether the moon is visible or not on the evening of the twenty-ninth day of a lunar month, the place of the sun and of the moon is to be found for the noon of that day, with the amount worked out for six hours added as well; and so their place will be had for the evening of the same day. Then it is to be noted carefully by what number the place of the moon exceeds the place of the sun. If the moon is *shemeli*, that is, on this northern side, the latitude of the moon is to be added to the difference noted; but if *genubi*, that is, on that side, southern or austral, it is to be subtracted from it; and this will be the defined distance. Then we enter the table written below with the sign of the moon and the face of the sign, and note the corner in which they meet. If the distance is greater than what stands there, the awaited light will appear on that evening; if less, it will not; if equal, it will hardly appear even to a sharp eye and in clear air.
+@p 0048L26..0048L28
+But if the question falls on the morning hour of the twenty-seventh day, the place of the sun and of the moon being noted likewise for the noon of that day, and what belongs to six hours subtracted, the rest will be treated in the way described.
+@p 0048L29..0048L29 + 0049L01..0049L06
+It must be known, however, that the hours named are to be taken for the position of the present region, [p. 17] according to what was determined above, when we treated of finding the *elwacat* of the planets. For if our region lies to the east of the land of Arin, as much as that distance requires is to be added to our noon, so that by this addition the reckoning agrees with the noon of this treatise. If we dwell to the west, the contrary. With the danger of error thus driven away, the amount worked out for six hours, as was said above, is to be added or subtracted.
+@h 0049L07..0049L07
+Chapter 23. How to find the *elgeib* from the arc, and conversely.
+@p 0049L08..0049L17
+It must be known here that the *elgeib* (sine)[^n] is of two kinds, one plain, the other diminished. The plain *elgeib* of any place is to be sought in this way. With the present argument one enters the paths of the *elgeib*, and what is joined to it is noted. If minutes go with the argument, a second entry is made, with one degree added to the degrees of the argument. Considering then how the second *elgeib* stands to the first, it will be plain how much of it belongs to those minutes. Therefore, if the second *elgeib* is greater than the first, what falls to those minutes is to be added to the first; if less, it is to be taken from it in the same way; and so the *elgeib* that you seek will be found.
+@n Arabic *al-jayb*, for a radius of 60 parts. The plain one is the sine itself, the diminished one, *elmankuz*, the versed sine: the translator took *mankūs*, “reversed”, for *manqūṣ*, “diminished” (Suter, p. 69).
+@p 0049L18..0049L21
+But if you want to know the diminished *elgeib*, and the argument with which you enter is less than ninety degrees, the argument itself is to be taken from ninety; the [plain] *elgeib* of what remains is to be found, and taken from sixty; what is left from this is what you seek.
+@p 0049L22..0049L25
+If the first argument is greater than ninety degrees, to the ninety themselves their own plain *elgeib* is given, and to the rest likewise what belongs to it; then what belongs to it is to be added to sixty, and the whole is to be called *elgeib elmankuz*.
+@p 0049L26..0049L27
+In a way not unlike this one comes back from the *elgeib* to the arc, as is noted in the following table.
+@p 0049L28..0049L28 + 0050L01..0050L05
+Whoever strives for skill in the discipline of astronomy should embrace this treatise [p. 18] with the whole attention of the mind. For on this reasoning rest both the adding and subtracting of the equation and the introduction of the arguments, and the finding of the places as well. But if anyone raises the question why such *elgeib* are assigned to such arguments, and conversely, let that person know that the cause of this reasoning is to be sought in Ptolemy's *Almagest*.
+@h 0050L06..0050L06
+Chapter 24. On finding the latitude of any dwelling place.
+@p 0050L07..0050L09
+So much may be written of the arguments and of the *elgeib* that come to them. Now it seems to follow that we should explain how the latitude of the single regions, that is, the distance between them and Arin, can be found.
+@p 0050L10..0050L16
+When the sun, then, is in the first degree of Aries or of Libra, let its *artifa*, that is, its altitude, the greatest that it can have at noon in the present place, be subtracted from ninety degrees; what remains must be the latitude of the present place. But if the sun is in another sign, its *artifa* at noon is to be taken from ninety, after the declination of the sun itself has been subtracted from it, if that was *shemeli*, or added, if it was *genubi*; what is left from this subtraction will show the latitude of the present place.
+@p 0050L17..0050L19
+The same is further proved by the *elmahwar*, that is, the pole. For one notes with the astrolabe how great the altitude of the pole is in the present place; the latitude of that place must be just so much.
+@p 0050L20..0050L23
+And the altitude of the pole will be had as follows. Any star of those that know no setting is to be noted, and its *elmuhit*, that is, its circumference, is to be traced by its greatest and its least altitude. When the diameter is had in this way, it will be plain that its centre is the pole.
+@h 0050L24..0050L24
+Chapter 25. The ascensions (*horoscopi*) of the signs by the *elfelek elmustakim*.[^n]
+@n The right sphere, that is, the sphere as it is at the equator. *Horoscopi* renders the Arabic *maṭāliʿ*, “ascensions” (Suter's glossary).
+@p 0050L25..0050L26 + 0051L01..0051L31
+Here the reader must be reminded that, since there are several regions that lack latitude, but countless that have it, the rising of the signs should be considered as it is [p. 19] in a place without latitude. For in the regions that have latitude, their risings and settings are found different at different times. Those that rise more quickly set more slowly, and conversely. But in the regions that lack latitude, like the region of Arin, in which the days are always equal, their rising is uniform at all times. Yet in every region they come up to the meridian as they do in Arin. When it is asked, then, what the rising of the signs is by the equinoctial circle, the *elgeib* of the declination of the sun, which has 23 degrees and 51 minutes, is to be noted, and it will be called the first *elgeib*. Then the *elmeil*, that is, the declination, will be taken from 90, and the *elgeib* of the argument that remains is to be sought, and it will be called the second *elgeib*. After that the declination of the last degree of the sign that is in question is to be put down as the argument, and its *elgeib* considered, and it will be called the third *elgeib*. Last, the same declination of the last degree is to be taken from 90, and, with what remains put down as the argument, its *elgeib* is to be found, and it will be called the fourth *elgeib*. When these are had, the third *elgeib* is to be multiplied by the second *elgeib*, and the product divided by the first *elgeib*; and what falls to it is to be multiplied by sixty. What is produced from this is to be divided by the fourth *elgeib*. What falls to it should be brought back to its arc in the way described above. This arc shows by its amount the rising of the sign itself, for example of Aries, by the equinoctial circle. The others are to be inquired into in the same way. But this caution is to be observed: if the question falls on Taurus, then, when the precepts above have been carried out, what belongs to Aries is taken from the last arc, and the rest is made equal to the rising of Taurus. Likewise, when the rising of Gemini is treated, the precepts of the rule having been carried out and what falls to Aries and Taurus subtracted from the last arc, the rest will show the rising of Gemini. When these three signs have been determined, the risings of the others appear too. For with Aries go Pisces, and Libra with Virgo; with Taurus Leo, and Scorpio with Aquarius; with Gemini Cancer, and Capricorn with Sagittarius. All these, so that they can be found more easily, have been written down in the following tables by the *elfelek elmustakim*. The entry into it is as follows. Beginning from Capricorn, enter the table with the rising of any degree of any sign by the equinoctial circle, that is, *elmustakim*, as it is written there; what is joined to it will show the ascendant of the zodiac without delay.

@@ -1,5 +1,5 @@
 {
- "edition": "EN: English translation of Suter's German matter in his edition of al-Khwarizmi's tables",
+ "edition": "EN: English translation of the Latin canons and of Suter's German matter in his edition of al-Khwarizmi's tables",
  "units_done": [
   "F01",
   "F02",
@@ -9,6 +9,11 @@
   "F06",
   "F07",
   "F08",
+  "T01",
+  "T02",
+  "T03",
+  "T04",
+  "T05",
   "K01",
   "K02",
   "K03",
@@ -43,9 +48,9 @@
   "I02",
   "I03"
  ],
- "german_lines_translated": 5301,
- "blocks": 1414,
- "english_words": 55477,
- "canonical_source_checkpoint_sha256": "12f31a59dec632ffe5548303ac40971717fa08ce2f017f850f9803a4e41035f8",
+ "lines_translated": 6200,
+ "blocks": 1544,
+ "english_words": 68146,
+ "canonical_source_checkpoint_sha256": "04706e9d8e2cae14cc2e37e03ac5705663904bb31a5bf850aa7beeb58015ae72",
  "canonical_source_checkpoint_note": "SHA-256 over the unit files in order: file name, a NUL byte, the bytes"
 }
