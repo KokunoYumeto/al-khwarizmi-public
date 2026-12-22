@@ -40,7 +40,7 @@ norm=lambda s:''.join(c for c in s.lower().replace('ī','i').replace('̄','') if
 N=tsv(T+'/notes.tsv'); AFTER={'T35':'Quia','T12':'ex eo numero quem diuidis','CN018':'que sunt secunda','CN019':'.xl. quoque .vi.','M01':'DIXIT algoritmi','M04':'addensque','M06':'nichil in ceteris','M07':'Etiam','M08':'uersus sinistram','CN014':'erunt .x.c.lv.','T10':'plus 1','T13':'idem iiiior','T03':'sexaginta tres','T07':'uel','CN003':'alius','T36':'viii., et','T23':'uel ergo','CN013':'xvi. minuta','T17':'plus .viii.'}
 where={}; bad=[]
 for n in N:
-    if n['id']=='CN001': where[n['id']]=(-1,0,n['anchor']); continue
+    if n['anchor'][10]=='N': where[n['id']]=(-1,0,n['anchor']); continue   # a note on one of Boncompagni's own notes
     ph=norm(AFTER.get(n['id'],n['in_print'].split('…')[0])); fr,ln=n['anchor'][:9],int(n['anchor'][-2:]); best=None
     for pi,p in enumerate(P):
         L=letters(p['t']); s=''.join(c for c,_ in L); j=s.find(ph)
@@ -54,7 +54,7 @@ for n in N:
     if best[0]>5: bad.append((n['id'],n['anchor'],best[3]))
     where[n['id']]=(best[1],best[2],best[3]); n['anchor']=best[3]
 if bad: print('NOT PLACED',bad)
-order=sorted(N,key=lambda n:(int(n['anchor'][6:9]),n['anchor'][10]=='N',where.get(n['id'],(99,0))[0] if n['id']!='CN001' else 99,where.get(n['id'],(0,0))[1]))
+order=sorted(N,key=lambda n:(int(n['anchor'][6:9]),n['anchor'][10]=='N',where.get(n['id'],(99,0))[0] if n['anchor'][10]!='N' else 99,where.get(n['id'],(0,0))[1]))
 num={n['id']:i for i,n in enumerate(order,1)}
 for i,p in enumerate(P):
     for n in sorted((n for n in N if where.get(n['id'],(-2,))[0]==i),key=lambda n:-where[n['id']][1]):
@@ -76,10 +76,13 @@ note_it={}; note_en={}
 for r in latin.rows():
     if '-N' in r['anchor']:
         f=int(r['frame'])-6; q=note_it.get(f,''); q=q[:-1] if q.endswith('-') else q+(' ' if q else ''); note_it[f]=q+r['text'].strip()
+note_it={k:v.replace('-} {i:','') for k,v in note_it.items()}   # a word divided at the end of a line in italics
 for l in read(K+'/arithmetic/EN/italian_en.tsv').split('\n'):
     if re.match(r'AK02-F\d+-N',l): a,e=l.split('\t'); note_en[int(a[6:9])-6]=e
-def italian(s): return re.sub(r'\{sc:([^{}]*)\}',r'\\textsc{\1}',re.sub(r'\{i:([^{}]*)\}',r'\\emph{\1}',common(re.sub(r'^\(1\)\s*','',s)).replace('« ','«').replace(' »','»')))
-def english_note(s): return re.sub(r'(?<!\w)\.([ivxlc]+)\.',r'.\\textsc{\1}.',re.sub(r'\*([^*]+)\*',r'\\emph{\1}',common(re.sub(r'^\(1\)\s*','',s))))
+note_it[23]=note_it[23].replace('{i:dicque constitues} .{sc:viii}.','{i:dicque constitues} .{sc:viii}.@M09@'); note_en[23]=note_en[23].replace('*dicque constitues .viii.*','*dicque constitues .viii.*@M09@'); assert '@M09@' in note_it[23] and '@M09@' in note_en[23]
+nt=lambda s:re.sub(r'@(M\d+)@',lambda m:'\\Nt{%d}'%num[m.group(1)],s)
+def italian(s): return nt(re.sub(r'\{sc:([^{}]*)\}',r'\\textsc{\1}',re.sub(r'\{i:([^{}]*)\}',r'\\emph{\1}',common(re.sub(r'^\(1\)\s*','',s)).replace('« ','«').replace(' »','»'))))
+def english_note(s): return nt(re.sub(r'(?<!\w)\.([ivxlc]+)\.',r'.\\textsc{\1}.',re.sub(r'\*([^*]+)\*',r'\\emph{\1}',common(re.sub(r'^\(1\)\s*','',s)))))
 def latin_tex(t):
     t=re.sub(r'\{(sc|sup|i|b|p|f|N):','{\\1\x01',t); t=re.sub(r'\s+([,;:])',r'\1',t); t=re.sub(r'([,;:])(?=[A-Za-z])',r'\1 ',t); t=re.sub(r'(?<=[a-z\}\)])\.(?=[A-Z])','. ',t); t=t.replace('\x01',':'); t=re.sub(r'(\{sc:[^{}]*\}\.)(?=[a-z])',r'\1 ',t)
     t=re.sub(r'([,;:.])(\{N:\d+\})(?=[A-Za-z])',r'\1\2 ',t); t=common(t)
@@ -134,7 +137,7 @@ ms=lambda s:'' if not s else '\\MsSame' if s=='the same' else '\\MsHas{%s}'%up(n
 rows=''
 for n in order:
     f=int(n['anchor'][6:9])-6; k=num[n['id']]; it=n['anchor'][10]=='N'
-    rows+='\\NRow{%d}{%s}{%s}{%s}{%s}{%s}\n'%(k,'p.~%d, %s'%(f,'note 1' if it else 'l.~%d'%int(n['anchor'][-2:])),up(num_sc(common(n['in_print']))).replace('…','\\ldots{}').replace('+',''),ms(n['in_manuscript']),up(num_sc(gl(n['note']))),
+    rows+='\\NRow{%d}{%s}{%s}{%s}{%s}{%s}\n'%(k,'p.~%d, %s'%(f,'note' if it else 'l.~%d'%int(n['anchor'][-2:])),up(num_sc(common(n['in_print']))).replace('…','\\ldots{}').replace('+',''),ms(n['in_manuscript']),up(num_sc(gl(n['note']))),
       '\\Go{la-n-%d}{Latin \\PageFor{la-n-%d}}'%(k,k)+('' if n['id'] in('CN001','CN003') else '\\\\\\Go{en-n-%d}{Engl. \\PageFor{en-n-%d}}'%(k,k)))
 w('notes-rows.tex',rows)
 sd=['p.~%s, l.~%s & \\LA{%s} & \\LA{%s}'%(d['page'],d['line'],common(d['in_print']),common(d['in_manuscript'])) for d in tsv(T+'/small_differences.tsv')]; hf=(len(sd)+1)//2

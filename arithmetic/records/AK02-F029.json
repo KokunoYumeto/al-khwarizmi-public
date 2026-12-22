@@ -401,9 +401,9 @@
    "leaf": "111v"
   },
   {
-   "line": "L25",
-   "print": "sicque constitues .viii.",
-   "manuscript": "dicque constitues .viii.",
+   "line": "N02",
+   "print": "dicque constitues .viii.",
+   "manuscript": "Sicque constitues .viii.",
    "leaf": "111v"
   }
  ],
@@ -450,6 +450,16 @@
    "evidence": "the passage multiplies three and a half by eight and three elevenths: three, one and two are set out for three and a half (L20-L22), and «in alia parte» eight, three and eleven for eight and three elevenths (L24); «tres et dimidium, idest .viii. et tribus partibus .xi.» makes the second number a name of the first, which it is not; «in» names the multiplier, as in «multiplicare .iii. septimas in .iiii.or nouenis» (L10); the manuscript (Cambridge, University Library, Ii.6.5, f. 111v in the count of the library) has «in .viii.»",
    "confidence": "high",
    "impact": "the second factor reads as another name of the first; the error is of the edition"
+  },
+  {
+   "id": "AK02-CN053",
+   "class": "wrong word",
+   "line": "N02",
+   "printed": "dicque constitues .viii.",
+   "proposed": "Sicque constitues .viii.",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 111v in the count of the library) has «Sicque constitues .viii.». These words stand alone at the foot of the manuscript’s last page. They are a catchword: with them began the next leaves, which are lost. The top stroke of the S is faded, so that it looks like a d. The library reads «Sicque» too.",
+   "confidence": "high",
+   "impact": "an error in the edition's note; its text has «sicque»"
   }
  ]
 }

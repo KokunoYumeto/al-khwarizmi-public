@@ -135,7 +135,7 @@ def parse(path):
             rec["variants"].append(body)
         elif tag == "@ms":
             f = [x.strip() for x in body.split("|")]
-            if len(f) != 4 or not re.fullmatch(r"L\d\d", f[0]):
+            if len(f) != 4 or not re.fullmatch(r"[LN]\d\d", f[0]):
                 raise SystemExit(f"{path.name}: a reading of the manuscript needs 4 fields: {raw[:60]}")
             rec["ms"].append(dict(zip(["line", "print", "manuscript", "leaf"], f)))
         elif tag == "@unres":

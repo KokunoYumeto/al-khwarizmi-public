@@ -46,4 +46,5 @@ sicque constitues .{sc:viii}. (1).
 @copy A reader's notes in pencil: «in» in the right margin beside L03; «ex» in the right margin beside L18, with «et» underlined; «in» beside L20, with «idest» underlined; «quia» beside L22, with «quare» underlined; L24, a slash between the point after «xi» and the comma, and «/ hier Lücke» (German, here a gap) in the right margin. Not part of the edition.
 @ms L18 | et .lx. tribus partibus | ex .lx. tribus partibus | 111v
 @ms L20 | idest .viii. | in .viii. | 111v
-@ms L25 | sicque constitues .viii. | dicque constitues .viii. | 111v
+@ms N02 | dicque constitues .viii. | Sicque constitues .viii. | 111v
+@critical AK02-CN053 | wrong word | N02 | dicque constitues .viii. | Sicque constitues .viii. | the manuscript (Cambridge, University Library, Ii.6.5, f. 111v in the count of the library) has «Sicque constitues .viii.». These words stand alone at the foot of the manuscript’s last page. They are a catchword: with them began the next leaves, which are lost. The top stroke of the S is faded, so that it looks like a d. The library reads «Sicque» too. | high | an error in the edition's note; its text has «sicque»
