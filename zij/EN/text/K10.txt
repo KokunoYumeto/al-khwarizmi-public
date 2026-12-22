@@ -59,12 +59,12 @@ As for the first proportion, it follows from the rule of the four quantities in 
 @c 0093L12
 $\sin\alpha = \dfrac{\sin B'C'}{\sin AB'}$
 @p 0093L13..0093L18
-when *AB* becomes = 90°[^n]. Applied to our case, *A* is one of the nodes (the points of intersection of the deferent with the ecliptic), *α* = the inclination of the deferent to the ecliptic, *BC* = the maximum latitude, when *AB* = 90°, *B′C′* = the latitude of the planet at its position *B′* on the deferent, and *AB′* = the difference of the true longitude of the planet and the longitude of the node.
-@n Here the print has a figure, which is not reproduced: a spherical triangle with *B* at the upper left, *C* at the lower left and *A* at the right; the arc *BC* on the left, the arc *CC*′*A* below and the arc *BB*′*A* above, curving down to *A*; the arc *B*′*C*′ from *B*′ on the upper arc down to *C*′ on the lower; the angle *α* is marked at *A*.
+when *AB* becomes = 90°. Applied to our case, *A* is one of the nodes (the points of intersection of the deferent with the ecliptic), *α* = the inclination of the deferent to the ecliptic, *BC* = the maximum latitude, when *AB* = 90°, *B′C′* = the latitude of the planet at its position *B′* on the deferent, and *AB′* = the difference of the true longitude of the planet and the longitude of the node.
+@fig 61a
 @p 0093L19..0093L20
-The second proportion is in any case only approximately correct; we can derive[^n] it from the following figure[^n]:
+The second proportion is in any case only approximately correct; we can derive[^n] it from the following figure:
 @n The verb is missing in the print.
-@n Here the print has a figure, which is not reproduced: two large ellipses, the circles of the ecliptic and of the inclined deferent seen obliquely, crossing at two points; a straight line through *E* from the top of the outer ellipse to the lower crossing point; the small ellipse of the epicycle about *H* at the upper right, with *P* on it; the lines *EP*, *MH* and *EA*, the horizontal line *EMB*, and the vertical lines *PA* and *HB*.
+@fig 61b
 @p 0093L21..0093L32
 Let *P* be the position of the planet on the epicycle, *A* its projection on the plane of the ecliptic, and *B* the projection of the centre of the epicycle on the same plane; then the angles *HMB* and *PEA* are what in the *Sūrya-Siddhānta* are called the latitude of the planet at the distance *r* (the mean distance *MH*) and the latitude of the planet at the distance *r′* (the variable distance *EP*) respectively. Because of the small inclination of the plane of the epicycle to the ecliptic, the Indians took the two perpendiculars *PA* and *HB* as equal; one then has:
 @c 0093L33

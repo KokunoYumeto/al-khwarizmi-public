@@ -1,8 +1,8 @@
 """check_numbers.py : the number words of every paragraph, Latin against English as multisets. The lines that it prints are differences of wording only
 (decem et novem, nineteen; quadruplum, four times; a hundred and thirty-two after a two) and words supplied in the English."""
 import re,difflib; from pathlib import Path; from collections import Counter
-L=[l.split('\t',1) for l in Path('latin.txt').read_text(encoding='utf-8').rstrip('\n').split('\n')]
-E=[l.split('\t',1) for l in Path('english.txt').read_text(encoding='utf-8').rstrip('\n').split('\n')]
+L=[l.split('\t',1) for l in (Path(__file__).parent/'latin.txt').read_text(encoding='utf-8').rstrip('\n').split('\n')]
+E=[l.split('\t',1) for l in (Path(__file__).parent/'english.txt').read_text(encoding='utf-8').rstrip('\n').split('\n')]
 LA=[(r'du(o|e|os|as|orum|arum|obus|abus)','2'),(r'tr(es|ia|ium|ibus)','3'),(r'quattuor','4'),(r'quinque','5'),(r'sex','6'),(r'septem','7'),(r'octo','8'),(r'novem','9'),(r'decem','10'),(r'undecim','11'),(r'duodecim','12'),(r'tredecim','13'),(r'quattuordecim','14'),(r'quindecim','15'),(r'sedecim','16'),
  (r'viginti','20'),(r'triginta','30'),(r'quadraginta','40'),(r'quinquaginta','50'),(r'sexaginta','60'),(r'septuaginta','70'),(r'octo?ginta|octuaginta|octuagies','80'),(r'nonaginta','90'),(r'centum|centesime','100'),(r'ducent\w+','200'),(r'trecent\w+','300'),(r'quadringent\w+','400'),(r'quingent\w+','500'),(r'sexcent\w+','600'),(r'mille','1000'),
  (r'semis|medieta\w+|media','1/2'),(r'terti(a|e|am|as|is|arum)','1/3'),(r'quart(a|e|am|as|is|arum)|quadragesim\w+ quart\w+','1/4'),(r'quint(a|e|am|as|is|arum)','1/5'),(r'sext(a|e|am|as|is)','1/6'),(r'septim(a|e|am)','1/7'),(r'non(e|as|is)','1/9')]

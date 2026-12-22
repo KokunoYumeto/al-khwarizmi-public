@@ -82,6 +82,9 @@ def parse(path):
         if raw.startswith("@n "):
             blocks[-1]["notes"].append(raw[3:].strip())
             continue
+        if raw.startswith("@fig "):         # a figure of the print, drawn in figures.py
+            blocks[-1].setdefault("figs", []).append(raw[5:].strip())
+            continue
         m = re.match(r"@(part|h|c|r|p\+?|m|e\+?) (.+)$", raw)
         if m:
             blocks.append({"kind": m.group(1).rstrip("+"), "cont": m.group(1).endswith("+"), "ranges": ranges_of(m.group(2)),
@@ -235,8 +238,8 @@ def front(done):
         r"which keep Suter's transcription. In the canons the Arabic words that the Latin keeps stand in italics as Suter "
         r"prints them, and square brackets are his: they enclose what only some of the manuscripts have. Suter's footnotes are numbered; the notes of the translator are lettered: they record a "
         r"misprint set right, with the reading of the print, a slip in Suter's reckoning, checked against his "
-        r"numbers, and the figures of the print, which are not reproduced; in the canons they explain a word or give a "
-        r"correction from Suter's commentary, with its page. The pages of Suter's book are given in the margin.",
+        r"numbers; in the canons they explain a word or give a "
+        r"correction from Suter's commentary, with its page. The figures are drawn again after the print. The pages of Suter's book are given in the margin.",
         r"\par\smallskip\noindent " + done + ". It is AI-translated, 2026: the canons by Claude Opus 5.6 at effort max, Suter's German "
         r"by Claude Opus 5.5 at effort max; no person has proofread it. "
         r"The Latin text and Suter's work are in the public domain; the translation is dedicated to the public domain (CC0 1.0).",
@@ -363,6 +366,8 @@ def main():
                 body.append(r"\par\begin{center}" + mark + text + tnotes + r"\end{center}")
             elif b["kind"] == "r":
                 body.append(r"\par\noindent\hfill " + mark + text + tnotes + r"\par")
+            elif b["kind"] == "p" and b["cont"] and len(body) > 1 and body[-1].startswith(r"\SuFig"):  # the figure stands after the paragraph
+                body[-2] = body[-2][:-len(r"\par")] + " " + mark + text + tnotes + r"\par"
             elif b["kind"] == "p" and b["cont"] and body and body[-1].endswith(r"\par"):  # @p+: the same paragraph
                 body[-1] = body[-1][:-len(r"\par")] + " " + mark + text + tnotes + r"\par"
             elif b["kind"] == "p":
@@ -373,8 +378,11 @@ def main():
                 body.append(r"\Entry{" + mark + text + tnotes + "}")
             elif b["kind"] == "m":
                 body.append(mark + text + tnotes)
+            elif b["kind"] == "t" and b.get("figs") and re.fullmatch(r"Fig\. \d\.\s*\|\s*Fig\. \d\.", " ".join(b["text"]).strip()):
+                pass                       # the captions stand in the figure
             elif b["kind"] == "t":
                 body.append(mark + table_tex(b, notes, tn) + "".join(r"\footnoteT{" + x + "}" for x in tn))
+            body += [r"\SuFig{" + g + "}" for g in b.get("figs", [])]
             n = len(re.sub(r"\$[^$]*\$|\\\[.*?\\\]", "", " ".join(b["text"])).split())
             words += n
             align.append((f"EN-{u['unit']}-B{k:02d}", u["unit"], b["kind"],
@@ -396,7 +404,7 @@ def main():
     else:
         status = ("The translation is in progress. This version holds " + ", ".join(held[:-1]) + " and " + held[-1]
                   if len(held) > 1 else "The translation is in progress. This version holds " + "".join(held))
-    tex = [PREAMBLE, front(status)] + body + [r"\end{document}"]
+    tex = [PREAMBLE.replace(r"\begin{document}", r"\usepackage{tikz}" + "\n" + (HERE / "figures.tex").read_text(encoding="utf-8") + r"\begin{document}"), front(status)] + body + [r"\end{document}"]
     (HERE / "suter_en.tex").write_text("\n".join(tex) + "\n", encoding="utf-8", newline="\n")
     with open(HERE / "alignment.tsv", "w", encoding="utf-8", newline="\n") as fh:
         fh.write("block\tunit\tkind\tlines\tpages\tenglish_words\n")

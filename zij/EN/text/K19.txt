@@ -27,8 +27,8 @@ These are the differences of the three data at the near and the far distance. Wh
 @p 0119L12..0119L14
 If *S* is the centre of the earth's shadow, which must lie in the ecliptic, and *M* the centre of the moon (in Fig. 1 for a partial, in Fig. 2 for a total eclipse), then in Fig. 1 *AM*, expressed in digits (inches), is the magnitude of the eclipse, in
 @t spec=cc 0119L15
-Fig. 1.[^n] | Fig. 2.
-@n Here the print has two figures side by side, which are not reproduced. Fig. 1: a large semicircle, the earth's shadow, on a base line with *E* at its left end, *S* at its middle and *K* at its right end; a vertical line from *S* upwards through *A*, *M* and *C*; a small circle, the moon, about *M*, which lies on the large semicircle, *A* the lowest and *C* the highest point of the small circle. Fig. 2: the same semicircle with *E*, *S* and *K*; the vertical line from *S* upwards through *A*, *M*, *B* and *C*, *B* where it meets the semicircle and *C* above it; the small circle about *M* lies within the semicircle, *A* its lowest point.
+Fig. 1. | Fig. 2.
+@fig 87
 @p 0119L16..0119L21
 Fig. 2 *AB*. It is computed in the following way (by Batt.'s simple precept): one adds the two radii, of the shadow and of the moon (in both figures let this be *SC*), subtracts from this sum the latitude of the moon (*SM*), and so has the magnitude of the eclipse in minutes (in Fig. 1 *AM*, in Fig. 2 *CM* = *AB*). One multiplies this by 12 and divides the product by the diameter of the moon in minutes, and so has the eclipse in *digits*.
 @p 0119L22..0119L29 + 0120L01..0120L02
@@ -36,8 +36,8 @@ As for the terms *casus* and *mora*, the former is the translation of the Arab. 
 @p 0120L03..0120L15
 For computing the minutes of the *casus* and of the *mora* we likewise give Batt.'s rules (I, 98, ll. 5–14), and show their correctness with the help of the following two figures. Batt. says first: from the square of the sum of the two radii (*MS*$^{2}$ in Fig. 3) subtract the square of the latitude of the moon (*SN*$^{2}$); then the root of the difference (thus *MN*), divided by the hourly motion of the moon, gives the time from the beginning of the eclipse to the middle of the total eclipse (thus the *casus* and the *half mora* together). — Secondly he says: if a total eclipse takes place (and one wants to know its time alone), subtract the diameter of the moon (*MT* in Fig. 4) from the sum of the two radii (*ST*)[^88.1], and from the square of this difference (*SM*$^{2}$) subtract the square of the latitude of the moon (*SN*$^{2}$); then the root of the difference (thus *MN*), divided by the hourly motion of the moon, gives half the time of the total eclipse (thus the *half mora*). If one subtracts this from the time obtained by the first rule, one obtains the time of the *casus*.
 @t spec=cc 0120L16
-Fig. 3.[^n] | Fig. 4.
-@n Here the print has two figures side by side, which are not reproduced. Fig. 3: a large semicircle, the earth's shadow, on a base line *ESK*, *S* its centre; a vertical line from *S* to the top of the semicircle, with *N* on it; the small circle of the moon about *M* at the upper right, outside the semicircle, which crosses the lower left part of the small circle; the horizontal line *NM* and the line *SM*. Fig. 4: the same semicircle with *E*, *S* and *K* and the vertical line from *S* with *N* on it; the small circle about *M* inside the semicircle, touching it at *P* at the upper right; the horizontal line *NM* and the line from *S* through *M* and *P* to *T*, outside the semicircle.
+Fig. 3. | Fig. 4.
+@fig 88
 @p 0120L17..0120L25
 Let us now return to the differences obtained above between the data of the near and the far distance. They now undergo a correction which comes from the change of the diameter of the moon in its motion from the apogee to the perigee, and which is determined with the help of the second-to-last column of Table 74 (or 73), headed *Tabula proportionis*. One enters this column with the *anomalia aequata* (the corrected anomaly), which in our case is, in round numbers, 285° 45′ (see above, p. 85); the corresponding value, called *dakaicae superationum* (minutes of the excesses), is 20′ 43″; by this number, which is thus = 20$\tfrac{43}{60}$ ∶ 60, that is, as a decimal fraction, = 0.345, one multiplies the above three differences, and obtains the values:
 @t spec=ccc 0120L26

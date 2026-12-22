@@ -6,8 +6,8 @@ Batt. gives two ways of determining the oblique ascensions for any place[^74.2];
 @c 0106L05
 *Ascensio obliqua* for the latitude *φ* = *ascensio recta* ∓ arc sin (tg *φ* · tg *δ*),
 @p 0106L06..0106L15
-where *δ* is the declination of the point of the ecliptic whose *ascensio obliqua* is sought. This formula follows from the following figure[^n], from which Ptol. too derives it by means of the theorem of Menelaus[^74.3]: let *HT* be the horizon, *AQ* the equator, *EK* the ecliptic, ♈ the vernal point, *P* the north pole of the equator and *PN* the circle of declination of the rising point *L* of the ecliptic; then ♈*N* is the right ascension and ♈*D* the oblique ascension of the point *L* of the ecliptic, and *DN* is the so-called *ascensional difference*. Now
-@n Here the print has a figure, which is not reproduced: a circle, the meridian, with *Z* at the top, *P* at the upper right, *A* and *E* at the upper left, *H* and *T* at the ends of a horizontal dashed diameter and *K* and *Q* at the lower right; dashed lines from the centre to *Z*, *P*, *A*, *E*, *K* and *Q*; within the circle the arcs of the horizon from *H* through *D* and *L* to *T*, of the equator from *A* through the vernal point, *D* and *N* to *Q*, of the ecliptic from *E* through the vernal point and *L* to *K*, and of the circle of declination from *P* through *L* to *N*; the angle at *D* is marked.
+where *δ* is the declination of the point of the ecliptic whose *ascensio obliqua* is sought. This formula follows from the following figure, from which Ptol. too derives it by means of the theorem of Menelaus[^74.3]: let *HT* be the horizon, *AQ* the equator, *EK* the ecliptic, ♈ the vernal point, *P* the north pole of the equator and *PN* the circle of declination of the rising point *L* of the ecliptic; then ♈*N* is the right ascension and ♈*D* the oblique ascension of the point *L* of the ecliptic, and *DN* is the so-called *ascensional difference*. Now
+@fig 74
 @c 0106L16
 ♈*D* = ♈*N* − *DN*,
 @p 0106L17..0106L21

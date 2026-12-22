@@ -5,7 +5,7 @@ these titles are exact, draw the conclusion that tables of sines proceeding from
 As for the rules for finding the sine and the versed sine of an angle and conversely, I shall hardly need to add anything to the text. Strange is the remark in paragraph 4, “*ut in sequenti tabula subnotatur*” (as is noted below in the following table), as if another table were needed to find the angle from the sine. We point out here that A. Bjørnbo was of the opinion[^71.1] that Kh.'s work might also have contained a table of arc sines, such as occurs in Abū l-Ḥasan ʿAlī of Morocco, who calls it the “table of Kh.”.
 @p 0103L10..0103L12
 I add here a figure[^n] that stands at the end of this chapter, but only in Ms. N, and that certainly did not belong to Adelard's autograph.
-@n The figure stands on p. 70; see the note there.
+@n The figure stands on p. 70.
 @p 0103L13..0103L22
 The numbers all round, from I to XII, mean the twelve signs (*signa*) of 30° each; the six XX above the horizontal diameter each designate a third of the radius, thus 20 partes; below the horizontal diameter P. (= partes) should stand instead of Gr. (= gradus); one can then read from the figure: sin I = sin 30° = sin V = sin 150° = sin VII = sin 210° = sin XI = sin 330° = XXX P.; sin (I + II) = sin 60° = sin 120° = sin 240° = sin 300° = XXX P. + XXI P. LVII M. XLI S. = LI P. LVII M. XLI S.; sin (I + II + III) = sin 90° = sin 270° = LI P. LVII M. XLI S. + VIII P. II M. XIX S. = LX P. — It should also be noted that in this figure the lines of the sines are horizontal; the translation of *jayb mustawī* by *sinus planus* would then be easier to understand.
 @h 0103L23
@@ -31,8 +31,8 @@ This chapter with the tables that belong to it teaches how to compute the *right
 @c 0104L07
 $\sin a = \dfrac{\sin\delta\cdot\cos\varepsilon}{\cos\delta\cdot\sin\varepsilon}\cdot r$.
 @p 0104L08..0104L15
-Since Batt., like Kh., does know the tangents and cotangents, but has tables of them only for the radius (gnomon) 12, they do not use the simpler formula sin *a* = tg *δ* · cot *ε*, which corresponds to the formula $\sin a = \dfrac{\mathrm{tg}\,b}{\mathrm{tg}\,B}$ of the right-angled spherical triangle[^n]. In our case the angle *B* is the obliquity (*ε*) of the ecliptic, *c* a given arc of the ecliptic, *b* the declination (*δ*) of the point *A* of the ecliptic, and *a* the corresponding arc of the equator, that is, the *right ascension* of the point *A*; the above formula therefore reads in our case:
-@n Here the print has a figure, which is not reproduced: a right-angled spherical triangle with *B* at the left, *C* at the lower right and *A* at the upper right; the arc *c* from *B* to *A* above, the arc *a* from *B* to *C* below, the arc *b* from *A* down to *C*, and the right angle at *C*.
+Since Batt., like Kh., does know the tangents and cotangents, but has tables of them only for the radius (gnomon) 12, they do not use the simpler formula sin *a* = tg *δ* · cot *ε*, which corresponds to the formula $\sin a = \dfrac{\mathrm{tg}\,b}{\mathrm{tg}\,B}$ of the right-angled spherical triangle. In our case the angle *B* is the obliquity (*ε*) of the ecliptic, *c* a given arc of the ecliptic, *b* the declination (*δ*) of the point *A* of the ecliptic, and *a* the corresponding arc of the equator, that is, the *right ascension* of the point *A*; the above formula therefore reads in our case:
+@fig 72
 @c 0104L16
 $\sin a = \dfrac{\mathrm{tg}\,\delta}{\mathrm{tg}\,\varepsilon} = \mathrm{tg}\,\delta\cdot\cot\varepsilon = \dfrac{\sin\delta\cdot\cos\varepsilon}{\cos\delta\cdot\sin\varepsilon}$.
 @p 0104L17..0104L20

@@ -11,13 +11,15 @@ Heinrich Suter's *Die astronomischen Tafeln des Muḥammed ibn Mūsā al-Khwāri
 - The glossary and the index keep Suter's transcription of Arabic (his *dj* is *j*, his *ḳ* is *q*) and the order of the German. In the index the German headwords are translated, with the German in square brackets.
 - The words of the Latin text and of the manuscripts that Suter quotes, and the other Latin, French and Italian that he quotes, keep the original words, followed by an English translation in parentheses. Greek stands as printed.
 - In the canons the Arabic words that the Latin keeps stand in italics as Suter prints them, and his square brackets, which enclose what only some of the manuscripts have, are kept; where the manuscripts give two versions of a passage (chapters 7 and 15), both are translated. The notes to the canons explain a word, or give a correction from Suter's commentary with its page.
-- Suter's footnotes are numbered as footnotes. The translator's notes are lettered; they record a misprint set right, with the reading of the print, a slip in Suter's reckoning, checked against his numbers, and the figures of the print, which the transcription describes but does not reproduce.
+- Suter's footnotes are numbered as footnotes. The translator's notes are lettered; they record a misprint set right, with the reading of the print, and a slip in Suter's reckoning, checked against his numbers.
+- The sixteen drawings of the commentary, with its eighteen figures, are drawn again after the print.
 - The pages of Suter's book stand in the margin.
 
 ## Files
 
 | File | Content |
 |---|---|
+| `figures.py`, `figures.tex` | the figures of the commentary in TikZ, drawn after the print; the script computes the circles, the chords and the feet of the perpendiculars |
 | `units.tsv` | the units of the translation, in the order of the book, with the lines of the German that each covers |
 | `text/*.txt` | one file per unit: each block of English with the lines it translates, Suter's footnotes and the translator's notes; the format is described at the head of `build_suter_en.py` |
 | `build_suter_en.py`, `make_pdf.py` | check the coverage of the lines and the footnotes and build the PDF deterministically |

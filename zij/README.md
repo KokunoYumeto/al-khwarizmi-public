@@ -27,7 +27,7 @@ The two layers are kept apart and never merged into one reader.
 
 ## What is not reproduced
 
-- The images. The Internet Archive marks the item «It is possible this Item is protected by copyright and/or related rights»; the transcription reproduces only the text of the 1914 edition, which is in the public domain: Bjørnbo died in 1911 and Suter in 1922, and Besthorn was born in 1847.
+- The images. The Internet Archive marks the item «It is possible this Item is protected by copyright and/or related rights»; the transcription reproduces only the text of the 1914 edition, which is in the public domain: Bjørnbo died in 1911, Besthorn in 1921 and Suter in 1922. The transcription describes Suter's figures; the English edition in [EN/](EN/) has them drawn again.
 - **Copy matter** of the Wellcome copy (the bookplate «Ex Libris R. M. Burrell», the shelfmark, the library's stamp, a price in pencil) and the matter of the digitisation (the colour cards, the notice): recorded on each page (`copy_provenance.tsv`).
 
 ## The images
