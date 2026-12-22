@@ -406,6 +406,20 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [
+  {
+   "line": "L05",
+   "print": "residuum fuit",
+   "manuscript": "residuum fuerit",
+   "leaf": "109v"
+  },
+  {
+   "line": "L15",
+   "print": "et remanserunt",
+   "manuscript": "remanserunt",
+   "leaf": "109v"
+  }
+ ],
  "unresolved": [],
  "observations": [
   "The page number «( 17 )» stands at the head of the page, centred, and the signature «2» of the printed sheet at the foot, centred. The page has no footnotes.",
@@ -420,5 +434,16 @@
  "copy_matter": [
   "A reader's notes in pencil: faint, apparently erased writing in the right margin beside L08, not read; L10, a stroke above «circuli»; L13, a slash through the comma after «duo», and «/ hier ist Platz freigelassen» (German, here a space has been left free) in the right margin beside L13-L14; L15, «et» marked for deletion between two slashes, with the two strokes joined and the deletion sign (deleatur) in the right margin; L23, arcs above and below joining «in» and «nu-»; L25, «viii» of «.x.viii.» underlined, and «ta» and «VIII» below the printed folio note. Not part of the edition."
  ],
- "critical_notes": []
+ "critical_notes": [
+  {
+   "id": "AK02-CN043",
+   "class": "superfluous word",
+   "line": "L10",
+   "printed": "et viii., et in tercia differentia",
+   "proposed": ".viii. in tercia differentia",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 109v in the count of the library) has the same. The second «et» is superfluous: eight in the third place.",
+   "confidence": "high",
+   "impact": "an error of the manuscript; the English translation gives the sense of the proposed reading"
+  }
+ ]
 }

@@ -6,7 +6,7 @@
   {
    "lane": "algebra",
    "work": "AK01",
-   "sealed_commit": "41c21bb5f3d05cd1d8dd403e495e777226abb656",
+   "sealed_commit": "23fb032888a359b9e1f87822c8e81a429e7f06ec",
    "canonical_source_checkpoint_sha256": "c3e9a06c82ccc7677c629af53ea395045870e5e07cc379984ac7202e0f922bd8",
    "units": 130,
    "page_files": 130,
@@ -21,7 +21,7 @@
   {
    "lane": "geography",
    "work": "AK05",
-   "sealed_commit": "6c9a1370f9d470c67282f7f2d601dc4b1176168a",
+   "sealed_commit": "23fb032888a359b9e1f87822c8e81a429e7f06ec",
    "canonical_source_checkpoint_sha256": "104de5fdf60ce07e12e1c9e8ffff38da1b3da6463302fb70ceec0ebeb8d2531d",
    "units": 218,
    "page_files": 218,
@@ -36,12 +36,12 @@
   {
    "lane": "arithmetic",
    "work": "AK02",
-   "sealed_commit": "f85e76c6ccb369fe7cdecfb1109eb10b2811787f",
-   "canonical_source_checkpoint_sha256": "cabd85ec2d67cbe4481030439b16c522dcd5a90c4478ec16929685d041f42942",
+   "sealed_commit": "23fb032888a359b9e1f87822c8e81a429e7f06ec",
+   "canonical_source_checkpoint_sha256": "18262a5b2c7c3835e7f47ce399d6d0f001bb0daa23ee7f465e5a5ba1dde8c74f",
    "units": 30,
    "page_files": 30,
    "anchored_lines": 768,
-   "critical_notes": 22,
+   "critical_notes": 52,
    "figures": 0,
    "unresolved": 0,
    "last_fully_verified_source_unit": "frame030",
@@ -51,7 +51,7 @@
   {
    "lane": "zij",
    "work": "AK07",
-   "sealed_commit": "995dc29b1d20b75c4f464f92334eab4007480e32",
+   "sealed_commit": "1e1127011e8166f5562162c6981d43b0a3bd1e9d",
    "canonical_source_checkpoint_sha256": "b5cc4e36cea8abca1bd83055ef142477496beb396d396bd17734e63aae742034",
    "units": 296,
    "page_files": 296,
@@ -66,7 +66,7 @@
   {
    "lane": "calendar",
    "work": "AK15",
-   "sealed_commit": "12e85694f397c46aa99c66fe8c51a2cec7dc943e",
+   "sealed_commit": "23fb032888a359b9e1f87822c8e81a429e7f06ec",
    "canonical_source_checkpoint_sha256": "c6640f322a83eec62fcff10ee25e6ac756c587a0b174dfcc4b28b3d4b36e7714",
    "units": 10,
    "page_files": 10,
@@ -81,7 +81,7 @@
   {
    "lane": "practical/P01",
    "work": "AK10-AK14",
-   "sealed_commit": "9151f0da666cb27565cb112072e18c2f7fdcc57f",
+   "sealed_commit": "23fb032888a359b9e1f87822c8e81a429e7f06ec",
    "canonical_source_checkpoint_sha256": "d2920c90a4fb9f53094d6a711d031bd2346045dbaabff7020965b38c6bf00d9b",
    "units": 35,
    "last_fully_transcribed_source_unit": "NONE",
@@ -92,7 +92,7 @@
   {
    "lane": "practical/P02",
    "work": "AK10-AK14",
-   "sealed_commit": "9151f0da666cb27565cb112072e18c2f7fdcc57f",
+   "sealed_commit": "23fb032888a359b9e1f87822c8e81a429e7f06ec",
    "canonical_source_checkpoint_sha256": "ebfb7b5c0c23f040672c10f50d923bf13d05d8317789e5621b29b4f137ea71a0",
    "units": 85,
    "last_fully_transcribed_source_unit": "NONE",

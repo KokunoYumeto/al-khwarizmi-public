@@ -16,6 +16,8 @@ Page files (pages/AK02-F###.txt, one per frame):
   @m TEXT               a note printed in the margin beside the next line (the folio of the manuscript)
   inline: {i:...} italic; {b:...} bold; {sc:...} small capitals; {sup:...} raised letters
   @variant TEXT         a reading of the manuscript reported by the editor (in our words)
+  @ms Lnn | PRINT | MANUSCRIPT | LEAF   a reading of the Cambridge manuscript that differs from the print, seen on the
+                        library's pictures (leaves in the count of the library)
   @unres TEXT           an unresolved reading
   @obs TEXT             an observation on the print
   @copy TEXT            copy matter (library stamps, readers' notes in pencil or ink): recorded, not part of the edition
@@ -102,7 +104,7 @@ def marked(s, kind):
 
 
 def parse(path):
-    rec = {"frame": None, "printed": None, "kind": "text", "lines": [], "notes": [], "variants": [], "unres": [],
+    rec = {"frame": None, "printed": None, "kind": "text", "lines": [], "notes": [], "variants": [], "ms": [], "unres": [],
            "obs": [], "copy": [], "critical": [], "comment": []}
     margin = None
     for raw in path.read_text(encoding="utf-8").splitlines():
@@ -131,6 +133,11 @@ def parse(path):
                                              "impact"], f)))
         elif tag == "@variant":
             rec["variants"].append(body)
+        elif tag == "@ms":
+            f = [x.strip() for x in body.split("|")]
+            if len(f) != 4 or not re.fullmatch(r"L\d\d", f[0]):
+                raise SystemExit(f"{path.name}: a reading of the manuscript needs 4 fields: {raw[:60]}")
+            rec["ms"].append(dict(zip(["line", "print", "manuscript", "leaf"], f)))
         elif tag == "@unres":
             rec["unres"].append(body)
         elif tag == "@obs":
@@ -211,6 +218,8 @@ def front(n_text, n_notes, n_frames):
         r"notes at the end, which are not part of the transcription, propose the correction.",
         r"\par\smallskip\noindent The Latin text and the edition are in the public domain, and this transcription is "
         r"dedicated to the public domain (CC0 1.0). It was made by AI, by Claude Opus 5.5 (Anthropic) at effort max; no person has proofread it. "
+        r"Claude Opus 5.6 at effort max compared the whole print once with the pictures of the manuscript (December 2026) "
+        r"and wrote the critical notes from AK02-CN023 on. An English translation is in the folder \texttt{reader}. "
         rf"This file holds {n_text} lines of the text and {n_notes} lines of the footnotes from {n_frames} frames."
         r"\par\clearpage"])
 
@@ -273,6 +282,11 @@ def main():
             evid.append((fid, "observation", o))
         for v in r["variants"]:
             variants.append((fid, "Boncompagni edition 1857 | Cambridge UL Ii.6.5 (as the editor reports it)", v))
+        for v in r["ms"]:
+            if int(v["line"][1:]) > len(r["lines"]):
+                raise SystemExit(f"{fid}: a reading of the manuscript on {v['line']}, which the page does not have")
+            variants.append((f"{fid}-{v['line']}", f"Boncompagni edition 1857 | Cambridge UL Ii.6.5, f. {v['leaf']} "
+                             "(pictures of the library)", f"{v['print']} | {v['manuscript']}"))
         for u in r["unres"]:
             unres.append((fid, u))
         for c in r["copy"]:
@@ -284,14 +298,18 @@ def main():
         out = {"anchor": fid, "frame": fr, "frame_file": inv[fr]["filename"], "frame_sha256": inv[fr]["sha256"].lower(),
                "printed_page": r["printed"], "kind": r["kind"], "role": ROLE[r["kind"]],
                "comment": " ".join(r["comment"]), "lines": out_lines, "variants": r["variants"],
+               "manuscript_readings": r["ms"],
                "unresolved": r["unres"], "observations": r["obs"], "copy_matter": r["copy"],
                "critical_notes": r["critical"]}
         (HERE / "records" / f"{fid}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n",
                                                       encoding="utf-8", newline="\n")
     if crit:
         tex.append(r"\clearpage\pdfbookmark[1]{critical notes}{critical}{\large\bfseries Critical notes}\par\medskip"
-                   r"\noindent These notes are not part of the transcription. They record errors of the print and "
-                   r"propose corrections; the transcription keeps the print.\par\medskip")
+                   r"\noindent These notes are not part of the transcription. They record errors of the print, and of the "
+                   r"manuscript behind it, and "
+                   r"propose corrections; the transcription keeps the print. The whole print was compared with the pictures "
+                   r"of the manuscript that Cambridge University Library has put online; every difference is in "
+                   r"\texttt{witness\_variants.tsv}.\par\medskip")
         for c in crit:
             tex.append(r"\noindent\textbf{" + esc(c[0]) + r"}\enspace\hyperlink{" + c[1] + "}{" + esc(c[1]) + r"}\enspace"
                        r"(" + esc(c[2]) + r")\par\noindent printed: " + latex(c[3]) + r"\enspace proposed: " +

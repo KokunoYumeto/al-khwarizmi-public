@@ -384,6 +384,26 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [
+  {
+   "line": "L09",
+   "print": "uel quod exierit",
+   "manuscript": "& quod exierit",
+   "leaf": "107v"
+  },
+  {
+   "line": "L11",
+   "print": "que succeditur",
+   "manuscript": "que succedit",
+   "leaf": "107v"
+  },
+  {
+   "line": "L18",
+   "print": "pur successiones",
+   "manuscript": "per successiones",
+   "leaf": "107v"
+  }
+ ],
  "unresolved": [],
  "observations": [
   "The page number «( 11 )» stands at the head of the page, centred. The page has no footnotes and no signature.",
@@ -403,9 +423,29 @@
    "line": "L18",
    "printed": "pur successiones",
    "proposed": "per successiones",
-   "evidence": "«pur» is not a Latin word; the phrase is «per successiones», by their succession, as on p. 7 («erunt descripte per successiones suas», frame 013, L02); a reader of this copy underlined «pur» and wrote «per» in the margin",
+   "evidence": "«pur» is not a Latin word; the phrase is «per successiones», by their succession, as on p. 7 («erunt descripte per successiones suas», frame 013, L02); a reader of this copy underlined «pur» and wrote «per» in the margin; the manuscript (Cambridge, University Library, Ii.6.5, f. 107v in the count of the library) has «per successiones»",
    "confidence": "high",
-   "impact": "none: the sense reads the same"
+   "impact": "none: the sense reads the same; the error is of the edition"
+  },
+  {
+   "id": "AK02-CN032",
+   "class": "wrong word",
+   "line": "L09",
+   "printed": "uel quod exierit",
+   "proposed": "& quod exierit",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 107v in the count of the library) has «& quod exierit». The print writes out the sign &, “and”, as «uel», “or”: here, twice more on this page, and four times in the reading of the large number on p. 7. On p. 15 («uel .iiii.») the manuscript has «uel» too, in the sense of “that is”.",
+   "confidence": "high",
+   "impact": "an error of the edition; the English translation follows the manuscript"
+  },
+  {
+   "id": "AK02-CN033",
+   "class": "wrong word",
+   "line": "L11",
+   "printed": "que succeditur",
+   "proposed": "que succedit",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 107v in the count of the library) has «que succedit». “which follows”. A reader of this copy marked the word.",
+   "confidence": "high",
+   "impact": "an error of the edition; the English translation follows the manuscript"
   }
  ]
 }

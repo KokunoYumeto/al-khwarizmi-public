@@ -435,6 +435,14 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [
+  {
+   "line": "L22",
+   "print": "inueniesque",
+   "manuscript": "inueniensque",
+   "leaf": "109v"
+  }
+ ],
  "unresolved": [],
  "observations": [
   "The page number «( 16 )» stands at the head of the page, centred. The page has no footnotes and no signature.",
@@ -457,9 +465,9 @@
    "line": "L11",
    "printed": "cxxviii.",
    "proposed": "cxlviii.",
-   "evidence": "after the second figure of the quotient the places above the divisor hold one, four and eight: fourteen, the remainder of twenty less six (L08-L09), and the eight of 1108 (L02); three by four, twelve, taken from them leaves «sex … tres … unum», 136 (L12), which is 148 less 12, where 128 less 12 is 116",
+   "evidence": "after the second figure of the quotient the places above the divisor hold one, four and eight: fourteen, the remainder of twenty less six (L08-L09), and the eight of 1108 (L02); three by four, twelve, taken from them leaves «sex … tres … unum», 136 (L12), which is 148 less 12, where 128 less 12 is 116; the manuscript (Cambridge, University Library, Ii.6.5, f. 109r in the count of the library) has the same",
    "confidence": "high",
-   "impact": "the intermediate number reads 148; the remainder 136 and the result 143 and 136/324 are right"
+   "impact": "the intermediate number reads 148; the remainder 136 and the result 143 and 136/324 are right; the error is of the manuscript"
   },
   {
    "id": "AK02-CN010",
@@ -467,9 +475,29 @@
    "line": "L23",
    "printed": ".ix. ix.",
    "proposed": ".ix.",
-   "evidence": "the numeral nine is printed twice, the second time without its opening point, in «quos multiplicabis .ix. ix. et erunt .xviii.», multiply them (the two) by nine and they are eighteen; the sense and the parallel «quod cum multiplicaueris in .ix.» (L21) need it once",
+   "evidence": "the numeral nine is printed twice, the second time without its opening point, in «quos multiplicabis .ix. ix. et erunt .xviii.», multiply them (the two) by nine and they are eighteen; the sense and the parallel «quod cum multiplicaueris in .ix.» (L21) need it once; the manuscript (Cambridge, University Library, Ii.6.5, f. 109v in the count of the library) has the same",
    "confidence": "medium",
-   "impact": "none on the sense"
+   "impact": "none on the sense; the error is of the manuscript"
+  },
+  {
+   "id": "AK02-CN041",
+   "class": "wrong reason",
+   "line": "L20",
+   "printed": "eo quod sint plus .viii.",
+   "proposed": "plus .i.",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 109v in the count of the library) has the same. That nine is more than eight is not the reason. Nine is put below the 8 because it is more than the 1 in the last place, as the text says on p. 17.",
+   "confidence": "medium",
+   "impact": "an error of the manuscript; the English translation keeps the reason as it stands"
+  },
+  {
+   "id": "AK02-CN042",
+   "class": "missing word",
+   "line": "L32",
+   "printed": "qui erat eos (sic)",
+   "proposed": "qui erat ante eos",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 109v in the count of the library) has the same. The «(sic)» is Boncompagni's. «ante», “before”, is missing; it is supplied in the English.",
+   "confidence": "high",
+   "impact": "an error of the manuscript; the English translation gives the sense of the proposed reading"
   }
  ]
 }

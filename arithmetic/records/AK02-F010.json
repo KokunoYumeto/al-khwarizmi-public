@@ -406,6 +406,32 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [
+  {
+   "line": "L04",
+   "print": "caracter qui sic",
+   "manuscript": "caracter qui sig{sup:c}",
+   "leaf": "105r"
+  },
+  {
+   "line": "L13",
+   "print": ".300.",
+   "manuscript": "200",
+   "leaf": "105r"
+  },
+  {
+   "line": "L15",
+   "print": "nongenta. Hac",
+   "manuscript": "nongentos. hanc",
+   "leaf": "105r"
+  },
+  {
+   "line": "L29",
+   "print": ".ii.",
+   "manuscript": "11",
+   "leaf": "105r"
+  }
+ ],
  "unresolved": [],
  "observations": [
   "The page number «( 4 )» stands at the head of the page, centred. The page has no signature.",
@@ -426,9 +452,29 @@
    "line": "L13",
    "printed": ".300.",
    "proposed": ".200.",
-   "evidence": "the sentence gives the figure of two hundred as the figure of two placed in the third place («figura ducentorum est sicut figura duorum posita similiter in tercia differentia ita»), which is 200; the edition prints .300., the figure that the next sentence gives for three hundred («figura … tercentorum est figura trium … ita .300», L14-L15), after .100. for one hundred (L12); a reader of this copy wrote «200» in the margin beside the line",
+   "evidence": "the sentence gives the figure of two hundred as the figure of two placed in the third place («figura ducentorum est sicut figura duorum posita similiter in tercia differentia ita»), which is 200; the edition prints .300., the figure that the next sentence gives for three hundred («figura … tercentorum est figura trium … ita .300», L14-L15), after .100. for one hundred (L12); a reader of this copy wrote «200» in the margin beside the line; the manuscript (Cambridge, University Library, Ii.6.5, f. 105r in the count of the library) has «200»",
    "confidence": "high",
-   "impact": "the example of two hundred reads 200; whether the error is of the edition or of the manuscript is not shown by the print"
+   "impact": "the example of two hundred reads 200; the error is of the edition"
+  },
+  {
+   "id": "AK02-CN025",
+   "class": "wrong word",
+   "line": "L04",
+   "printed": "caracter qui sic",
+   "proposed": "caracter qui significat",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 105r in the count of the library) has «caracter qui sig(c)». The short form of «significat», “signifies”. The print has «sic», “thus”, four times here and once on p. 5. A reader of this copy corrected it.",
+   "confidence": "high",
+   "impact": "an error of the edition; the English translation follows the manuscript"
+  },
+  {
+   "id": "AK02-CN026",
+   "class": "wrong numeral",
+   "line": "L29",
+   "printed": ".ii.",
+   "proposed": "11",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 105r in the count of the library) has «11». The print took the two strokes of the figure 11 for the Roman numeral two.",
+   "confidence": "high",
+   "impact": "an error of the edition; the English translation follows the manuscript"
   }
  ]
 }

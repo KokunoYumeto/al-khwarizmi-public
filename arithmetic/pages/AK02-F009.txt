@@ -41,3 +41,5 @@ inter .{sc:x}. et .{sc:xc}., et he sunt figure decenorum : figura .{sc:x}. est
 @obs L25: «.o. litere», the letter o between points, in roman type.
 @obs Spaces at punctuation: L28, «differentia,esset»: the gap after the comma is 7 px, where the word spaces of the line are 15 to 21 px, and no space is transcribed. Before the colons of L27 («eam :») and L32 («decenorum :») the gap is 10 px, a thin space, and before the semicolons of L02 and L03 and the comma of L20 a full space; transcribed with a space.
 @copy A reader's marks in pencil: L07, a vertical stroke through the «ff» of «differentia»; L28, a curve under «ni» of «decenis», and «decenus» written in the right margin beside the line. Not part of the edition.
+@ms L28 | esset decenis | decenus | 104v
+@critical AK02-CN024 | wrong word | L28 | esset decenis | decenus | the manuscript (Cambridge, University Library, Ii.6.5, f. 104v in the count of the library) has «decenus». The word is under a stain in the manuscript; its strokes fit «decenus», “a ten”, which a reader of this copy also wrote. | medium | an error of the edition; the English translation follows the manuscript

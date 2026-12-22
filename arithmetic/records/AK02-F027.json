@@ -416,6 +416,14 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [
+  {
+   "line": "L27",
+   "print": ".xl. quoque .vi. secunda",
+   "manuscript": ".xl. quoque .v.",
+   "leaf": "111r"
+  }
+ ],
  "unresolved": [],
  "observations": [
   "The page number «( 21 )» stands at the head of the page, centred. The page has no footnotes and no signature.",
@@ -435,19 +443,19 @@
    "line": "L01",
    "printed": "secunda (L01); duo secunda (L10); duo secun-da (L10-L11)",
    "proposed": "minuta; duo minuta; duo minuta",
-   "evidence": "the quotient of ten seconds by five minutes is two minutes (p. 20, L24-L33, and the critical note there): one multiplication by sixty and a division lower the result by one place from the units, to the minutes; the proof (L09-L12) multiplies the quotient by five minutes and gets ten seconds, which holds for two minutes, two seconds by five minutes being ten thirds",
+   "evidence": "the quotient of ten seconds by five minutes is two minutes (p. 20, L24-L33, and the critical note there): one multiplication by sixty and a division lower the result by one place from the units, to the minutes; the proof (L09-L12) multiplies the quotient by five minutes and gets ten seconds, which holds for two minutes, two seconds by five minutes being ten thirds; the manuscript (Cambridge, University Library, Ii.6.5, f. 111r in the count of the library) has the same",
    "confidence": "high",
-   "impact": "the quotient is named seconds for minutes in the conclusion and in the proof; the figures are right"
+   "impact": "the quotient is named seconds for minutes in the conclusion and in the proof; the figures are right; the error is of the manuscript"
   },
   {
    "id": "AK02-CN019",
    "class": "inconsistent numerals",
    "line": "L27",
    "printed": ".xl. quoque .vi. secunda (L27); sub .xxx. xlv. (L29)",
-   "proposed": "the same number of seconds in both places, 46 or 45",
-   "evidence": "the number to be set out has forty-six seconds, «.xl. quoque .vi. secunda» (L27), and the seconds set out under the thirty minutes are «xlv.», forty-five (L29); the figure, which would decide, is not printed",
-   "confidence": "medium",
-   "impact": "the example states 46 seconds and sets out 45"
+   "proposed": ".xl. quoque .v. secunda; sub .xxx. xlv.",
+   "evidence": "the number to be set out has forty-six seconds, «.xl. quoque .vi. secunda» (L27), and the seconds set out under the thirty minutes are «xlv.», forty-five (L29); the figure, which would decide, is not printed; the manuscript (Cambridge, University Library, Ii.6.5, f. 111r in the count of the library) has «.xl. quoque .v.»: a point under the last stroke of «.vi.» strikes it out",
+   "confidence": "high",
+   "impact": "the example states 46 seconds and sets out 45; the error is of the edition"
   }
  ]
 }

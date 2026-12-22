@@ -407,6 +407,32 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [
+  {
+   "line": "L08",
+   "print": "ubi iunges",
+   "manuscript": "ibi iunges",
+   "leaf": "105v"
+  },
+  {
+   "line": "L09",
+   "print": "in quarta",
+   "manuscript": "in quartam",
+   "leaf": "105v"
+  },
+  {
+   "line": "L11",
+   "print": "addensque",
+   "manuscript": "adderesque",
+   "leaf": "105v"
+  },
+  {
+   "line": "L27",
+   "print": "deceno (sic)",
+   "manuscript": "decenos",
+   "leaf": "105v"
+  }
+ ],
  "unresolved": [],
  "observations": [
   "The page number «( 6 )» stands at the head of the page, centred. The page has no footnotes and no signature.",
@@ -417,5 +443,16 @@
  "copy_matter": [
   "A reader's notes in pencil: in the left margin, «ibique» beside L08 and «quartam differentiam» beside L09; L09, a stroke over «.x.»; beside L15, «quia» and a second word, with «quare» underlined in the line; L16, a small stroke between «idest» and «si»; L12, a tail added below the colon of «.xi.:»; L28, an «s» written between «no» and «(sic)»; L32, a stroke before «.ix.,». Not part of the edition."
  ],
- "critical_notes": []
+ "critical_notes": [
+  {
+   "id": "AK02-CN027",
+   "class": "wrong word",
+   "line": "L11",
+   "printed": "addensque",
+   "proposed": "adderesque",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 105v in the count of the library) has «adderesque». “and were to add”: the verb goes with «inuenisses» before it and «faceres» after it. For «remanet», two lines below, the manuscript has a short form of «remaneret».",
+   "confidence": "high",
+   "impact": "an error of the edition; the English translation follows the manuscript"
+  }
+ ]
 }

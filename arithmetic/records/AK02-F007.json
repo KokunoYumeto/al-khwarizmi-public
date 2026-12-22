@@ -359,6 +359,32 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [
+  {
+   "line": "L05",
+   "print": "DIXIT algoritmi",
+   "manuscript": "algorizmi",
+   "leaf": "104r"
+  },
+  {
+   "line": "L11",
+   "print": "abreuiationis",
+   "manuscript": "adbreuiationis",
+   "leaf": "104r"
+  },
+  {
+   "line": "L15",
+   "print": "dispersione",
+   "manuscript": "disspersione",
+   "leaf": "104r"
+  },
+  {
+   "line": "L24",
+   "print": "potuerit inueniri",
+   "manuscript": "poterit inueniri",
+   "leaf": "104r"
+  }
+ ],
  "unresolved": [],
  "observations": [
   "The page number «( 1 )» stands at the head of the page, centred, and the signature «1» of the printed sheet at the foot, centred.",
@@ -384,6 +410,16 @@
    "evidence": "the editor's footnote, in Italian, has the plural article «nelle» before the singular «linea», where the sense, «in line 25 of the present page», requires «nella»",
    "confidence": "high",
    "impact": "none: the reference reads the same"
+  },
+  {
+   "id": "AK02-CN023",
+   "class": "wrong word",
+   "line": "L05",
+   "printed": "DIXIT algoritmi",
+   "proposed": "algorizmi",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 104r in the count of the library) has «algorizmi». So also eleven lines below («Dixit algoritmi»). On p. 2 the print itself has «algorizmi». The form «Algoritmi», and with it the title «Algoritmi de numero Indorum», comes from the edition of 1857.",
+   "confidence": "high",
+   "impact": "an error of the edition; the English translation follows the manuscript"
   }
  ]
 }

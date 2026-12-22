@@ -420,6 +420,20 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [
+  {
+   "line": "L02",
+   "print": "uersus sinistram, et prima",
+   "manuscript": "uersus sinistram .iiii.{sup:or} et prima",
+   "leaf": "108v"
+  },
+  {
+   "line": "L17",
+   "print": "minuemus eum",
+   "manuscript": "et minuemus eum",
+   "leaf": "109r"
+  }
+ ],
  "unresolved": [],
  "observations": [
   "The page number «( 15 )» stands at the head of the page, centred. The page has no footnotes and no signature.",
@@ -440,9 +454,39 @@
    "line": "L01",
    "printed": "quadringinta",
    "proposed": "quadraginta",
-   "evidence": "the figures of 46468 are written from the right: eight, sixty, four hundred, six thousand (L33 of p. 14) and then four, «que sunt quadringinta milia»; the fifth figure is forty thousand, «quadraginta milia», and «quadringinta», a form between «quadraginta», forty, and «quadringenta», four hundred, is not a Latin word",
+   "evidence": "the figures of 46468 are written from the right: eight, sixty, four hundred, six thousand (L33 of p. 14) and then four, «que sunt quadringinta milia»; the fifth figure is forty thousand, «quadraginta milia», and «quadringinta», a form between «quadraginta», forty, and «quadringenta», four hundred, is not a Latin word; the manuscript (Cambridge, University Library, Ii.6.5, f. 108v in the count of the library) has the same",
    "confidence": "high",
-   "impact": "the fifth figure of the example reads forty thousand"
+   "impact": "the fifth figure of the example reads forty thousand; the error is of the manuscript"
+  },
+  {
+   "id": "AK02-CN038",
+   "class": "missing numeral",
+   "line": "L02",
+   "printed": "uersus sinistram, et prima",
+   "proposed": "uersus sinistram .iiii.{sup:or} et prima",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 108v in the count of the library) has «uersus sinistram .iiii.(or) et prima». The print leaves out the four. A reader of this copy supplied it.",
+   "confidence": "high",
+   "impact": "an error of the edition; the English translation follows the manuscript"
+  },
+  {
+   "id": "AK02-CN039",
+   "class": "wrong word",
+   "line": "L12",
+   "printed": "insipientes",
+   "proposed": "incipientes",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 109r in the count of the library) has the same. For «incipientes», “beginning”. «insipientes» would be “foolish”.",
+   "confidence": "high",
+   "impact": "an error of the manuscript; the English translation gives the sense of the proposed reading"
+  },
+  {
+   "id": "AK02-CN040",
+   "class": "wrong word",
+   "line": "L14",
+   "printed": "quater unum",
+   "proposed": "quatuor unum",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 109r in the count of the library) has the same. Read «quatuor», four: the one is written above the 4 of the hundreds. «quater» is “four times”.",
+   "confidence": "high",
+   "impact": "an error of the manuscript; the English translation gives the sense of the proposed reading"
   }
  ]
 }

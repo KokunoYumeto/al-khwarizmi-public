@@ -390,6 +390,38 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [
+  {
+   "line": "L04",
+   "print": "et proinde ex eo",
+   "manuscript": "et proice ex eo",
+   "leaf": "108r"
+  },
+  {
+   "line": "L06",
+   "print": "erunt (twice)",
+   "manuscript": "erit",
+   "leaf": "108r"
+  },
+  {
+   "line": "L09",
+   "print": "fuit",
+   "manuscript": "fuerit",
+   "leaf": "108r"
+  },
+  {
+   "line": "L20",
+   "print": "plus 1 :",
+   "manuscript": "plus .i.",
+   "leaf": "108r"
+  },
+  {
+   "line": "L25",
+   "print": "quem inde",
+   "manuscript": "quem cum",
+   "leaf": "108v"
+  }
+ ],
  "unresolved": [],
  "observations": [
   "The page number «( 13 )» stands at the head of the page, centred. The page has no footnotes and no signature.",
@@ -401,5 +433,36 @@
  "copy_matter": [
   "A reader's notes in pencil: «proice» in the right margin beside L04, with «proinde» underlined; «erit» in the left margin beside L06, with «erunt» underlined, and «erit» faintly in the right margin; «quia hoc erit» beside L07, with «quare hec erunt» underlined; «fuerit» beside L09, with «fuit» underlined; «quia» beside L10, with «quare» underlined; faint erased words in the right margin beside L08-L09; L14, «quem» underlined; «idest» in the right margin beside L20, with a stroke under «1 :»; L21, a stroke over «diuidis»; «cum» in the right margin beside L25, with «inde» underlined; L29, a stroke after «numeri,»; «sollte · quo sein» (German, should be «quo») in the right margin beside L31; L32, a stroke over «succedit». Not part of the edition."
  ],
- "critical_notes": []
+ "critical_notes": [
+  {
+   "id": "AK02-CN034",
+   "class": "wrong word",
+   "line": "L04",
+   "printed": "et proinde ex eo",
+   "proposed": "et proice ex eo",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 108r in the count of the library) has «et proice ex eo». “and throw out of it”. «proinde», “accordingly”, leaves the clause without a verb. A reader of this copy wrote «proice» in the margin.",
+   "confidence": "high",
+   "impact": "an error of the edition; the English translation follows the manuscript"
+  },
+  {
+   "id": "AK02-CN035",
+   "class": "wrong word",
+   "line": "L20",
+   "printed": "plus 1 :",
+   "proposed": "plus .i.",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 108r in the count of the library) has «plus .i.». «.i.» is the short form of id est, “that is”. A reader of this copy wrote «idest» in the margin.",
+   "confidence": "high",
+   "impact": "an error of the edition; the English translation follows the manuscript"
+  },
+  {
+   "id": "AK02-CN036",
+   "class": "wrong word",
+   "line": "L31",
+   "printed": "ex inferiori numero qui diuiditur",
+   "proposed": "ex inferiori numero quo diuiditur",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 108v in the count of the library) has the same. Read «quo» for «qui», as a reader of this copy proposed in the margin: of the lower number, by which it is divided. The number that is divided is the upper one.",
+   "confidence": "medium",
+   "impact": "an error of the manuscript; the English translation gives the sense of the proposed reading"
+  }
+ ]
 }

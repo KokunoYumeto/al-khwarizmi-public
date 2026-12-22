@@ -1,0 +1,61 @@
+% The look of the Noether reading edition (reader of 21 Dec 2026), reduced to what a short bilingual text needs.
+\definecolor{Ink}{HTML}{182D3E}\definecolor{Sea}{HTML}{185966}\definecolor{Ochre}{HTML}{88471F}\definecolor{Hairline}{HTML}{A8BCC0}
+\newcommand{\Pre}{Algoritmi-1857-}
+\hypersetup{pdflinkmargin=0pt,pdftitle={Algoritmi de numero Indorum. The Latin arithmetic after al-Khwārizmī, in Latin and English},
+ pdfsubject={The text of Boncompagni's edition (Rome 1857) with an English translation, notes and a glossary. Generated under the coordination of Floris Alderliefste.},
+ pdfauthor={al-Khwārizmī (Latin recension of the twelfth century); edited by Baldassarre Boncompagni},pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Sea,urlcolor=Sea}
+\pdfinfoomitdate=1 \pdftrailerid{} \pdfsuppressptexinfo=15
+\renewcommand*{\HyperDestNameFilter}[1]{\Pre#1}
+\makeatletter
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{--}}
+\makeatother
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=\Pre#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\Subhead}[1]{\par\addvspace{12pt}\needspace{5\baselineskip}\noindent{\large\bfseries\color{Ink}#1}\par\nobreak\smallskip}
+\newmarks\PrintMarks\newif\ifFirstPage
+\makeatletter\def\ps@readingfirst{\def\@oddhead{\FirstPagetrue\TextHead}\let\@evenhead\@oddhead\def\@oddfoot{\Foot}\let\@evenfoot\@oddfoot}\makeatother
+\newcommand{\Here}{la}\newcommand{\Other}{en}\newcommand{\HereName}{Latin}\newcommand{\OtherName}{English}
+\newcommand{\ToLatin}{\renewcommand{\Here}{la}\renewcommand{\Other}{en}\renewcommand{\HereName}{Latin}\renewcommand{\OtherName}{English}}
+\newcommand{\ToEnglish}{\renewcommand{\Here}{en}\renewcommand{\Other}{la}\renewcommand{\HereName}{English}\renewcommand{\OtherName}{Latin}}
+\makeatletter
+\newcommand{\TextHead}{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\edef\Cur{\topmarks\PrintMarks}\ifFirstPage\edef\Cur{\firstmarks\PrintMarks}\fi%
+ \Go{cover}{\bfseries Algoritmi de numero Indorum}\quad\HereName\enspace\textcolor{Hairline}{/}\enspace p.~\Cur\hfil
+ \Go{contents}{Contents}\quad\Go{notes}{Notes}\quad\Go{glossary}{Glossary}\quad\Go{notation}{Notation}\qquad\Go{\Other-p-\Cur}{\OtherName\enspace\(\rightarrow\)}}\kern4pt\Rule}}
+\newcommand{\GuideHead}{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\Go{cover}{\bfseries Algoritmi de numero Indorum}\hfil
+ \Go{contents}{Contents}\quad\Go{la-p-1}{Latin}\quad\Go{en-p-1}{English}\quad\Go{notes}{Notes}\quad\Go{glossary}{Glossary}\quad\Go{notation}{Notation}\quad\Go{edition}{Edition}}\kern4pt\Rule}}
+\newcommand{\Foot}{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}
+\def\ps@reading{\def\@oddhead{\TextHead}\let\@evenhead\@oddhead\def\@oddfoot{\Foot}\let\@evenfoot\@oddfoot}
+\def\ps@guide{\def\@oddhead{\GuideHead}\let\@evenhead\@oddhead\def\@oddfoot{\Foot}\let\@evenfoot\@oddfoot}
+\long\def\@makefntext#1{\noindent\hangindent=1.9em\hangafter=1 #1}
+\makeatother
+% the page of the print in the outer margin, the leaf of the manuscript in the inner one, at the height of the line
+\newcommand{\SideR}[1]{\vbox to 0pt{\vss\hbox to\hsize{\hfil\rlap{\hskip 5mm\normalfont\sffamily\footnotesize #1}}\kern\dp\strutbox}}
+\newcommand{\SideL}[1]{\vbox to 0pt{\vss\hbox to\hsize{\llap{\normalfont\sffamily\footnotesize #1\hskip 5mm}\hfil}\kern\dp\strutbox}}
+\newcommand{\Pg}[1]{\leavevmode\strut\AtKey{\Here-p-#1}\marks\PrintMarks{#1}\vadjust{\SideR{\Go{\Other-p-#1}{#1}}}}
+\newcommand{\LeafBar}{\textcolor{Ochre}{\textbar}}
+\newcommand{\Leaf}[1]{\leavevmode\strut\AtKey{\Here-f-#1}\LeafBar\kern.12em\vadjust{\SideL{\textcolor{Ochre}{#1}}}}
+\newcommand{\LeafFirst}[1]{\leavevmode\strut\AtKey{\Here-f-#1}\vadjust{\SideL{\textcolor{Ochre}{#1}}}}
+\newcommand{\Nt}[1]{\leavevmode\AtKey{\Here-n-#1}\textsuperscript{\normalfont\sffamily\hyperlink{note-#1}{\textcolor{Sea}{#1}}}}
+\newcommand{\Gap}{\hbox{.\kern.28em.\kern.28em.\kern.28em.}}
+\newcommand{\Bn}[2]{\textsuperscript{(1)}\begingroup\footnotetext{\small(1)\enspace\textsf{\footnotesize[p.~#1]}\enspace #2}\endgroup}
+\newcommand{\Br}[1]{\ensuremath{\overline{\mbox{#1}}}}
+\newcommand{\LatinHyphens}{\ifcsname l@latin\endcsname\language\csname l@latin\endcsname\fi\lefthyphenmin=2 \righthyphenmin=2 }
+\newcommand{\Ital}[1]{{\ifcsname l@italian\endcsname\language\csname l@italian\endcsname\fi #1}}
+\newcommand{\LA}[1]{{\LatinHyphens #1}}
+\setlength\parindent{1.35em}\setlength\emergencystretch{3em}\setlength{\skip\footins}{12pt plus 3pt minus 3pt}
+\widowpenalty=3000 \clubpenalty=3000 \brokenpenalty=2500 \raggedbottom \frenchspacing
+\newcommand{\CRow}[6]{\par\noindent\begin{minipage}{\linewidth}\vskip 5.5pt\parbox[t]{.66\linewidth}{\raggedright\Go{en-u-#1}{\strut#2}\par\vskip 1pt{\normalsize\itshape\Go{la-u-#1}{\strut\LA{#3}}}}\hfill
+ \makebox[.11\linewidth][r]{\sffamily #4}\makebox[.11\linewidth][r]{\sffamily\Go{la-u-#1}{\PageFor{la-u-#1}}}\makebox[.11\linewidth][r]{\sffamily\bfseries\Go{en-u-#1}{\PageFor{en-u-#1}}}\vskip 5.5pt\end{minipage}\par\nointerlineskip\Rule}
+\newcommand{\MsTag}{{\sffamily\footnotesize\color{Ochre}Ms}~}
+\newcommand{\MsHas}[1]{\quad\MsTag«\LA{#1}»}
+\newcommand{\MsSame}{\quad\MsTag the same}
+\newcommand{\NRow}[6]{\par\noindent\begin{minipage}{\linewidth}\vskip 3.6pt\small\AtKey{note-#1}\makebox[.055\linewidth][l]{\sffamily\color{Ochre}#1}\makebox[.115\linewidth][l]{\sffamily\footnotesize #2}%
+ \parbox[t]{.695\linewidth}{\raggedright\strut«\LA{#3}»#4\quad #5\strut}\hfill\parbox[t]{.115\linewidth}{\raggedleft\sffamily\footnotesize\strut #6\strut}\vskip 3.6pt\end{minipage}\par\nointerlineskip\Rule}
+\newcommand{\GRow}[6]{\par\noindent\begin{minipage}{\linewidth}\vskip 3.4pt\small\parbox[t]{.235\linewidth}{\raggedright\strut\LA{#1}\strut}\hspace{.012\linewidth}\parbox[t]{.185\linewidth}{\raggedright\bfseries\strut#2\strut}\hspace{.012\linewidth}%
+ \parbox[t]{.255\linewidth}{\raggedright\footnotesize\strut#4\strut}\hspace{.012\linewidth}\parbox[t]{.165\linewidth}{\raggedright\footnotesize\strut#5\strut}\hfill\makebox[.045\linewidth][r]{\sffamily\footnotesize\Go{la-p-#3}{\PageFor{la-p-#3}}}\makebox[.058\linewidth][r]{\sffamily\footnotesize\Go{en-p-#3}{\PageFor{en-p-#3}}}\vskip 3.4pt\end{minipage}\par\nointerlineskip\Rule}
+\newcommand{\SRow}[2]{\par\noindent\begin{minipage}{\linewidth}\vskip 4.2pt\parbox[t]{.27\linewidth}{\raggedright\strut#1}\hfill\parbox[t]{.71\linewidth}{\raggedright\small\strut#2\strut}\vskip 4.2pt\end{minipage}\par\nointerlineskip\Rule}
+\newcommand{\Work}[2]{\par\addvspace{4pt}\noindent\hangindent=1.4em\hangafter=1 \AtKey{w-#1}#2\par}

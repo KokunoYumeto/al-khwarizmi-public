@@ -386,6 +386,7 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [],
  "unresolved": [],
  "observations": [
   "The page number «( 10 )» stands at the head of the page, centred. The page has no footnotes and no signature.",
@@ -397,5 +398,16 @@
  "copy_matter": [
   "A reader's notes in pencil: «or / XLIIII» in the left margin beside L01-L02, a reading of «.xliiii.» as quadraginta quatuor; L03, a dot after «modo.» (darkest pixel 107, where the printed point is 22) and faint erased writing to the right of it; «quod» in the left margin beside L10, with «et» marked by a stroke; L11, «paris,» underlined and a slash after it; L11, a stroke over «loco»; L13, a stroke over «fuerit»; «quod / quod» in the left margin beside L15-L16, with strokes under «Et» (L15, L16); L27, a small comma-shaped mark at the base line between «eis» and «secundum», not in the ink of the print. Not part of the edition."
  ],
- "critical_notes": []
+ "critical_notes": [
+  {
+   "id": "AK02-CN031",
+   "class": "wrong word",
+   "line": "L20",
+   "printed": "Etiam patefeci",
+   "proposed": "Et iam patefeci",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 107r in the count of the library) has the same. Read «Et iam patefeci», “and I have already made plain”, as on p. 2.",
+   "confidence": "high",
+   "impact": "an error of the manuscript; the English translation gives the sense of the proposed reading"
+  }
+ ]
 }

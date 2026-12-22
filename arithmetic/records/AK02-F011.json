@@ -402,6 +402,26 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [
+  {
+   "line": "L02",
+   "print": "alius .numerus",
+   "manuscript": "alius numerus",
+   "leaf": "105r"
+  },
+  {
+   "line": "L07",
+   "print": "in secunda, eundo",
+   "manuscript": "et in secunda eundo",
+   "leaf": "105r"
+  },
+  {
+   "line": "L12",
+   "print": ".335.",
+   "manuscript": "325",
+   "leaf": "105r"
+  }
+ ],
  "unresolved": [],
  "observations": [
   "The page number «( 5 )» stands at the head of the page, centred. The page has no footnotes and no signature.",
@@ -422,9 +442,9 @@
    "line": "L02",
    "printed": "alius .numerus",
    "proposed": "alius numerus",
-   "evidence": "a point of the size and form of the points of the line stands before «numerus», set close to it; the sentence has no numeral there («Similiter si fuerit cum .c. alius numerus de his qui sunt infra eum»), and the parallel sentence of p. 4 has «aliquis numerus de his qui sunt infra eum» without a point (frame 010, L28-L29)",
+   "evidence": "a point of the size and form of the points of the line stands before «numerus», set close to it; the sentence has no numeral there («Similiter si fuerit cum .c. alius numerus de his qui sunt infra eum»), and the parallel sentence of p. 4 has «aliquis numerus de his qui sunt infra eum» without a point (frame 010, L28-L29); the manuscript (Cambridge, University Library, Ii.6.5, f. 105r in the count of the library) has «alius numerus»",
    "confidence": "medium",
-   "impact": "none: the words read the same"
+   "impact": "none: the words read the same; the error is of the edition"
   },
   {
    "id": "AK02-CN004",
@@ -432,9 +452,9 @@
    "line": "L12",
    "printed": ".335.",
    "proposed": ".325.",
-   "evidence": "the figure of the example is printed .335., where the number of the example is .ccc. xxv. (L04-L05), placed as five in the first place, twenty in the second and three hundred in the third (L06-L08), which is 325; a reader of this copy has underlined the middle figure and written «325» in the margin",
+   "evidence": "the figure of the example is printed .335., where the number of the example is .ccc. xxv. (L04-L05), placed as five in the first place, twenty in the second and three hundred in the third (L06-L08), which is 325; a reader of this copy has underlined the middle figure and written «325» in the margin; the manuscript (Cambridge, University Library, Ii.6.5, f. 105r in the count of the library) has «325»",
    "confidence": "high",
-   "impact": "the figure of the example reads 325; whether the error is of the edition or of the manuscript is not shown by the print"
+   "impact": "the figure of the example reads 325; the error is of the edition"
   }
  ]
 }

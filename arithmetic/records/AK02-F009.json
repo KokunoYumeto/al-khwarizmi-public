@@ -397,6 +397,14 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [
+  {
+   "line": "L28",
+   "print": "esset decenis",
+   "manuscript": "decenus",
+   "leaf": "104v"
+  }
+ ],
  "unresolved": [],
  "observations": [
   "The page number «( 3 )» stands at the head of the page, centred. The page has no footnotes and no signature.",
@@ -409,5 +417,16 @@
  "copy_matter": [
   "A reader's marks in pencil: L07, a vertical stroke through the «ff» of «differentia»; L28, a curve under «ni» of «decenis», and «decenus» written in the right margin beside the line. Not part of the edition."
  ],
- "critical_notes": []
+ "critical_notes": [
+  {
+   "id": "AK02-CN024",
+   "class": "wrong word",
+   "line": "L28",
+   "printed": "esset decenis",
+   "proposed": "decenus",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 104v in the count of the library) has «decenus». The word is under a stain in the manuscript; its strokes fit «decenus», “a ten”, which a reader of this copy also wrote.",
+   "confidence": "medium",
+   "impact": "an error of the edition; the English translation follows the manuscript"
+  }
+ ]
 }

@@ -381,6 +381,32 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [
+  {
+   "line": "L05",
+   "print": "addes scilicet",
+   "manuscript": "addere scilicet",
+   "leaf": "106r"
+  },
+  {
+   "line": "L17",
+   "print": "qui occupet ea",
+   "manuscript": "qui occupet eam",
+   "leaf": "106r"
+  },
+  {
+   "line": "L23",
+   "print": "nichil in ceteris remanserit",
+   "manuscript": "nichil remanserit",
+   "leaf": "106v"
+  },
+  {
+   "line": "L31",
+   "print": "illo superiori",
+   "manuscript": "illa superiori",
+   "leaf": "106v"
+  }
+ ],
  "unresolved": [],
  "observations": [
   "The page number «( 8 )» stands at the head of the page, centred. The page has no footnotes and no signature.",
@@ -391,5 +417,16 @@
  "copy_matter": [
   "A reader's notes in pencil: «addere» in the left margin beside L05, with «addes» underlined; L06, a stroke over «ff» of «differentiam»; L12, a curve linking «sub» and «leuabis»; «tt» in the left margin beside L15, with «ct» of «dimictens» underlined, and «Quod» in the right margin, with «et» marked; «· eam» in the left margin beside L17, with «ea,» underlined; L18, a stroke at the «p» of «prima»; L20, a hook at the «s» of «rentiis»; L25, a slash before «Si», and «L §» in the left margin; «fuit / illa» in the left margin beside L30-L31, with strokes above «fuerit» (L30) and under «illo» (L31). Not part of the edition."
  ],
- "critical_notes": []
+ "critical_notes": [
+  {
+   "id": "AK02-CN030",
+   "class": "deleted words kept",
+   "line": "L23",
+   "printed": "nichil in ceteris remanserit",
+   "proposed": "nichil remanserit",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 106v in the count of the library) has «nichil remanserit». In the manuscript points stand under «in ceteris» and strike it out. The words belong to the next sentence.",
+   "confidence": "high",
+   "impact": "an error of the edition; the English translation follows the manuscript"
+  }
+ ]
 }

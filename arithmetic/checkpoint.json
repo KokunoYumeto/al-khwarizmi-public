@@ -1,6 +1,6 @@
 {
  "lane": "AK02 arithmetic (Boncompagni 1857, the Munich copy, 30 frames)",
- "canonical_source_checkpoint_sha256": "cabd85ec2d67cbe4481030439b16c522dcd5a90c4478ec16929685d041f42942",
+ "canonical_source_checkpoint_sha256": "18262a5b2c7c3835e7f47ce399d6d0f001bb0daa23ee7f465e5a5ba1dde8c74f",
  "canonical_source_checkpoint_note": "SHA-256 over the page files in order: file name, a NUL byte, the bytes",
  "last_fully_transcribed_source_unit": "frame030",
  "last_fully_verified_source_unit": "frame030",
@@ -8,7 +8,7 @@
  "owned_units_total": 30,
  "owned_units_disposed": 30,
  "unresolved_count": 0,
- "critical_notes": 22,
+ "critical_notes": 52,
  "text_lines": 732,
  "note_lines": 20
 }

@@ -388,6 +388,20 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [
+  {
+   "line": "L13",
+   "print": "perduxerit",
+   "manuscript": "produxerit",
+   "leaf": "107v"
+  },
+  {
+   "line": "L14",
+   "print": "debebimus",
+   "manuscript": "delebimus",
+   "leaf": "107v"
+  }
+ ],
  "unresolved": [],
  "observations": [
   "The page number «( 12 )» stands at the head of the page, centred. The page has no footnotes and no signature.",
@@ -406,9 +420,9 @@
    "line": "L14",
    "printed": "debebimus",
    "proposed": "delebimus",
-   "evidence": "«debebimus quicquid fuerit in differentia, que est super eam; et notabimus id quod exierit nobis ex multiplicatione in loco eius»: «debebimus», we shall owe, has no infinitive and gives no sense; the work requires that the figure in the place above be erased and the product written in its place, «delebimus», we shall delete; a reader of this copy wrote «delebimus» in the margin",
+   "evidence": "«debebimus quicquid fuerit in differentia, que est super eam; et notabimus id quod exierit nobis ex multiplicatione in loco eius»: «debebimus», we shall owe, has no infinitive and gives no sense; the work requires that the figure in the place above be erased and the product written in its place, «delebimus», we shall delete; a reader of this copy wrote «delebimus» in the margin; the manuscript (Cambridge, University Library, Ii.6.5, f. 107v in the count of the library) has «delebimus»",
    "confidence": "medium",
-   "impact": "the rule of the work reads: delete the figure above and write the product in its place; whether the error is of the edition or of the manuscript is not shown by the print"
+   "impact": "the rule of the work reads: delete the figure above and write the product in its place; the error is of the edition"
   }
  ]
 }

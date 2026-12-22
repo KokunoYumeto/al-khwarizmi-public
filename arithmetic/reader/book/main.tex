@@ -1,0 +1,35 @@
+% Algoritmi de numero Indorum, Latin and English. Compile with pdfLaTeX until the references settle.
+\pdfminorversion=7
+\documentclass[11pt]{article}
+\usepackage[a4paper,left=28mm,right=28mm,top=21.5mm,bottom=20.5mm,headheight=16pt,headsep=11pt,footskip=25pt]{geometry}
+\usepackage{cmap}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[english]{babel}
+\babelhyphenation{Floris Alderliefste}
+\usepackage{amsmath}
+\usepackage{etoolbox}
+\usepackage{newunicodechar}
+\usepackage{needspace}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\microtypesetup{letterspace=150}
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks=true,bookmarksopen=true,pdfpagemode=UseOutlines,hypertexnames=false,hyperfootnotes=false]{hyperref}
+\usepackage{bookmark}
+\usepackage[user,abspage,lastpage]{zref}
+\input{glyphtounicode}\pdfgentounicode=1
+\newunicodechar{ʿ}{\textquoteleft}\newunicodechar{ḥ}{\d{h}}\newunicodechar{Ḫ}{\leavevmode\setbox0\hbox{H}\rlap{\hbox to\wd0{\hss\raisebox{-1.45ex}{\u{}}\hss}}H}
+\input{style}
+\newcommand{\Unit}[1]{\par\AtKey{#1}\ignorespaces}
+\begin{document}
+\pagestyle{empty}
+\input{cover}
+\input{contents}
+\pagestyle{reading}
+\ToLatin\input{latin}
+\clearpage\ToEnglish\input{english}
+\clearpage\pagestyle{guide}
+\input{back}
+\end{document}

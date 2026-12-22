@@ -1,8 +1,20 @@
-# Boncompagni's Italian in his edition of *Algoritmi de numero Indorum* (1857), in English
+# The arithmetic in English
 
-Baldassarre Boncompagni printed the Latin arithmetic «Dixit Algorizmi» from the Cambridge manuscript Ii.6.5 in the first volume of his *Trattati d'aritmetica* (Rome, 1857), transcribed line by line in [../](../). His own matter is in Italian: the title page, the heading of the text, the folio marks of the manuscript in the margin and six footnotes on the lacunae of the manuscript and on its margin at the end. This folder gives all of it in English.
+This folder has two things: the Latin text of the treatise in English, and Boncompagni's own Italian in English.
 
-The Latin text of the treatise is not translated here: J. N. Crossley and A. S. Henry translated the Cambridge manuscript into English («Thus Spake al-Khwārizmī: A Translation of the Text of Cambridge University Library Ms. Ii.vi.5», *Historia Mathematica* 17, 1990, pp. 103–131).
+## The Latin text
+
+Read it in the bilingual reader, [../reader/algoritmi_la_en.pdf](../reader/algoritmi_la_en.pdf).
+
+- [algoritmi_en.txt](algoritmi_en.txt): the translation, one line for each Latin sentence. The marks for pages, leaves and notes are explained at the head of the file.
+- [notes.tsv](notes.tsv): 67 notes: where the print misreads the manuscript, where the manuscript itself is wrong, and the numbers of the examples, whose figures are missing in both. [small_differences.tsv](small_differences.tsv): 21 further differences between the print and the manuscript.
+- [glossary.tsv](glossary.tsv): 30 terms, with references to D. E. Smith, *History of Mathematics* II (1925), L. C. Karpinski, *Robert of Chester's Latin Translation of the Algebra of al-Khowarizmi* (1915), and Smith and Karpinski, *The Hindu-Arabic Numerals* (1911).
+
+The translation was made from the Latin alone. Where the print misreads the manuscript, it follows the manuscript. Where the manuscript has a wrong word, it gives the word that was meant; where it has a wrong number or a wrong kind of fraction, it keeps it, and the note gives the right one. AI-translated by Claude Opus 5.6 at effort max, December 2026. Each sentence was compared with its Latin sentence, and the numbers in the two were compared by program (`../reader/check_en.py`). No person has proofread it. Dedicated to the public domain (CC0 1.0).
+
+## Boncompagni's Italian
+
+Baldassarre Boncompagni printed the Latin arithmetic «Dixit Algorizmi» from the Cambridge manuscript Ii.6.5 in the first volume of his *Trattati d'aritmetica* (Rome, 1857), transcribed line by line in [../](../). His own matter is in Italian: the title page, the heading of the text, the folio marks of the manuscript in the margin and six footnotes on the lacunae of the manuscript and on its margin at the end. The files `italian_en.*` give all of it in English.
 
 Read [italian_en.pdf](italian_en.pdf) (3 pages): each line as transcribed, beside its English.
 

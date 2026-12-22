@@ -381,6 +381,7 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [],
  "unresolved": [],
  "observations": [
   "The page number «( 7 )» stands at the head of the page, centred. The page has no signature.",
@@ -401,9 +402,29 @@
    "line": "L20",
    "printed": "mille mille mille millium quinque uicibus",
    "proposed": "mille mille mille mille millium quinque uicibus",
-   "evidence": "the count «quinque uicibus», five times, follows four words for thousand, «mille mille» (L19) and «mille millium» (L20), where each of the other counts of the example agrees with the number of the words that precede it (four, three and two times, L21-L27); a reader of this copy marked the place with a cross and wrote «hier fehlt: mille» in the margin",
+   "evidence": "the count «quinque uicibus», five times, follows four words for thousand, «mille mille» (L19) and «mille millium» (L20), where each of the other counts of the example agrees with the number of the words that precede it (four, three and two times, L21-L27); a reader of this copy marked the place with a cross and wrote «hier fehlt: mille» in the margin; the manuscript (Cambridge, University Library, Ii.6.5, f. 106r in the count of the library) has the same",
    "confidence": "medium",
-   "impact": "the first term of the example reads 1000^5, as the count says; whether the word is missing in the edition or in the manuscript is not shown by the print"
+   "impact": "the first term of the example reads 1000^5, as the count says; the error is of the manuscript"
+  },
+  {
+   "id": "AK02-CN028",
+   "class": "missing word",
+   "line": "L12",
+   "printed": "Quia super tres differentias … residuum fuerit unum",
+   "proposed": "Quia si super tres differentias",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 106r in the count of the library) has the same. «si», if, is missing; the next sentence has it: «Si uero remanserint duo».",
+   "confidence": "high",
+   "impact": "an error of the manuscript; the English translation gives the sense of the proposed reading"
+  },
+  {
+   "id": "AK02-CN029",
+   "class": "wrong word",
+   "line": "L18",
+   "printed": "Due litere",
+   "proposed": "Que litere",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 106r in the count of the library) has the same. Read «Que litere cum collegeris eas», “when you have collected these letters”. The initial was painted in later. The small letter beside it, which told the painter what to paint, looks like a q. «Due» is “two”.",
+   "confidence": "medium",
+   "impact": "an error of the manuscript; the English translation gives the sense of the proposed reading"
   }
  ]
 }

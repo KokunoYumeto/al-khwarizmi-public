@@ -6,7 +6,7 @@ python build_italian_en.py     checks italian_en.tsv against ../anchors.tsv and 
 The edition's own matter is in Italian: the title page, the heading of the text, the folio marks of the Cambridge
 manuscript in the margin and the six footnotes. The build stops unless every line of the title page (frame 3), every
 line of the heading (frame 7, lines 1-4), every note line and every margin note of ../anchors.tsv has exactly one
-English row. The Latin text of the treatise itself is not translated here."""
+English row. The Latin text of the treatise is translated in algoritmi_en.txt."""
 import re
 import subprocess
 import sys
@@ -102,9 +102,8 @@ def main():
 in the first volume of his \textit{Trattati d'aritmetica} (Rome, 1857). His own matter is in Italian: the title page,
 the heading of the text, the folio marks of the manuscript in the margin and six footnotes. Each line is given as this
 repository transcribes it (\texttt{../anchors.tsv}), with its English; the Latin he quotes stands in italics with an
-English rendering in parentheses. The Latin text of the treatise is not translated here: J. N. Crossley and A. S.
-Henry translated the Cambridge manuscript into English («Thus Spake al-Khwārizmī», \textit{Historia Mathematica} 17,
-1990). AI-translated (Claude Opus 5.5 at effort max), 2026; no person has proofread it. Dedicated to the public domain (CC0 1.0).}
+English rendering in parentheses. The Latin text of the treatise is translated in the bilingual reader
+(\texttt{../reader/algoritmi\_la\_en.pdf}). AI-translated (Claude Opus 5.5 at effort max), 2026; no person has proofread it. Dedicated to the public domain (CC0 1.0).}
 \medskip
 """ + "\n".join(body) + "\n\\end{document}\n"
     (HERE / "italian_en.tex").write_text(doc, encoding="utf-8", newline="\n")

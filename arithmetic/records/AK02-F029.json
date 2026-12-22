@@ -387,6 +387,26 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [
+  {
+   "line": "L18",
+   "print": "et .lx. tribus partibus",
+   "manuscript": "ex .lx. tribus partibus",
+   "leaf": "111v"
+  },
+  {
+   "line": "L20",
+   "print": "idest .viii.",
+   "manuscript": "in .viii.",
+   "leaf": "111v"
+  },
+  {
+   "line": "L25",
+   "print": "sicque constitues .viii.",
+   "manuscript": "dicque constitues .viii.",
+   "leaf": "111v"
+  }
+ ],
  "unresolved": [],
  "observations": [
   "The page number «( 23 )» stands at the head of the page, centred. The page has no signature. The editor's footnote (1) stands below the text in the smaller type, and below the footnote a double rule, centred, closes the treatise.",
@@ -407,9 +427,9 @@
    "line": "L03",
    "printed": ".ii.",
    "proposed": "in",
-   "evidence": "the rule names the kind into which the numbers are turned: «si fuerit ultima ex secundis, uerte eos .ii. secunda; et si fuerit ex terciis in tercia», where the second member has «in tercia», into thirds; the first needs «in secunda», into seconds, and two, «.ii.», has no place in a general rule",
+   "evidence": "the rule names the kind into which the numbers are turned: «si fuerit ultima ex secundis, uerte eos .ii. secunda; et si fuerit ex terciis in tercia», where the second member has «in tercia», into thirds; the first needs «in secunda», into seconds, and two, «.ii.», has no place in a general rule; the manuscript (Cambridge, University Library, Ii.6.5, f. 111v in the count of the library) has the same",
    "confidence": "high",
-   "impact": "the rule reads «turn them two seconds» for «turn them into seconds»"
+   "impact": "the rule reads «turn them two seconds» for «turn them into seconds»; the error is of the manuscript"
   },
   {
    "id": "AK02-CN021",
@@ -417,9 +437,9 @@
    "line": "L18",
    "printed": "et",
    "proposed": "ex",
-   "evidence": "three sevenths by four ninths are twelve parts of sixty-three parts of one, «.xii. partes ex .lx. tribus partibus unius», as the division by seven times nine, «septene in nouenis» (L14-L15), gives; «et» makes the sixty-three parts a second quantity beside the twelve",
+   "evidence": "three sevenths by four ninths are twelve parts of sixty-three parts of one, «.xii. partes ex .lx. tribus partibus unius», as the division by seven times nine, «septene in nouenis» (L14-L15), gives; «et» makes the sixty-three parts a second quantity beside the twelve; the manuscript (Cambridge, University Library, Ii.6.5, f. 111v in the count of the library) has «ex .lx. tribus partibus»",
    "confidence": "high",
-   "impact": "the product reads twelve parts and sixty-three parts for twelve sixty-thirds"
+   "impact": "the product reads twelve parts and sixty-three parts for twelve sixty-thirds; the error is of the edition"
   },
   {
    "id": "AK02-CN022",
@@ -427,9 +447,9 @@
    "line": "L20",
    "printed": "idest",
    "proposed": "in",
-   "evidence": "the passage multiplies three and a half by eight and three elevenths: three, one and two are set out for three and a half (L20-L22), and «in alia parte» eight, three and eleven for eight and three elevenths (L24); «tres et dimidium, idest .viii. et tribus partibus .xi.» makes the second number a name of the first, which it is not; «in» names the multiplier, as in «multiplicare .iii. septimas in .iiii.or nouenis» (L10)",
+   "evidence": "the passage multiplies three and a half by eight and three elevenths: three, one and two are set out for three and a half (L20-L22), and «in alia parte» eight, three and eleven for eight and three elevenths (L24); «tres et dimidium, idest .viii. et tribus partibus .xi.» makes the second number a name of the first, which it is not; «in» names the multiplier, as in «multiplicare .iii. septimas in .iiii.or nouenis» (L10); the manuscript (Cambridge, University Library, Ii.6.5, f. 111v in the count of the library) has «in .viii.»",
    "confidence": "high",
-   "impact": "the second factor reads as another name of the first"
+   "impact": "the second factor reads as another name of the first; the error is of the edition"
   }
  ]
 }

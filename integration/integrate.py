@@ -12,7 +12,7 @@ Reads the lanes (algebra, geography, arithmetic, zij, practical, calendar) and t
   - checks the page files against the dispositions, the canonical checkpoints, the checksums of the practical returns,
     the anchors of the critical notes and the files of the figures;
   - writes INTEGRATION_CHECKPOINT.json.
-No translation exists in any lane, so there are no target-language artifacts and nothing to synchronize.
+The English translations in the EN folders of the lanes are not integrated here.
 
 python integrate.py [--out DIR]   (default: this folder; the cold audit writes elsewhere and compares)
 Exit status 1 if a check fails."""

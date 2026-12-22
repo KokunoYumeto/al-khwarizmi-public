@@ -378,6 +378,7 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [],
  "unresolved": [],
  "observations": [
   "The page number «( 14 )» stands at the head of the page, centred. The page has no footnotes and no signature.",
@@ -389,5 +390,16 @@
  "copy_matter": [
   "A reader's notes in pencil: «quod» in the left margin beside L06, with «et» underlined; «quod» in the right margin beside L12 and L13, with «et» underlined in both lines; a mark above «narrauimus» (L21); «quia» in the left margin beside L28, with «quare» underlined. Not part of the edition."
  ],
- "critical_notes": []
+ "critical_notes": [
+  {
+   "id": "AK02-CN037",
+   "class": "missing word",
+   "line": "L24",
+   "printed": "ex eo numero quem diuidis … minus illo quod diuidis",
+   "proposed": "super quem diuidis; super quod diuidis",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 108v in the count of the library) has the same. Read «super quem diuidis» and «super quod diuidis», by which you divide: the remainder is counted in parts named after the divisor, and is less than the divisor, as in the example on p. 16, 136 parts of 324.",
+   "confidence": "high",
+   "impact": "an error of the manuscript; the English translation gives the sense of the proposed reading"
+  }
+ ]
 }

@@ -44,3 +44,8 @@ hec diuersitas in figura quinte litere et sexte, septime quoque
 @critical AK02-CN001 | grammar of the note | N01 | nelle linea 25 | nella linea 25 | the editor's footnote, in Italian, has the plural article «nelle» before the singular «linea», where the sense, «in line 25 of the present page», requires «nella» | high | none: the reference reads the same
 @copy The stamp «Bayerische Staatsbibliothek München», rectangular, in black, at the head of the page above the page number.
 @copy A reader's notes in pencil: L02, a double stroke under «ALGORITMI»; L04, the leaf numbers «102» and «109» struck through, and «104» and «111» written below them; L06, a stroke over «gn» of «dignas»; L11, a stroke like a comma between «suum» and «causa», and a stroke through the «b» of «abre-»; L15, a stroke through the first «s» of «dispersione»; L16, a stroke under «rit» of «algoritmi»; L17, a stroke over «numero». In the right margin, in ink or dark pencil: «algorizmi» beside L05, «| db» beside L11, «| ss» beside L15 and «algorizmi» beside L16. Not part of the edition.
+@ms L05 | DIXIT algoritmi | algorizmi | 104r
+@ms L11 | abreuiationis | adbreuiationis | 104r
+@ms L15 | dispersione | disspersione | 104r
+@ms L24 | potuerit inueniri | poterit inueniri | 104r
+@critical AK02-CN023 | wrong word | L05 | DIXIT algoritmi | algorizmi | the manuscript (Cambridge, University Library, Ii.6.5, f. 104r in the count of the library) has «algorizmi». So also eleven lines below («Dixit algoritmi»). On p. 2 the print itself has «algorizmi». The form «Algoritmi», and with it the title «Algoritmi de numero Indorum», comes from the edition of 1857. | high | an error of the edition; the English translation follows the manuscript

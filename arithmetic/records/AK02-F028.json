@@ -385,6 +385,20 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [
+  {
+   "line": "L09",
+   "print": "minus eo quod uolueris, minue ex ea",
+   "manuscript": "minus eo quod uolueris minuere ex ea",
+   "leaf": "111v"
+  },
+  {
+   "line": "L22",
+   "print": "aliud plus",
+   "manuscript": "a{sup:i}d plus",
+   "leaf": "111v"
+  }
+ ],
  "unresolved": [],
  "observations": [
   "The page number «( 22 )» stands at the head of the page, centred. The page has no footnotes and no signature.",
@@ -396,5 +410,56 @@
  "copy_matter": [
   "A reader's notes in pencil: «quod» in the left margin beside L02, L13 and L31, with «et» underlined in each line; «minuere» in the left margin beside L09 and L10, with «minue» underlined in L09; L09, a tail added below the colon of «ea :»; L12, «super» underlined and «supra» in the right margin; L15, a small stroke after «infra»; L21, «de» and «inde» joined by an arc, with a stroke through the d of «inde»; «etiam?» in the left margin beside L24, with a stroke above «autem»; L27, «Et» underlined, and a brace, a bracket and «quod» in the left margin beside L27-L28. Not part of the edition."
  ],
- "critical_notes": []
+ "critical_notes": [
+  {
+   "id": "AK02-CN048",
+   "class": "wrong word",
+   "line": "L06",
+   "printed": "inuenire fractiones",
+   "proposed": "minuere fractiones",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 111v in the count of the library) has the same. Read «minuere», to subtract: the rule that follows subtracts, as the one before it adds. «inuenire» is “to find”.",
+   "confidence": "high",
+   "impact": "an error of the manuscript; the English translation gives the sense of the proposed reading"
+  },
+  {
+   "id": "AK02-CN049",
+   "class": "wrong word",
+   "line": "L09",
+   "printed": "minus eo quod uolueris, minue ex ea",
+   "proposed": "minus eo quod uolueris minuere ex ea",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 111v in the count of the library) has «minus eo quod uolueris minuere ex ea». “less than what you wish to subtract from it”. In the next clause the manuscript has «minuere» once more, where the print has the form that is needed, «minue».",
+   "confidence": "high",
+   "impact": "an error of the edition; the English translation follows the manuscript"
+  },
+  {
+   "id": "AK02-CN050",
+   "class": "missing word",
+   "line": "L20",
+   "printed": "Et cum duplare",
+   "proposed": "Et cum uolueris duplare",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 111v in the count of the library) has the same. «uolueris», you wish, is missing; the other rules begin «Cum uolueris».",
+   "confidence": "high",
+   "impact": "an error of the manuscript; the English translation gives the sense of the proposed reading"
+  },
+  {
+   "id": "AK02-CN051",
+   "class": "wrong word",
+   "line": "L22",
+   "printed": "aliud plus",
+   "proposed": "aliquid plus",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 111v in the count of the library) has «a(i)d plus». The short form stands for «aliquid», “something”: so the print itself writes it out on p. 6 («aliquid ex numero»). The same holds on p. 20 («uel aliud quod sit») and p. 23 («Quod si aliud diuisum fuerit»). «aliud» is “something else”.",
+   "confidence": "medium",
+   "impact": "an error of the edition; the English translation follows the manuscript"
+  },
+  {
+   "id": "AK02-CN052",
+   "class": "wrong word",
+   "line": "L24",
+   "printed": "a differentia que est supra ipsam",
+   "proposed": "ad differentiam que est supra ipsam",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 111v in the count of the library) has the same. Read «ad differentiam», to the place above it.",
+   "confidence": "high",
+   "impact": "an error of the manuscript; the English translation gives the sense of the proposed reading"
+  }
+ ]
 }

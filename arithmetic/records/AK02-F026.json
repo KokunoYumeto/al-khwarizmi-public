@@ -391,6 +391,7 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [],
  "unresolved": [],
  "observations": [
   "The page number «( 20 )» stands at the head of the page, centred. The page has no footnotes and no signature.",
@@ -409,9 +410,9 @@
    "line": "L23",
    "printed": "per minuta per minuta",
    "proposed": "per minuta",
-   "evidence": "the list names each divisor once: «medietates per medietates», «quarte per quartas», «secunda per secunda», «tercia per tercia» (L22-L24); «per minuta» is printed twice, the second time divided at the end of L23",
+   "evidence": "the list names each divisor once: «medietates per medietates», «quarte per quartas», «secunda per secunda», «tercia per tercia» (L22-L24); «per minuta» is printed twice, the second time divided at the end of L23; the manuscript (Cambridge, University Library, Ii.6.5, f. 111r in the count of the library) has the same",
    "confidence": "medium",
-   "impact": "none on the sense"
+   "impact": "none on the sense; the error is of the manuscript"
   },
   {
    "id": "AK02-CN017",
@@ -419,9 +420,19 @@
    "line": "L32",
    "printed": "duo secunda",
    "proposed": "duo minuta",
-   "evidence": "ten seconds by five minutes, 300 seconds (L25-L27): ten by sixty, 600, divided by 300, gives two after one multiplication by sixty, that is two minutes, one thirtieth of one; the proof on p. 21 (L09-L12) multiplies the two by five minutes and gets ten seconds, which holds for two minutes, where two seconds by five minutes are ten thirds. The text names the quotient seconds again on p. 21 (L01, L10, L11)",
+   "evidence": "ten seconds by five minutes, 300 seconds (L25-L27): ten by sixty, 600, divided by 300, gives two after one multiplication by sixty, that is two minutes, one thirtieth of one; the proof on p. 21 (L09-L12) multiplies the two by five minutes and gets ten seconds, which holds for two minutes, where two seconds by five minutes are ten thirds. The text names the quotient seconds again on p. 21 (L01, L10, L11); the manuscript (Cambridge, University Library, Ii.6.5, f. 111r in the count of the library) has the same",
    "confidence": "high",
-   "impact": "the quotient is named seconds for minutes; the figure two is right"
+   "impact": "the quotient is named seconds for minutes; the figure two is right; the error is of the manuscript"
+  },
+  {
+   "id": "AK02-CN047",
+   "class": "wrong word",
+   "line": "L01",
+   "printed": "figurare",
+   "proposed": "figurauere",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 110v in the count of the library) has the same. Read «figurauere», they figured: the clause has no other verb.",
+   "confidence": "high",
+   "impact": "an error of the manuscript; the English translation gives the sense of the proposed reading"
   }
  ]
 }

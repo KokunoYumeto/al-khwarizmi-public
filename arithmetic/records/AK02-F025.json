@@ -428,6 +428,20 @@
   }
  ],
  "variants": [],
+ "manuscript_readings": [
+  {
+   "line": "L05",
+   "print": "erunt .x.lv.",
+   "manuscript": "erunt .lxv.",
+   "leaf": "110v"
+  },
+  {
+   "line": "L31",
+   "print": "uel ergo peruenerint",
+   "manuscript": "uel quo peruenerint",
+   "leaf": "110v"
+  }
+ ],
  "unresolved": [],
  "observations": [
   "The page number «( 19 )» stands at the head of the page, centred. The page has no footnotes and no signature.",
@@ -447,9 +461,9 @@
    "line": "L05",
    "printed": ".xlv. with .c. set above",
    "proposed": ".c.lxv.",
-   "evidence": "two degrees are 120 minutes (L04), and with the forty-five minutes they make 165, the number multiplied in L14, «.c. lxv.»; the print has «xlv», forty-five, with «.c.» set above between the x and the l, which read as c added to xlv is 145",
+   "evidence": "two degrees are 120 minutes (L04), and with the forty-five minutes they make 165, the number multiplied in L14, «.c. lxv.»; the print has «xlv», forty-five, with «.c.» set above between the x and the l, which read as c added to xlv is 145; the manuscript (Cambridge, University Library, Ii.6.5, f. 110v in the count of the library) has «erunt .lxv.», with «.c.» above, that is 165",
    "confidence": "high",
-   "impact": "the sum of the minutes reads forty-five with an added hundred; the working continues with 165"
+   "impact": "the sum of the minutes reads forty-five with an added hundred; the working continues with 165; the error is of the edition"
   },
   {
    "id": "AK02-CN015",
@@ -457,9 +471,19 @@
    "line": "L12",
    "printed": ".xi. milia quadringenta secunda",
    "proposed": ".xi. milia quadringenta .xxx. secunda",
-   "evidence": "190 minutes are 11400 seconds (L10-L11), and the thirty seconds added in L11 make 11430; the product that follows (L14-L16), 1885950 thirds, is 11430 by 165, where 11400 by 165 is 1881000",
+   "evidence": "190 minutes are 11400 seconds (L10-L11), and the thirty seconds added in L11 make 11430; the product that follows (L14-L16), 1885950 thirds, is 11430 by 165, where 11400 by 165 is 1881000; the manuscript (Cambridge, University Library, Ii.6.5, f. 110v in the count of the library) has the same",
    "confidence": "high",
-   "impact": "the number of seconds reads 11400 for 11430; the product is computed from 11430"
+   "impact": "the number of seconds reads 11400 for 11430; the product is computed from 11430; the error is of the manuscript"
+  },
+  {
+   "id": "AK02-CN046",
+   "class": "wrong word",
+   "line": "L31",
+   "printed": "uel ergo peruenerint",
+   "proposed": "uel quo peruenerint",
+   "evidence": "the manuscript (Cambridge, University Library, Ii.6.5, f. 110v in the count of the library) has «uel quo peruenerint». “or to where they come”. «ergo» is “therefore”.",
+   "confidence": "high",
+   "impact": "an error of the edition; the English translation follows the manuscript"
   }
  ]
 }
