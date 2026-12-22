@@ -4,7 +4,7 @@ Source-faithful digital editions of the works of Muḥammad ibn Mūsā al-Khwār
 
 ## Published
 
-All the editions are public on GitHub, in [KokunoYumeto/al-khwarizmi-public](https://github.com/KokunoYumeto/al-khwarizmi-public).
+All the editions are public on GitHub, in [KokunoYumeto/al-khwarizmi-public](https://github.com/KokunoYumeto/al-khwarizmi-public). The arithmetic, in Latin and English, is also on Hexagon: [2612.05820](https://hexagonmath.org/2612.05820).
 
 ## Errata of the printed editions
 
