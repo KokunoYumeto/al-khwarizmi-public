@@ -36,7 +36,7 @@
   {
    "lane": "arithmetic",
    "work": "AK02",
-   "sealed_commit": "079da9258a9d748ae114cf3632f6a9f0c2c25661",
+   "sealed_commit": "5528a2eaabca0c8569daa209353190018005db59",
    "canonical_source_checkpoint_sha256": "8f0003e00e0e88f03e5350ceab85ed743e6641e9820cd5e47341670c9f06efc3",
    "units": 30,
    "page_files": 30,
