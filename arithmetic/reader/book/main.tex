@@ -20,7 +20,10 @@
 \usepackage{bookmark}
 \usepackage[user,abspage,lastpage]{zref}
 \input{glyphtounicode}\pdfgentounicode=1
-\newunicodechar{ʿ}{\textquoteleft}\newunicodechar{ḥ}{\d{h}}\newunicodechar{Ḫ}{\leavevmode\setbox0\hbox{H}\rlap{\hbox to\wd0{\hss\raisebox{-1.45ex}{\u{}}\hss}}H}
+% letters that the font builds from a letter and an accent: their Unicode character goes with them, so that the names can be searched and copied
+\newcommand{\Real}[2]{\leavevmode\pdfliteral page{/Span<</ActualText<FEFF#1>>>BDC}#2\pdfliteral page{EMC}}
+\newunicodechar{ā}{\texorpdfstring{\Real{0101}{\=a}}{\=a}}\newunicodechar{ī}{\texorpdfstring{\Real{012B}{\=\i}}{\=\i}}\newunicodechar{ū}{\texorpdfstring{\Real{016B}{\=u}}{\=u}}
+\newunicodechar{ʿ}{\Real{02BF}{\textquoteleft}}\newunicodechar{ḥ}{\Real{1E25}{\setbox0\hbox{h}\textcompwordmark\rlap{\hbox to\wd0{\hss\raisebox{-.52ex}{.}\hss}}h}}\newunicodechar{Ḫ}{\Real{1E2A}{\setbox0\hbox{H}\rlap{\hbox to\wd0{\hss\raisebox{-1.45ex}{\u{}}\hss}}H}}
 \input{style}
 \newcommand{\Unit}[1]{\par\AtKey{#1}\ignorespaces}
 \begin{document}

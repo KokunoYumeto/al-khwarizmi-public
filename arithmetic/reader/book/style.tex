@@ -20,7 +20,7 @@
 \makeatletter\def\ps@readingfirst{\def\@oddhead{\FirstPagetrue\TextHead}\let\@evenhead\@oddhead\def\@oddfoot{\Foot}\let\@evenfoot\@oddfoot}\makeatother
 \newcommand{\Here}{la}\newcommand{\Other}{en}\newcommand{\HereName}{Latin}\newcommand{\OtherName}{English}
 \newcommand{\ToLatin}{\renewcommand{\Here}{la}\renewcommand{\Other}{en}\renewcommand{\HereName}{Latin}\renewcommand{\OtherName}{English}}
-\newcommand{\ToEnglish}{\renewcommand{\Here}{en}\renewcommand{\Other}{la}\renewcommand{\HereName}{English}\renewcommand{\OtherName}{Latin}}
+\newcommand{\ToEnglish}{\renewcommand{\Here}{en}\renewcommand{\Other}{la}\renewcommand{\HereName}{English}\renewcommand{\OtherName}{Latin}\EnglishHyphens}
 \makeatletter
 \newcommand{\TextHead}{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\edef\Cur{\topmarks\PrintMarks}\ifFirstPage\edef\Cur{\firstmarks\PrintMarks}\fi%
  \Go{cover}{\bfseries Algoritmi de numero Indorum}\quad\HereName\enspace\textcolor{Hairline}{/}\enspace p.~\Cur\hfil
@@ -44,6 +44,7 @@
 \newcommand{\Bn}[2]{\textsuperscript{(1)}\begingroup\footnotetext{\small(1)\enspace\textsf{\footnotesize[p.~#1]}\enspace #2}\endgroup}
 \newcommand{\Br}[1]{\ensuremath{\overline{\mbox{#1}}}}
 \newcommand{\LatinHyphens}{\ifcsname l@latin\endcsname\language\csname l@latin\endcsname\fi\lefthyphenmin=2 \righthyphenmin=2 }
+\newcommand{\EnglishHyphens}{\ifcsname l@english\endcsname\language\csname l@english\endcsname\fi\lefthyphenmin=2 \righthyphenmin=3 }
 \newcommand{\Ital}[1]{{\ifcsname l@italian\endcsname\language\csname l@italian\endcsname\fi #1}}
 \newcommand{\LA}[1]{{\LatinHyphens #1}}
 \setlength\parindent{1.35em}\setlength\emergencystretch{3em}\setlength{\skip\footins}{12pt plus 3pt minus 3pt}
