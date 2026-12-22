@@ -2,6 +2,10 @@
 
 Source-faithful digital editions of the works of Muḥammad ibn Mūsā al-Khwārizmī (fl. c. 820) that survive in accessible witnesses, each witness in its own language and layer: the Arabic text where it survives, the Latin recensions where the Arabic is lost, and every editor's matter credited as such. The plan, the witnesses and the sessions are in [controls/](controls/), the project packet: [the boundary of the corpus](controls/00_READ_FIRST.md), [the session map](controls/05_SESSION_MAP.tsv), [the source gate](controls/04_SOURCE_GATE_AND_WITNESS_MAP.tsv).
 
+## The works in one book
+
+**[al-Khwārizmī: Arithmetic, Algebra, Astronomical Tables](book/al-khwarizmi_ar_la_de_en.pdf)** (856 pages, in [book/](book/)): the Latin arithmetic; the *Algebra* in Arabic, in the Latin of Gerard of Cremona and in Rosen's English, with Ruska's study of it; the astronomical tables with Suter's introduction and commentary. Everything stands beside an English translation, with links between the languages, a glossary with references, and the LaTeX source.
+
 ## Published
 
 All the editions are public on GitHub, in [KokunoYumeto/al-khwarizmi-public](https://github.com/KokunoYumeto/al-khwarizmi-public). The arithmetic, in Latin and English, is also on Hexagon: [2612.05820](https://hexagonmath.org/2612.05820).
