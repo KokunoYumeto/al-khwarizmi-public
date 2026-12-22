@@ -1,0 +1,139 @@
+% The look of the Noether reading edition, for the works of al-Khwarizmi and their commentators.
+\definecolor{Ink}{HTML}{182D3E}\definecolor{Sea}{HTML}{185966}\definecolor{Ochre}{HTML}{88471F}\definecolor{Hairline}{HTML}{A8BCC0}\definecolor{Faint}{HTML}{8A9AA3}
+\newcommand{\Pre}{Khwarizmi-}
+\hypersetup{pdflinkmargin=0pt,pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Sea,urlcolor=Sea}
+\pdfinfoomitdate=1 \pdftrailerid{} \pdfsuppressptexinfo=15
+\renewcommand*{\HyperDestNameFilter}[1]{\Pre#1}
+\makeatletter
+% ---- characters and scripts
+\newcommand{\Uni}[2]{\ifmmode\text{\Real{#1}{#2}}\else\Real{#1}{#2}\fi}
+\newcommand{\Real}[2]{\leavevmode\pdfliteral page{/Span<</ActualText<FEFF#1>>>BDC}#2\pdfliteral page{EMC}}
+\newcommand{\DotB}[1]{\setbox0\hbox{#1}\rlap{\hbox to\wd0{\hss\raisebox{-.52ex}{.}\hss}}#1}
+\newcommand{\BrB}[1]{\setbox0\hbox{#1}\rlap{\hbox to\wd0{\hss\raisebox{-1.45ex}{\u{}}\hss}}#1}
+\newcommand{\Ast}[1]{{\normalfont\upshape#1}}
+\newcommand{\Vulg}[2]{\textsuperscript{#1}\kern-.1em/\kern-.12em\textsubscript{#2}}
+\newcommand{\Asterism}{\raisebox{-.35ex}{\shortstack{\(\ast\)\\[-.9ex]\(\ast\,\ast\)}}}
+\TeXXeTstate=1
+\newdimen\Sc@dim
+\newcommand{\ScaleText}[1]{\Sc@dim=#1\dimexpr\f@size\p@\relax\Sc@dim=2\Sc@dim\Sc@cnt=\numexpr\Sc@dim/65536\relax\Sc@dim=.5\dimexpr\Sc@cnt\p@\relax\fontsize{\strip@pt\Sc@dim}{\f@baselineskip}\selectfont}
+\newcount\Sc@cnt
+\newcommand{\RtoL}[1]{\leavevmode{\GS@rtltrue\beginR#1\endR}}
+\newcommand{\AR}[1]{\leavevmode{\ScaleText{1.14}\GlyphFace{AR}\GS@rtltrue\beginR#1\GS@flush\endR}}
+\newcommand{\Wd}[2]{\leavevmode\begingroup\GlyphFace{#1}\ifcsname GS@u@#1@\detokenize{#2}\endcsname\edef\GS@word{\csname GS@u@#1@\detokenize{#2}\endcsname}\else\def\GS@word{#2}\fi\GS@flush\endgroup}
+\newcommand{\WK}[3]{\expandafter\gdef\csname GS@u@#1@\detokenize{#2}\endcsname{#3}}
+\newcommand{\Gr}[1]{{\fontencoding{LGR}\selectfont\hyphenchar\font=-1 #1}}
+\DeclareFontFamily{U}{eur}{\skewchar\font'177}\DeclareFontShape{U}{eur}{m}{n}{<-6>eurm5<6-8>eurm7<8->eurm10}{}
+\newcommand{\ThetaTwo}{{\fontencoding{U}\fontfamily{eur}\fontseries{m}\fontshape{n}\selectfont\char35}}
+\newcommand{\Over}[1]{\leavevmode\vbox{\hrule\@height.4\p@\kern1.1\p@\hbox{#1}}}
+% ---- anchors and links
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{--}}
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=\Pre#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\Subhead}[1]{\par\addvspace{12pt}\needspace{5\baselineskip}\noindent{\large\bfseries\color{Ink}#1}\par\nobreak\smallskip}
+% ---- the works and their languages. \OpenWork{key}{short name}{languages}; \Enter{language}{the language that the page numbers in the margin lead to}
+\newcommand{\OtherKey}{\Cur\PgMarks}\newmarks\FolMarks\newmarks\PgMarks\newmarks\UnMarks\newif\ifFirstPage
+\newcommand{\WorkKey}{}\newcommand{\WorkName}{}\newcommand{\WorkLangs}{}\newcommand{\Here}{en}\newcommand{\Other}{en}
+\def\L@ar{Arabic}\def\L@la{Latin}\def\L@en{English}\def\L@de{German}\def\L@it{Italian}
+\newcommand{\LangName}[1]{\csname L@#1\endcsname}
+\newcommand{\OpenWork}[3]{\renewcommand{\OtherKey}{\Cur\PgMarks}\renewcommand{\WorkKey}{#1}\renewcommand{\WorkName}{#2}\renewcommand{\WorkLangs}{#3}}
+\newcommand{\Enter}[2]{\clearpage\renewcommand{\Here}{#1}\renewcommand{\Other}{#2}\setcounter{footnote}{0}\marks\UnMarks{}}
+\newcommand{\Cur}[1]{\ifFirstPage\firstmarks#1\else\topmarks#1\fi}
+\newcommand{\HeadLine}[2]{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\Go{cover}{\bfseries al-Khwārizmī}\quad #1\hfil #2}\kern4pt\Rule}}
+\newcommand{\OtherLinks}[1]{\@for\LC:=\WorkLangs\do{\ifx\LC\Here\else\quad\edef\@tempa{\WorkKey-\LC-#1}\Go{\@tempa}{\LangName{\LC}}\fi}}
+\newcommand{\UnitWord}{\if\relax\detokenize\expandafter{\firstmarks\UnMarks}\relax\else\enspace\textcolor{Hairline}{/}\enspace\firstmarks\UnMarks\fi}
+\def\ps@text{\def\@oddhead{\HeadLine{\WorkName\enspace\textcolor{Hairline}{/}\enspace\LangName{\Here}\UnitWord}{\Go{contents}{Contents}\quad\textcolor{Hairline}{\textbar}\enspace p.~\Cur\PgMarks\OtherLinks{\OtherKey}}}\let\@evenhead\@oddhead\def\@oddfoot{\Foot}\let\@evenfoot\@oddfoot}
+\def\ps@textfirst{\ps@text\def\@oddhead{\HeadLine{\WorkName\enspace\textcolor{Hairline}{/}\enspace\LangName{\Here}}{\Go{contents}{Contents}}}}
+\def\ps@guide{\def\@oddhead{\HeadLine{}{\Go{contents}{Contents}\GuideLinks}}\let\@evenhead\@oddhead\def\@oddfoot{\Foot}\let\@evenfoot\@oddfoot}
+\newcommand{\GuideLinks}{}
+\newcommand{\Foot}{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}
+\long\def\@makefntext#1{\noindent\hangindent=1.7em\hangafter=1 \hb@xt@1.7em{\hss\@makefnmark\kern.35em}#1}
+\makeatother
+% ---- the margins: the pages of the print, at the height of the line
+\newcommand{\SideR}[1]{\vbox to 0pt{\vss\hbox to\hsize{\hfil\rlap{\hskip 4.5mm\normalfont\sffamily\footnotesize #1}}\kern\dp\strutbox}}
+\newcommand{\SideL}[1]{\vbox to 0pt{\vss\hbox to\hsize{\llap{\normalfont\sffamily\footnotesize #1\hskip 4.5mm}\hfil}\kern\dp\strutbox}}
+\newcommand{\Pg}[1]{\leavevmode\strut\AtKey{\WorkKey-\Here-#1}\marks\PgMarks{#1}\vadjust{\SideR{\Go{\WorkKey-\Other-#1}{#1}}}}
+\newcommand{\PgHid}[1]{\AtKey{\WorkKey-\Here-#1}\marks\PgMarks{#1}}
+% ---- headings, paragraphs, notes
+\newcommand{\LangTitle}[4]{\noindent\Drop{\WorkKey-\Here-start}{0}{#4}\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\raggedright\noindent #2\par}\vskip 5pt{\large\noindent\raggedright #3\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\ChHead}[4]{\par\addvspace{20pt plus 6pt minus 4pt}\needspace{6\baselineskip}\noindent\Drop{\WorkKey-\Here-#1}{1}{#3}\marks\UnMarks{\unexpanded{#4}}{\Large\bfseries\color{Ink}\raggedright\strut#2\par}\nobreak\vskip 7pt\nobreak}
+\newcommand{\ShHead}[4]{\par\addvspace{15pt plus 5pt minus 3pt}\needspace{5\baselineskip}\noindent\Drop{\WorkKey-\Here-#1}{2}{#3}\marks\UnMarks{\unexpanded{#4}}{\large\bfseries\color{Ink}\raggedright\strut#2\par}\nobreak\vskip 5pt\nobreak}
+\newcommand{\Un}[1]{\par\noindent\AtKey{\WorkKey-\Here-u#1}\vadjust{\SideL{\scriptsize\Go{\WorkKey-\Other-u#1}{\textcolor{Faint}{#1}}}}}
+\newcommand{\Note}[1]{\footnote{#1}}
+\newcommand{\Fig}[1]{\par\addvspace{10pt plus 3pt}\noindent\hbox to\linewidth{\hfil#1\hfil}\par\addvspace{12pt plus 3pt}}
+\newcommand{\LatinHyphens}{\ifcsname l@latin\endcsname\language\csname l@latin\endcsname\fi\lefthyphenmin=2 \righthyphenmin=2 }
+\newcommand{\EnglishHyphens}{\ifcsname l@english\endcsname\language\csname l@english\endcsname\fi\lefthyphenmin=2 \righthyphenmin=3 }
+\newcommand{\GermanHyphens}{\ifcsname l@ngerman\endcsname\language\csname l@ngerman\endcsname\fi\lefthyphenmin=2 \righthyphenmin=2 }
+\setlength\parindent{1.35em}\setlength\parskip{4pt plus 1.5pt}\setlength\emergencystretch{3em}\setlength{\skip\footins}{12pt plus 3pt minus 3pt}
+\widowpenalty=3000 \clubpenalty=3000 \brokenpenalty=2500 \raggedbottom \frenchspacing
+\makeatletter\newcommand{\EndRtl}{\GS@rtlfalse\def\GS@rpar{}}\makeatother
+% ---- cover, contents, appendix
+\newcommand{\Work}[2]{\par\noindent\hangindent=1.4em\hangafter=1 \AtKey{w-#1}#2\par\vskip 3pt}
+\newcommand{\Cell}[2]{\vtop{\hsize=#1\parindent=0pt\raggedright\strut#2\strut}}
+\newcommand{\CPage}[1]{\hbox to 14mm{\hfil\if\relax\detokenize{#1}\relax\textcolor{Hairline}{–}\else\Go{#1}{\PageFor{#1}}\fi}}
+\newcommand{\GRow}[4]{\par\noindent\hbox to\linewidth{\Cell{38mm}{\emph{#1}}\hskip3mm\Cell{34mm}{#2}\hskip3mm\Cell{44mm}{#3}\hskip3mm\Cell{30mm}{#4}\hfil}\par\vskip 1.5pt\Rule\vskip 1.5pt}
+\newcommand{\MRow}[3]{\par\noindent\hbox to\linewidth{\Cell{12mm}{#1}\hskip3mm\Cell{68mm}{#2}\hskip4mm\Cell{68mm}{#3}\hfil}\par\vskip 1pt\Rule\vskip 1pt}
+% ---- the astronomical tables: a printed page of tables is one page; readings of the manuscripts after each chapter
+\makeatletter
+\newcommand{\PrMark}[1]{\nobreak\hbox{\textsuperscript{\normalfont\footnotesize#1)}}}
+\newcommand{\PrText}[3]{\begingroup\def\@thefnmark{}\long\def\@makefntext##1{\normalfont\footnotesize\noindent\hangindent=1.7em\hangafter=1 ##1}\@footnotetext{\hbox to 1.7em{#1)\hss}{\sffamily\scriptsize[#2]}\enspace #3}\endgroup}
+\makeatother
+\newcommand{\PrNote}[3]{\PrMark{#1}\PrText{#1}{#2}{#3}}
+\newcommand{\Name}[1]{\textls[60]{#1}}
+\newcommand{\Mg}[1]{\leavevmode\vadjust{\SideL{\scriptsize\textcolor{Faint}{#1}}}}
+\newcommand{\Vm}[2]{\textsuperscript{\hyperlink{zi-v-#1-#2}{\textcolor{Faint}{#2}}}}
+\newcommand{\Vn}[2]{\hypertarget{zi-v-#1-#2}{}\textsuperscript{#2}\,}
+\newcommand{\AppP}[1]{{\sffamily\bfseries\scriptsize p.~#1}\enspace}
+\newcommand{\Appar}[1]{\par\addvspace{4pt}{\noindent\hbox to 22mm{\color{Hairline}\leaders\hrule height .4pt\hfil}\par\nobreak\vskip 2pt\noindent\footnotesize\emergencystretch=3em #1\par}\addvspace{4pt}}
+\newcommand{\LCen}[1]{\par\addvspace{5pt plus 2pt}{\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\noindent#1\par}\addvspace{5pt plus 2pt}}
+\newcommand{\Colm}[2]{\par\addvspace{5pt}\noindent{\sffamily\scriptsize\color{Ochre}[#1]}\enspace #2\par}
+\newcommand{\Entry}[1]{\par{\parskip=1.5pt plus .5pt\relax\noindent\hangindent=1.5em\hangafter=1 #1\par}}
+\newcommand{\TTab}[3]{\par\addvspace{6pt plus 2pt}\noindent#1\hbox to\linewidth{\hfil\adjustbox{max width=.97\linewidth}{\small\begin{tabular}{@{}#2@{}}#3\end{tabular}}\hfil}\par\addvspace{6pt plus 2pt}}
+\newcommand{\Stk}[2]{\begin{tabular}[b]{@{}c@{}}{\tiny #1}\\[-4pt]#2\end{tabular}}
+\newcommand{\FracT}[2]{\ensuremath{\displaystyle\frac{\text{#1}}{\text{#2}}}}
+\newcommand{\CaseFrac}[2]{\ensuremath{\textstyle\frac{\text{\scriptsize #1}}{\text{\scriptsize #2}}}}
+\newcommand{\SmallStack}[2]{\begin{tabular}[c]{@{}c@{}}\footnotesize #1\\[-4pt]\footnotesize #2\end{tabular}}
+\newsavebox{\TPbox}\newcommand{\ZTn}{}\newcommand{\ZTkey}{}\newcommand{\ZV}{{\color{Hairline}\vrule width .5pt}}\newcommand{\ZH}{\noalign{{\color{Hairline}\hrule height .6pt}\vskip .8pt}}
+\newcommand{\Z}{\phantom{0}}
+\newcommand{\Fit}[3]{\scalebox{#1}{\parbox[t]{#2}{\centering #3}}}
+\newcommand{\ZC}[1]{\par{\centering\small #1\par}\vskip 3pt}
+\newenvironment{ZTab}[4]{\clearpage\gdef\ZTn{#1}\gdef\ZTkey{#3\marks\UnMarks{#4}}\begin{lrbox}{\TPbox}\begin{minipage}[t]{#2}\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}\setlength{\tabcolsep}{0pt}\renewcommand{\arraystretch}{1.13}}%
+ {\end{minipage}\end{lrbox}\noindent\ZTkey\Pg{\ZTn}\par\nobreak\vskip-\baselineskip\noindent\hbox to\linewidth{\hfil\adjustbox{min width=\linewidth,max width=\linewidth,max totalheight=.965\textheight}{\usebox{\TPbox}}\hfil}\par}
+\newcommand{\TabStart}{\clearpage\newgeometry{left=15mm,right=17mm,top=20mm,bottom=17mm,headheight=16pt,headsep=9pt,footskip=20pt}\setcounter{footnote}{0}\let\CurOld\Cur\let\Cur\firstmarks}
+\newcommand{\TabEnd}{\clearpage\restoregeometry\let\Cur\CurOld}
+\newcommand{\ZL}{\raggedright\hspace*{.8mm}}\newcommand{\EH}[2]{\vtop to0pt{}\hbox to#1{\hss\parbox[b]{\dimexpr#1-1.6mm\relax}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #2}\hss}}
+\IfFileExists{figures.tex}{\input{figures}}{}
+\def\SuAries{\Ast{\aries}}
+% ---- the arithmetic: leaves of the manuscript in the inner margin, our notes by number, Boncompagni's own notes at the foot
+\makeatletter
+\newcommand{\UA}[1]{\leavevmode\AtKey{\WorkKey-\Here-u#1}}
+\newcommand{\Lf}[1]{\leavevmode\strut\textcolor{Ochre}{\textbar}\kern.12em\vadjust{\SideL{\textcolor{Ochre}{#1}}}}
+\newcommand{\LfFirst}[1]{\leavevmode\strut\vadjust{\SideL{\textcolor{Ochre}{#1}}}}
+\newcommand{\Nt}[1]{\leavevmode\AtKey{\WorkKey-\Here-n#1}\textsuperscript{\normalfont\sffamily\hyperlink{\WorkKey-note-#1}{\textcolor{Sea}{#1}}}}
+\newcommand{\Gap}{\hbox{.\kern.28em.\kern.28em.\kern.28em.}}
+\newcommand{\Bn}[2]{\textsuperscript{(1)}\begingroup\def\@thefnmark{}\long\def\@makefntext##1{\normalfont\footnotesize\noindent\hangindent=1.7em\hangafter=1 ##1}\@footnotetext{\hbox to 1.7em{(1)\hss}{\sffamily\scriptsize[#1]}\enspace #2}\endgroup}
+\makeatother
+\newcommand{\Br}[1]{\ensuremath{\overline{\mbox{#1}}}}
+\newcommand{\Ital}[1]{{\ifcsname l@italian\endcsname\language\csname l@italian\endcsname\fi #1}}
+\newcommand{\LA}[1]{{\LatinHyphens #1}}
+\newcommand{\MsTag}{{\sffamily\footnotesize\color{Ochre}Ms}~}\newcommand{\MsHas}[1]{\quad\MsTag«\LA{#1}»}\newcommand{\MsSame}{\quad\MsTag the same}
+\newcommand{\NRow}[6]{\par\noindent\begin{minipage}{\linewidth}\vskip 3.6pt\small\AtKey{ar-note-#1}\makebox[.055\linewidth][l]{\sffamily\color{Ochre}#1}\makebox[.115\linewidth][l]{\sffamily\footnotesize #2}%
+ \parbox[t]{.695\linewidth}{\raggedright\strut«\LA{#3}»#4\quad #5\strut}\hfill\parbox[t]{.115\linewidth}{\raggedleft\sffamily\footnotesize\strut #6\strut}\vskip 3.6pt\end{minipage}\par\nointerlineskip\Rule}
+% a line of the contents: title in English and in the original, the pages in the languages
+\newcommand{\CRow}[4]{\par\noindent\hbox to\linewidth{\vtop{\hsize=112mm\parindent=0pt\raggedright\strut#1\par{\small\itshape #2\strut\par}}\hfil\CPage{#3}\CPage{#4}}\par\vskip 2pt\Rule\vskip 2pt}
+% Rosen's Algebra: the pages of his English in the right margin; in the left margin the pages of the Arabic text, as he prints them
+\newcommand{\PgE}[1]{\leavevmode\strut\AtKey{\WorkKey-\Here-#1}\marks\PgMarks{#1}\vadjust{\SideR{\textcolor{Faint}{#1}}}}
+\newcommand{\PgN}[1]{}
+\newcommand{\Fol}[1]{\leavevmode\AtKey{\WorkKey-\Here-f#1}\marks\FolMarks{#1}\vadjust{\SideL{\scriptsize\Go{\WorkKey-\Other-#1}{(#1)}}}}
+\newcommand{\NoteAgain}[1]{\footnotemark[#1]}
+\newcommand{\Place}[1]{\par\addvspace{11pt plus 3pt minus 2pt}\needspace{4\baselineskip}{\centering #1\par}\nobreak\vskip 4pt\nobreak\noindent\ignorespaces}
+\newcommand{\ArPar}[1]{\par\addvspace{5pt}{\leftskip=7mm\rightskip=7mm\begin{RightToLeft}{AR}\noindent\ScaleText{1.14}#1\end{RightToLeft}}\par\addvspace{5pt}}
+\newcommand{\ArVerse}[3]{\par\noindent#1\hbox to\linewidth{\hfil\hbox to 60mm{\hfil\AR{#3}}\hskip 8mm\hbox to 60mm{\hfil\AR{#2}}\hfil}\par}
+\newcommand{\SkVerse}[3]{\par\noindent#1\hskip 14mm #2\par\nobreak\noindent\hskip 24mm #3\par}
+\newcommand{\Disp}[1]{\par\noindent\hskip 14mm #1\par}
+\newcommand{\NPar}{\par\hangindent=1.35em\hangafter=0\noindent\ignorespaces}
+\newcommand{\FolP}[1]{\leavevmode\AtKey{\WorkKey-\Here-f#1}\marks\FolMarks{#1}\vadjust{\SideL{\scriptsize\textcolor{Faint}{(#1)}}}}
+\newcommand{\NLead}{\lineskiplimit=1pt\lineskip=2pt }

@@ -1,0 +1,1131 @@
+% Rosen 1831: the notes at the foot of the pages.
+% @n PAGE MARK ; text lines; "> " a displayed line ("&" aligns); <a/b> small fraction, [[a//b]] fraction; @v values for the check; @t a small table; @e remark on the print
+@n vi *
+I am indebted to the kindness of my friend Mr. <<Gustav Fluegel>> of Dresden, for a most interesting extract from this part of <<Haji Khalfa’s>> work. Complete manuscript copies of the كشف الظنون are very scarce. The only two which I have hitherto had an opportunity of examining (the one bought in Egypt by Dr. <<Ehrenberg>>, and now deposited in the Royal Library at Berlin—the other among <<Rich’s>> collection in the British Museum) are only abridgments of the original compilation, in which the quotation of the initial words of each work is generally omitted. The prospect of an edition and Latin translation of the complete original work, to be published by Mr. <<Fluegel>>, under the auspices of the Oriental Translation Committee, must under such circumstances be most gratifying to all friends of Asiatic literature.
+@n vii *
+تاريخ الحكماء, written in the twelfth century. <<Casiri>> *Bibliotheca Arabica Escurialensis,* <<t. i>>. 426. 428.
+@n vii †
+The first of these marginal notes stands at the top of the first page of the manuscript, and reads thus: هذا اول كتاب وضع في الجبر والمقابلة في الاسلام ولهذا ذكر فيه من كل فن طرفا ليفيد الاصول في الجبر والمقابلة “This is the first book written on (the art of calculating by) completion and reduction by a Mohammedan: on this account the author has introduced into it rules of various kinds, in order to render useful the very rudiments of Algebra.” The other scholium stands farther on: it is the same to which I have referred in my notes to the Arabic text, p. 177.
+@n viii *
+Related by <<Ebn al Adami>> in the preface to his astronomical tables. <<Casiri, i>>. 427, 428. <<Colebrooke>>, Dissertation, &c. p. lxiv. lxxii.
+@n ix *
+See <<Diophantus>>, Introd. § <<ii>>. and Book iv. problems 32 and 33.
+@n ix †
+*Lilavati,* p. 29, *Vijaganita,* p. 347, of Mr. <<Colebrooke’s>> translation.
+@n ix ‡
+<<Casiri>> *Bibl. Arab. Escur.* <<i>>. 433. <<Colebrooke’s>> Dissertation, &c. p. lxxii.
+@n xi *
+The father of the latter, <<Musa ben Shaker>>, whose native country I do not find recorded, had been a robber or bandit in the earlier part of his life, but had afterwards found means to attach himself to the court of the Caliph <<Al-Mamun>>; who, after <<Musa’s>> death, took care of [p xii]the education of his three sons, <<Mohammed, Ahmed>>, and <<Al Hassan>>. (<<Abilfaragii>> *Histor. Dyn.* p. 280. <<Casiri, i>>. 386. 418). Each of the sons subsequently distinguished himself in mathematics and astronomy. We learn from <<Abulfaraj>> (*l. c.* p. 281) and from <<Ebn Khallikan>> (art. ثابت بن قرة) that <<Thabet ben Korrah>>, the well-known translator of the Almagest, was indebted to <<Mohammed>> for his introduction to <<Al Motaded>>, and the men of science at the court of that caliph. <<Ebn Khallikan’s>> words are: فخرج من حرّان ونزل كَفْرَتُوثَا واقام بها مدة الي ان قدم محمد بن موسي من بلاد الروم راجعا الي بغداد فاجتمع به فرأه فاضلا فصيحا فاستصحبه الي بغداد وأنزله في داره ووصله بالخليفة فادخله في جملة المنجمين “(<<Thabet ben Korrah>>) left Harran, and established himself at Kafratutha, where he remained till <<Mohammed ben Musa>> arrived there, on his return from the Greek dominions to Bagdad. The latter became acquainted with <<Thabet>> and on seeing his skill and sagacity, invited <<Thabet>> to accompany him to Bagdad, where <<Mohammed>> made him lodge at his own house, introduced him to the Caliph, and procured him an appointment in the body of astronomers.” <<Ebn Khallikan>> here speaks of <<Mohammed ben Musa>> as of a well-known individual: he has however devoted no special article to an account of his life. It is possible [p xiii]that the tour into the provinces of the Eastern Roman Empire here mentioned, was undertaken in search of some ancient Greek works on mathematics or astronomy.
+@n xiv *
+Wherever I have met with this name, it is written without the diacritical points المرٮحڡى, and my pronunciation rests on mere conjecture.
+@n xiv †
+الحراعى (?)
+@n 6 *
+By the word root, is meant the simple power of the unknown quantity.
+@n 6 †
+> cx^2=bx \qquad cx^2=a \qquad bx=a
+@n 6 ‡
+@v x=5
+> x^2=5x \qquad \therefore x=5
+@n 6 §
+@v x=12
+> <x^2/3>=4x \qquad \therefore x^2=12x \qquad \therefore x=12
+@n 6 ‖
+@v x=2
+> 5x^2=10x \qquad \therefore x^2=2x \qquad \therefore x=2
+@n 7 *
+@v x=3
+> x^2=9 \qquad x=3
+@n 7 †
+@v x=4
+> 5x^2=80 \therefore x^2=<80/5>=16
+@n 7 ‡
+@v x=6
+> <x^2/2>=18 \therefore x^2=36 \therefore x=6
+@n 7 §
+@v x=3
+> x=3
+@n 7 ‖
+@v x=5
+> 4x=20 \qquad \therefore x=5
+@n 7 ¶
+@v x=20
+> <x/2>=10 \qquad \therefore x=20
+@n 8 *
+The three cases considered are,
+> &\text{1st. } cx^2+bx=a
+> &\text{2d. } cx^2+a=bx
+> &\text{3d. } cx^2=bx+a
+@n 8 †
+1st case: $cx^2+bx=a$
+@v x=3
+Example $x^2+10x=39$
+> x&=\surd[(<10/2>)^2+39]-<10/2>
+> &=\sqrt{64}-5
+> &=8-5=3
+@e 8 The 0 of the first 10 did not print.
+@n 8 ‡
+*i. e.* the coefficient.
+@n 9 *
+$cx^2+bx=a$ is to be reduced to the form $x^2+<b/c>x=<a/c>$
+@n 9 †
+@v x=3
+> 2x^2+10x&=48
+> x^2+5x&=24
+> x&=\surd[(<5/2>)^2+24]-<5/2>
+> &=\surd[6<1/4>+24]-2<1/2>
+> &=5<1/2>-2<1/2>=3
+@n 10 *
+@v x=4
+> <x^2/2>+5x&=28
+> x^2+10x&=56
+> x&=\surd[(<10/2>)^2+56]-<10/2>
+> &=\sqrt{25+56}-5
+> &=\sqrt{81}-5
+> &=9-5=4
+@n 11 *
+2d case. $cx^2+a=bx$
+@v x=7,3
+Example. $x^2+21=10x$
+> x&=<10/2>\pm\surd[(<10/2>)^2-21]
+> &=5\pm\sqrt{25-21}
+> &=5\pm\sqrt{4}
+> &=5\pm2
+@n 12 *
+If in an equation, of the form $x^2+a=bx$, $(<b/2>)^2 \lt a$, the case supposed in the equation cannot happen. If $(<b/2>)^2=a$, then $x=<b/2>$
+@n 12 †
+$cx^2+a=bx$ is to be reduced to $x^2+<a/c>=<b/c>x$
+@n 12 ‡
+3d case $cx^2=bx+a$
+@v x=4
+Example $x^2=3x+4$
+> x&=\surd[(<3/2>)^2+4]+<3/2>
+> &=\sqrt{(1<1/2>)^2+4}+1<1/2>
+> &=\sqrt{2<1/4>+4}+1<1/2>
+> &=\sqrt{6<1/4>}+1<1/2>
+> &=2<1/2>+1<1/2>=4
+@e 12 The print has $x^2$ for $x$ at the head of the first line of the solution, and $1\tfrac14$ for $1\tfrac12$ under the root of the second.
+@n 13 *
+Geometrical illustration of the case, $x^2+10x=39$
+@n 15 *
+> 4\times\left(\frac{b}{4}\right)^2=\left(\frac{b}{2}\right)^2
+@n 16 *
+Geometrical illustration of the case, $x^2+21=10x$
+@n 19 *
+Geometrical illustration of the 3d case, $x^2=3x+4$
+@n 21 *
+If $x$ is to be multiplied by $y$, $x$ is to be repeated as many times as there are units in $y$.
+@n 21 †
+If $x\pm a$ is to be multiplied by $y\pm b$, $x$ is to be multiplied by $y$, $x$ is to be multiplied by $b$, $a$ is to be multiplied by $y$, and $a$ is to be multiplied by $b$.
+@n 22 *
+In multiplying $(x\pm a)$ by $(y\pm b)$
+> +a\times+b&=+ab
+> -a\times-b&=+ab
+> +a\times-b&=-ab
+> -a\times+b&=-ab
+@n 22 †
+> (10+1)\times(10+2)=
+@t rlr
+10×10 | …. | 100
++ 1×10 | …. | 10
++ 2×10 | …. | 20
++ 1× 2 | …. | 2
+---
+ | | +132
+@n 22 ‡
+> (10-1)(10-1)=
+@t rlr
+10× 10 | .. | +100
+− 1× 10 | .. | − 10
+− 1× 10 | .. | − 10
+− 1×−1 | .. | + 1
+---
+ | | + 81
+@n 23 *
+> (10+2)\times(10-1)=
+@t rlr
+10×10 | …. | 100
+− 1×10 | …. | −10
++10× 2 | …. | +20
+− 1× 2 | …. | − 2
+---
+ | | 108
+@n 23 †
+> (10-x)\times10=10\times10-10x=100-10x.
+@n 24 *
+> (10+x)\times10=10\times10+10x=100+10x
+@n 24 †
+> (10+x)(10+x)=10\times10+10x+10x+x^2=100+20x+x^2
+@n 24 ‡
+> (10-x)\times(10-x)=10\times10-10x-10x+x^2=100-20x+x^2
+@n 24 §
+> (1-<1/6>)\times(1-<1/6>)=1-<1/3>+<1/6>\times<1/6>=<2/3>+<1/6>\times<1/6>;\ \text{\emph{i.e.} } <25/36>=<2/3>+<1/6>\times<1/6>
+@n 25 *
+> (10-x)(10+x)=10\times10-10x+10x-x^2=100-x^2
+@n 25 †
+> (10-x)\times x=10x-x^2
+@n 25 ‡
+> (10+x)(x-10)=10x+x^2-100-10x=x^2-100
+@n 26 *
+> (10+<x/2>)(<1/2>-5x)=<10/2>+<x/4>-50x-<5/2>x^2=5-49<3/4>x-2<1/2>x^2
+@e 26 The $x$ of $\tfrac{x}{4}$ did not print.
+@n 26 †
+> (10+x)(x-10)=(x+10)(x-10)=x^2+10x-10x-100=x^2-100
+@n 27 *
+> 20-\sqrt{200}+(\sqrt{200}-10)=10
+@n 27 †
+> 20-\sqrt{200}-(\sqrt{200}-10)=30-2\sqrt{200}=30-\sqrt{800}
+@n 27 ‡
+> 50+10x-2x^2+(100+x^2-20x)=150-10x-x^2
+@n 27 §
+> 100+x^2-20x-[50-2x^2+10x]=50+3x^2-30x
+@n 28 *
+> 2\sqrt{x^2}&=\sqrt{4x^2}
+> 3\sqrt{x^2}&=\sqrt{9x^2}
+@n 28 †
+> n\sqrt{x^2}=\sqrt{n^2x^2}
+@n 28 ‡
+> <1/2>\sqrt{x^2}=\sqrt{\frac{x^2}{4}}
+@n 28 §
+> <1/n>\sqrt{x^2}=\sqrt{\frac{x^2}{n^2}}
+@n 28 ‖
+> 2\sqrt{9}=\sqrt{4\times9}=\sqrt{36}=6
+@n 29 *
+> 3\sqrt{9}=\sqrt{9\times9}=\sqrt{81}=9
+@n 29 †
+> <1/2>\sqrt{9}=\sqrt{<9/4>}=\sqrt{2<1/4>}=1<1/2>
+@n 29 ‡
+> \frac{\sqrt{9}}{\sqrt{4}}=\sqrt{<9/4>}=\sqrt{2<1/4>}=1<1/2>
+@n 29 §
+> \frac{\sqrt{4}}{\sqrt{9}}=\sqrt{<4/9>}=<2/3>
+@n 30 *
+> \frac{2\sqrt{9}}{\sqrt{4}}=\sqrt{<36/4>}=\sqrt{9}=3
+@n 30 †
+> \frac{m\sqrt{p^2}}{\sqrt{q^2}}=\sqrt{\frac{m^2p^2}{q^2}}
+@n 30 ‡
+> \sqrt{4}\times\sqrt{9}=\sqrt{4\times9}=\sqrt{36}=6
+@n 30 §
+> \sqrt{10}\times\sqrt{5}=\sqrt{5\times10}=\sqrt{50}
+@n 30 ‖
+> \sqrt{<1/2>}\times\sqrt{<1/3>}=\sqrt{<1/2>\times<1/3>}=\sqrt{<1/6>}
+@n 31 *
+> 3\sqrt{4}\times2\sqrt{9}=\sqrt{9\times4}\times\sqrt{4\times9}=\sqrt{36\times36}=36
+@n 35 *
+@v x=8
+> x^2&=4x(10-x)=40x-4x^2
+> 5x^2&=40x
+> x^2&=8x
+> x&=8;\ (10-x)=2
+@n 36 *
+@v x=6
+> 10^2&=x^2\times2<7/9>
+> 100&=x^2\times<25/9>
+> <9/25>\times100&=x^2
+> 36&=x^2
+> 6&=x
+@n 37 *
+> <9/25>=<1/5>\times<4/5>+<1/5>
+@n 37 †
+@v x=2
+> \frac{10-x}{x}&=4
+> 10-x&=4x
+> 10&=5x
+> 2&=x
+@n 38 *
+@v x=12
+> (<1/3>x+1)(<1/4>x+1)&=20
+> <x^2/12>+<1/3>x+<1/4>x+1&=20
+> <x^2/12>+<7/12>x&=19
+> x^2+7x&=228
+> x&=\sqrt{<49/4>+228}-<7/2>=12
+@n 39 *
+@v x=7
+> x^2+(10-x)^2&=58
+> 2x^2-20x+100&=58
+> x^2-10x+50&=29
+> x^2+21&=10x
+> x&=5\pm\sqrt{25-21}=5\pm2=7\text{ or }3
+@n 40 *
+@v x=24
+> <x/3>\times<x/4>&=x+24
+> <x^2/12>&=x+24
+> x^2&=12x+288
+> x&=6+\sqrt{36+288}=6+18=24
+@n 41 *
+@v x=7
+> (10-x)x&=21
+> 10x-x^2&=21
+which is to be reduced to
+> x^2+21&=10x
+> x&=5\pm\sqrt{25-21}=5\pm2
+@n 42 *
+@v x=3
+> (10-x)^2-x^2&=40
+> 100-20x&=40
+> 100&=20x+40
+> 60&=20x
+> 3&=x
+@n 43 *
+@v x=4
+> (10-x)^2+x^2+(10-x)-x&=54
+> 100-20x+2x^2+10-2x&=54
+> 110-22x+2x^2&=54
+> 55-11x+x^2&=27
+> x^2+28&=11x
+> x&=<11/2>\pm\sqrt{<121/4>-28}=\frac{11\pm3}{2}=7\text{ or }4
+@e 43 The print has $100-22x+2x^2$ in the third line.
+@n 44 *
+@v x=4
+> \frac{10-x}{x}+\frac{x}{10-x}&=2<1/6>
+> 100+2x^2-20x&=x(10-x)\times2<1/6>=21<2/3>x-2<1/6>x^2
+> 100+4<1/6>x^2&=41<2/3>x
+> 24+x^2&=10x
+> x&=5\pm\sqrt{25-24}=5\pm1=4\text{ or }6
+@n 45 *
+$4<1/6>=<25/6>$, and $<6/25>=<1/5>+<1/5>\times<1/5>$
+@n 46 *
+> \frac{a}{b}\times\frac{b}{a}=1
+@n 46 †
+@v x=8
+> \frac{5x}{2(10-x)}+5x&=50
+> \frac{x}{2(10-x)}+x&=10
+> x^2+100&=20<1/2>x
+> x&=<41/4>-<9/4>=8
+@n 48 *
+@v x=1
+> (10-x)^2&=81x
+> 100-20x+x^2&=81x
+> x^2+100&=101x
+> x&=<101/2>-\sqrt{<101^2/4>-100}=50<1/2>-49<1/2>=1
+@n 48 †
+The purchaser does not make a clear enunciation of the terms of his bargain. He intends to say, “I bought $m$ bushels of wheat, and $n$ bushels of barley, and the wheat was $r$ times dearer than the barley. The sum I expended was equal to the difference in the quantities, added to the difference in the prices of the grain.”
+If $x$ is the price of the barley, $rx$ is the price of the wheat; whence, $mrx+nx=(m-n)+(rx-x)$; $\therefore x=[[m-n//mr+n+r-1]]$ and the sum expended is $[[(mr+n)\times(m-n)//mr+n+r-1]]$.
+@e 48 The equation gives $mr+n-r+1$ in both denominators.
+@n 50 *
+In the original, “squares.” The word square is used in the text to signify either, 1st, a square, properly so called, fractional or integral; 2d, a rational integer, not being a square number; 3d, a rational fraction, not being a square; 4th, a quadratic surd, fractional or integral.
+@n 50 †
+@v x=2
+> \frac{x}{x+2}&=<1/2>
+> x&=\frac{x+2}{2}=\frac{x}{2}+1
+> <x/2>&=1\text{ and }x+2=4
+@n 51 *
+“Square” in the original.
+@n 51 †
+@v x=15-sqrt(125)
+> 10x&=(10-x)^2=100-20x+x^2
+> x&=15-\sqrt{225-100}=15-\sqrt{125}
+@n 51 ‡
+@v x=3
+> \frac{x(10-x)}{10-2x}&=5<1/4>
+> 10x-x^2&=52<1/2>-10<1/2>x
+> 20<1/2>x&=x^2+52<1/2>
+> x&=10<1/4>-7<1/4>=3
+@n 52 *
+@v x=15/14
+> <2/3>\times<1/5>x^2&=<x/7>
+> x^2&=7<1/2>\times<x/7>=1<1/14>x
+> x&=1<1/14>
+> x^2&=1<29/196>
+> <2/15>x^2&=<30/196>=<x/7>
+@e 52 In the last line the print has $\tfrac{30}{196}\times\tfrac{x}{7}$.
+@n 53 *
+@v x=16/3
+> <3/4>\times<1/5>x^2&=<4/5>x
+> \frac{3<3/4>}{20}x,\text{ or }<15/80>x,\text{ or }<3/16>x&=1
+> \therefore x&=<16/3>=5<1/3>
+@n 53 †
+“Square” in the original.
+@n 54 *
+@v x=sqrt(5)
+> 4x^2&=20
+> x&=\sqrt{5}
+@n 54 †
+“Square” in the original.
+@n 54 ‡
+@v x=sqrt(30)
+> x\times<x/3>&=10
+> x^2&=30
+> x&=\sqrt{30}
+@n 54 §
+@v x=1/12
+> x\times4x&=<x/3>
+> x&=<1/12>
+@n 54 ‖
+@v x=3
+> x^2\times x&=3x^2
+> x&=3
+@n 55 *
+@v x=2
+> 4x\times3x&=x^2+44
+> 11x^2&=44
+> x^2&=4
+> x&=2
+@n 55 †
+@v x=sqrt(2)
+> 4x\times5x&=2x^2+36
+> 18x^2&=36
+> x^2&=2
+@n 56 *
+@v x=sqrt(50)
+> 4x^2&=3x^2+50
+> x^2&=50
+@n 56 †
+@v x=10
+> x^2+20&=12x
+> x&=6\pm\sqrt{36-20}=6\pm4=10\text{ or }2
+@n 57 *
+@v x=9
+> \left[x-(<x/3>+3)\right]^2&=x
+> \text{or }\left[<2x/3>-3\right]^2&=x
+> <4x^2/9>+9&=5x
+> x^2+20<1/4>&=11<1/4>x
+> x&=9,\text{ or }2<1/4>
+@n 58 *
+“Square” in the original.
+@n 58 †
+@v x=12
+> <x/3>\times<x/4>&=x
+> x^2&=12x
+> x&=12
+@n 58 ‡
+@v x=12
+> (<x/3>+1)\times(<x/4>+2)&=x+13
+> <x^2/12>+<11/12>x+2&=x+13
+> <x^2/12>&=<x/12>+11
+> x^2&=x+132
+> x&=<1/2>+<23/2>=12
+@e 58 The first line has $-$ in the print where the text and the next line have the product.
+@n 59 *
+The enunciation in the original is faulty, and I have altered it to correspond with the computation. But in the computation, $x$, the number of persons, is fractional! I am unable to correct the passage satisfactorily.
+@n 59 †
+@v x=1/2
+> \frac{1<1/2>}{1+x}&=2x
+> x^2+x&=<3/4>
+> x&=1-<1/2>
+> x&=<1/2>
+@n 60 *
+“Square” in the original.
+@n 60 †
+@v x=24
+> (x-<1/3>x-<1/4>x-4)^2&=x+12
+> (<5/12>x-4)^2&=x+12
+> <25/144>x^2+16-3<1/3>x&=x+12
+> <25/144>x^2+4&=4<1/3>x
+> x^2+23<1/25>&=24<24/25>x
+> \surd\left[\left(\frac{24<24/25>}{2}\right)^2-23<1/25>\right]+\frac{24<24/25>}{2}&=x
+> 11<13/25>+12<12/25>&=24=x
+@e 60 In the last line but one the print has $-x$ for $=x$.
+@n 61 *
+“Square” in the original.
+@n 62 *
+“Square” in the original.
+@n 62 †
+@v x=sqrt(15/2)
+> x\times<2/3>x&=5
+> <2/3>x^2&=5
+> x^2&=7<1/2>
+> x&=\sqrt{7<1/2>}
+@n 62 ‡
+“Squares” in the original.
+@n 63 *
+@v x=2
+> \frac{x}{x+2}&=<1/2>
+> <1/2>x+1&=x
+> <1/2>x&=1
+> x&=2,\ x+2=4
+@n 63 †
+“Squares” in the original.
+@n 63 ‡
+@v x=2
+> <1/x>-\frac{1}{x+1}&=<1/6>
+> 1&=\frac{x(x+1)}{6}
+> x^2+x&=6
+> \sqrt{[<1/2>]^2+6}-<1/2>&=x=2
+@n 64 *
+“Square” in the original.
+@n 64 †
+@v x=sqrt(15/2)
+> <2/3>x^2&=5
+> x^2&=7<1/2>
+> x&=\sqrt{7<1/2>}
+> \sqrt{7<1/2>}\times<2/3>\sqrt{7<1/2>}&=5
+> \sqrt{<4/9>\times7<1/2>}&=\sqrt{3<1/3>}=<2/3>\sqrt{7<1/2>}
+> \sqrt{3<1/3>\times7<1/2>}&=\sqrt{25}=5
+@n 65 *
+@v x=5/3
+> x^2\times3x&=5x^2
+> x^2\times x&=1<2/3>x^2
+> x&=1<2/3>
+> x^2&=2<7/9>
+@n 65 †
+@v x=1/2
+> (x^2-<1/3>x^2)\times3x&=x^2\ \therefore\ <2/3>x^2\times3x=x^2
+> x^2\times3x&=1<1/2>x^2
+> x&=<1/2>\ \therefore\ x^2=<1/4>
+@n 66 *
+@v x=16
+> \frac{x^2-4x}{3}&=4x
+> x^2-4x&=12x
+> x^2&=16x
+> x&=16\ \therefore\ x^2=256
+@n 66 †
+@v x=4/3
+> \sqrt{x^2-x}+x&=2
+> \sqrt{x^2-x}&=2-x
+> x^2-x&=4+x^2-4x
+> x^2+3x&=4+x^2
+> 3x&=4
+> x&=1<1/3>
+@n 67 *
+@v x=4
+> (x^2-3x)^2&=x^2
+> x^2-3x&=x
+> x^2&=4x
+> x&=4
+@n 68 *
+If $a$ is given for $b$, and $A$ for $B$, then $a:b::A:B$ or $aB=bA\therefore a=[[bA//B]]$ and $b=[[aB//A]]$.
+@n 72 *
+The three formulas are,
+> &\text{1st, } 3<1/7>d=p\quad\text{i.e. }3.1428\,d
+> &\text{2d, }\sqrt{10d^2}=p\quad\text{i.e. }3.16227\,d
+> &\text{3d, }\frac{d\times62832}{20000}=p\quad\text{i.e. }3.1416\,d
+@n 72 †
+The area of a circle whose diameter is $d$ is $\pi[[d^2//4]]=[[22//7\times4]]d^2=\left(1-<1/7>-[[1//2\times7]]\right)d^2$.
+@n 77 *
+If the two diagonals are $d$ and $d'$, and the side $s$, the area of the rhombus is $[[dd'//2]]=d\times\sqrt{s^2-[[d^2//4]]}$.
+@n 79 *
+The height of the equilateral triangle whose side is 10, is $\sqrt{10^2-5^2}=\sqrt{75}$, and the area of the triangle is $5\sqrt{75}=25\sqrt{3}$
+@n 80 *
+The root is 43.3 +
+@n 81 *
+@v x=5
+> 169-x^2&=29+28x-x^2
+> 169&=29+28x
+> 140&=28x
+> 5&=x
+@e 81 The print has a sign of the root before 169 in the first line, and 163 for 169 in the second.
+@n 86 *
+If a father dies, leaving $n$ sons, one of whom owes the father a sum exceeding an $n$th part of the residue of the father's estate, after paying legacies, then such son retains the whole sum which he owes the father: part, as a set-off against his share of the residue, the surplus as a gift from the father.
+In the present example, let each son's share of the residue be equal to $x$.
+@v x=5
+> <2/3>[10+x]=2x \qquad \therefore 10+x=3x \qquad \therefore 10=2x \qquad \therefore x=5.
+The stranger receives 5; and the son, who is not indebted to the father, receives 5.
+@e 86 The print has $1+x-3x$ for $10+x=3x$.
+@n 87 *
+@v x=35/6
+> <4/5>[10+x]-1=2x \qquad \therefore <2/5>[10+x]-<1/2>=x
+> \therefore 3<1/2>=<3/5>x \qquad \therefore x=<35/6>=5<5/6>
+The stranger receives $<1/5>[10+<35/6>]+1=4<1/6>$
+@n 88 *
+@v x=45/11
+> <4/5>[10+x]+1=3x \qquad \therefore 9=2<1/5>x \qquad \therefore <45/11>\text{ or }4<1/11>=x
+The stranger receives $<1/5>[10+<45/11>]-1=1<9/11>$
+@n 89 *
+It appears in the sequel (p. 96) that a widow is entitled to $<1/8>$th, and a mother to $<1/6>$th of the residue; $<1/8>+<1/6>=<14/48>$, leaving $<34/48>$ of the residue to be distributed between two brothers and two sisters; that is, $<17/48>$ between a brother and a sister; but in what proportion these 17 parts are to be divided between the brother and sister does not appear in the course of this treatise.
+@v x=1/54
+> &\text{Let the whole capital of the testator}=1
+> &\text{and let each 48th share of the residue}=x
+> &<8/9>=48x \qquad \therefore <1/9>=6x \qquad \therefore <1/54>=x
+that is, each 48th part of the residue $=<1/54>$th of the whole capital.
+@n 90 *
+A husband is entitled to $<1/4>$th of the residue, and the sons and daughters divide the remaining $<3/4>$ths of the residue in such proportion, that a son receives twice as much as a daughter. In the present instance, as there are three daughters and one son, each daughter receives $<1/5>$ of $<3/4>$, $=<3/20>$, of the residue, and the son, $<6/20>$. Since the stranger takes $<1/8>+<1/7>=<15/56>$ of the capital, the residue $=<41/56>$ of the capital, and each $<1/20>$th share of the residue $=<1/20>\times<41/56>=<41/1120>$ of the capital. The stranger, therefore, receives $<15/56>=[[15\times20//56\times20]]=<300/1120>$ of the capital.
+@n 91 *
+The problems in this chapter may be considered as belonging rather to Law than to Algebra, as they contain little more than enunciations of the law of inheritance in certain complicated cases.
+@n 91 †
+If some heirs are, by a testator, charged with payment of bequests, and other heirs are not charged with payment of any bequests whatever: if one bequest exceeds in amount $<1/3>$d of the testator's whole property; and if one of his heirs is charged with payment of more than $<1/3>$d of such bequest; then, whatever share of the residue such heir is entitled to receive, the like share must he pay of the bequest wherewith he is charged, and those heirs whom the testator has not charged with any payment, must each contribute towards paying the bequests a third part of their several shares of the residue.
+@n 92 *
+If the bequests stated in the present example were charged on the heirs collectively, the husband would be entitled to $<1/4>$, the mother to $<1/6>$ of the residue: $<1/4>+<1/6>=<5/12>$; the remainder $<7/12>$ would be the son's share of the residue; but since the bequests, $<2/5>+<1/4>=<13/20>$ of the capital, are charged upon the son and mother, the law throws a portion of the charge on the husband.
+@t ll
+The Husband contributes $<1/4>\times<1/3>=20\times<1/240>$, | and retains $<1/4>\times<2/3>=40\times<1/240>$
+The Mother …… $<1/6>\times<1/2>=20\times<1/240>$, | …… $<1/6>\times<1/2>=20\times<1/240>$
+The Son …… $<7/12>\times<13/20>=91\times<1/240>$, | …… $<7/12>\times<7/20>=49\times<1/240>$
+Total contributed $=<131/240>$ | Total retained $=<109/240>$
+> <2/5>+<1/4>=<8/20>+<5/20>=<13/20>
+The Legatee, to whom the $<2/5>$ are bequeathed, receives $<8/13>\times<131/240>=[[8\times131//3120]]$
+The Legatee, to whom $<1/4>$ is bequeathed, receives $<5/13>\times<131/240>=[[5\times131//3120]]$
+@n 94 *
+> <2/5>+<1/4>=\frac{8+5}{20}=<13/20>
+The Husband, who would be entitled to $<1/4>$ of the residue, is not charged by the Testator with any bequest.
+The Mother who would be entitled to $<1/6>$ of the residue, is charged with the payment of $<1/4>$ to the Legatee A.
+The Son, who would be entitled to $<7/12>$ of the residue, is charged with payment of $<2/5>$ to the Legatee B.
+@t ll
+The Husband contributes $<1/4>\times<1/3>=780\times<1/9360>$; | retains $<1/4>\times<2/3>=<1560/9360>$
+The Mother … $<1/6>[<1/4>+<8/13>\times<1/3>]=710\times<1/9360>$; | retains …… $<850/9360>$
+The Son …… $<7/12>[<2/5>+<5/13>\times<1/3>]=2884\times<1/9360>$; | retains …… $<2576/9360>$
+Total contributed $=<4374/9360>$; | Total retained $=<4986/9360>$
+The Legatee A, to whom $<1/4>$ is bequeathed, receives $<5/13>\times<4374/9360>=[[5\times4374//964080]]$
+The Legatee B, to whom $<2/5>$ are bequeathed, receives $<8/13>\times<4374/9360>=[[8\times4374//964080]]$
+@e 94 The denominator 964080 is the author's (see p. 95), $103\times9360$; the products here have the denominator $13\times9360=121680$.
+@n 96 *
+A widow is entitled to $<1/8>$th of the residue; therefore $<7/8>$ths of the residue are to be distributed among the sons of the testator. Let $x$ be the stranger's legacy. The widow's share $=[[1-x//8]]$; each son's share $=<1/4>\times<7/8>[1-x]$; and a son's share, minus the widow's share $=[<7/4>-1][[1-x//8]]=<3/4>\cdot[[1-x//8]]$
+@v x=3/35
+> \therefore x=<3/4>\cdot\frac{1-x}{8} \qquad \therefore x=<3/35>;\ 1-x=<32/35>
+A son's share $=<7/35>$; the widow's share $=<4/35>$.
+@n 96 †
+A son is entitled to receive twice as much as a daughter. Were there three sons and one daughter, each son would receive $<2/7>$ths of the residue. Let $x$ be the stranger's legacy.
+@v x=2/9
+> \therefore <2/7>[1-x]=x \qquad \therefore x=<2/9>,\text{ and }1-x=<7/9>
+@t ll
+Each Son's share …. | $=<2/5>[1-x]=<2/5>\times<7/9>=<14/45>$
+The Daughter's share | $=<1/5>[1-x]$ …… $=<7/45>$
+The Stranger's legacy | $=<2/9>$ ………… $=<10/45>$
+@n 97 *
+Let $x$ be the stranger's legacy; $1-x$ is the residue.
+A widow's share of the residue is $<1/6>$th: there remains $<5/6>[1-x]$, to be distributed among the children.
+@t ll
+Since there are 3 sons, and 1 daughter, a son's share is …… | $<2/7>\times<5/6>[1-x]$
+Were there 3 sons and 2 daughters, a daughter's share would be …… | $<1/8>\times<5/6>[1-x]$
+---
+The difference | $=<9/56>\times<5/6>[1-x]$
+@v x=45/381
+> \therefore x=<45/336>[1-x] \qquad \therefore x&=<45/381>
+> 1-x=<336/381>;\text{ the widow's share}&=<56/381>
+> \text{the daughter's share}&=<40/381>
+@n 98 *
+Since there are 3 sons, each son's share of the residue $=<1/3>$. Were there 3 sons and a daughter, the daughter's share would be $<1/7>$.
+> <1/3>-<1/7>=<4/21>
+Let $x$ be the stranger's legacy, and $v$ a son's share
+@v x=45/213 v=56/213
+> \text{Then }1-x&=3v
+> \text{but }x&=<4/7>v+<1/3>[<1/3>-<4/7>v]
+> \text{and }1-x&=<2/3>+<1/3>-<4/7>v-<1/3>[<1/3>-<4/7>v]=3v
+> \therefore <2/3>+<2/3>[<1/3>-<4/7>v]&=3v
+> \therefore <2/3>+<2/9>=3<8/21>\times v,\text{ or }<8/9>&=<71/21>v
+> \therefore <8/3>=<71/7>v \qquad \therefore v&=<56/213>=\text{a son's share}
+> x&=<45/213>=\text{the stranger's legacy.}
+@e 98 The print has $\tfrac47$ for $\tfrac4{21}$; the $\tfrac4{21}$ of the residue are $\tfrac47$ of a son's share, as the third line below has it.
+@n 99 *
+In the former examples (p. 90) when a husband and a mother were among the heirs, a husband was found to be entitled to $<1/4>=<3/12>$, and a mother to $<1/6>=<2/12>$ of the residue. Here a husband is stated to be entitled to $<3/13>$, and a mother to $<2/13>$ of the residue.
+@v v=8/135
+> \text{Let }<1/13>\text{ of the residue}&=v
+> 1-<1/9>-2v=13v \qquad \therefore <8/9>&=15v
+> \therefore v&=<8/135>\text{ of the capital}
+> \text{A mother's share}&=<16/135>
+@n 100 *
+> <1/8>+<1/10>=<9/40>
+A husband's share of the residue is $<3/13>$
+@v v=31/640
+> \therefore 1-<9/40>-3v=13v \qquad \therefore <31/40>=16v
+> \therefore v=<31/640>;\text{ a husband's share}=<93/640>
+> \text{The stranger's legacy}=<237/640>
+@n 101 *
+> <1/9>+<1/10>=<19/90>
+@v v=109/1497
+> 1-3v+<19/90>[1-3v]&=13v
+> \therefore <109/90>[1-3v]&=13v
+> \therefore <109/90>&=[13+<109/30>]v
+> \therefore v&=<109/1497>
+> \text{The husband's share}&=<327/1497>
+> \text{The stranger's legacy}&=<80/1497>
+@e 101 The $v$ of $[1-3v]$ in the second line is wanting in the print.
+@n 102 *
+When the heirs are a wife, and 2 sisters, they each inherit $<1/3>$ of the residue.
+Let $x$ be the stranger's legacy.
+@v x=5/29
+> <1/3>[1-x]&=\text{a sister's share}
+> <1/3>[1-x]-<1/8>[1-x]&=x
+> \therefore <5/24>[1-x]=x \qquad \therefore <5/24>&=<29/24>x
+> \therefore x=<5/29> \qquad \therefore 1-x&=<24/29>
+> \text{and a sister's share}&=<8/29>
+@n 104 *
+Let the first bequest $=v$; and the second $=y$
+@v v=11/57 y=2/57
+> \text{Then }1-v-y&=4v
+> \text{i.e. }<2/3>+<1/3>-v-<1/4>[<1/3>-v]&=4v
+> \therefore <2/3>+<3/4>[<1/3>-v]&=4v
+> \therefore <2/3>+<3/12>=[4+<3/4>]v \qquad \therefore <11/12>&=<19/4>v
+> \therefore v=<11/57>;\text{ the 2d bequest}&=<2/57>
+@n 105 *
+@v v=8/39
+> 1-v+<1/5>[<1/3>-v]&=4v
+> \text{or }<2/3>+<1/3>-v+<1/5>[<1/3>-v]&=4v
+> \text{or }<2/3>+<6/5>[<1/3>-v]&=4v
+> \therefore <2/3>+<2/5>=[4+<6/5>]v \qquad \therefore <16/15>&=<26/5>v
+> \therefore v=<8/39>,\text{ and the stranger's legacy}&=<7/39>
+@e 105 The print has $\tfrac23\times\tfrac13$ for $\tfrac23+\tfrac13$ in the second line.
+@n 106 *
+Since there are three sons and one daughter, the daughter receives $<1/7>$, and each son $<2/7>$ths of the residue.
+If the 1st legacy $=v$, the 2d $=y$, and therefore a daughter's share $=v$,
+@v v=188/1603 y=99/1603
+> 1-v-y=7v;\quad <1/5>+<1/6>&=<11/30>
+> \therefore <5/7>+<2/7>-v-<11/30>[<2/7>-v]&=7v
+> \text{i.e. }<5/7>+<19/30>[<2/7>-v]&=7v
+> \therefore <5/7>+\frac{19}{15\times7}&=[7+<19/30>]v
+> \therefore <94/7>=<229/2>v \qquad \therefore v&=<188/1603>
+> \text{The 2d legacy}=y&=<99/1603>
+@e 106 The $v$ before $=\tfrac{188}{1603}$ is wanting in the print.
+@n 108 *
+> <1/4>+<1/5>=<9/20>
+Let the 1st legacy $=v=$ a daughter's share
+Let the 2d legacy $=y$
+@v v=82/755 y=99/755
+> 1-v-y&=7v
+> \therefore <3/5>+<2/5>-v-<9/20>[<2/5>-v]&=7v
+> \therefore <3/5>+<11/20>[<2/5>-v]&=7v
+> \therefore <3/5>+\frac{11}{10\times5}&=[7+<11/20>]v
+> \therefore <41/5>=<151/2>v \qquad \therefore v&=<82/755>
+> \text{and the 2d legacy, }y,&=<99/755>
+@n 110 *
+> v&=<1/7>\text{ of the residue}=\text{a daughter's share.}
+> 2v&=\text{a son's share}
+@v v=59/495
+> 1-2v+<9/20>[<2/5>-2v]&=7v
+> \text{i.e. }<3/5>+<2/5>-2v+<9/20>[<2/5>-2v]&=7v
+> \therefore <3/5>+<29/20>[<2/5>-2v]&=7v
+> \therefore <3/5>+\frac{29}{10\times5}=[7+<29/10>]v \qquad \therefore <59/5>&=99v
+> \therefore v=<59/495>;\text{ a son's share}&=<118/495>
+> \text{and the legacy to the stranger}&=<82/495>
+@e 110 The 5 of $10\times5$ did not print.
+@n 111 *
+Since there are two sons and two daughters, each son receives $<1/3>$, and each daughter $<1/6>$ of the residue. Let $v=$ a daughter's share.
+@v x=1/12 y=1/12 v=1/8
+> \text{Let the 1st legacy}=x&=v-<1/5>[<1/3>-v]
+> \text{…… 2d ……}=y&=v-<1/3>[<1/3>-x-v]
+> \text{and 3d ……}&=<1/12>
+> 1-<1/12>-x-y&=6v
+> \text{i.e. }<2/3>-<1/12>+<1/3>-x-v+<1/3>[<1/3>-x-v]&=6v
+> \text{or }<2/3>-<1/12>+<4/3>[<1/3>-x-v]&=6v
+> \text{i.e. }<7/12>+<4/3>[<1/3>-v+<1/5>[<1/3>-v]-v]&=6v
+> \text{or }<7/12>+<4/3>[<6/5>[<1/3>-v]-v]&=6v
+> \text{or }<7/12>+<8/15>=\left[6+\frac{4\times11}{3\times5}\right]v&=<134/15>v
+> \text{or }<7/4>+<8/5>=<134/5>v \qquad \therefore v=<67/536>&=<1/8>
+> \text{The 1st Legacy}=x&=<1/12>
+> \text{The 2d ……}=y&=<1/12>
+> \text{A son's share}&=<1/4>
+@e 111 The sign of equality is wanting in the print in the eighth line, and the tenth has $\tfrac{134}{5}a$ for $\tfrac{134}{5}v$.
+@n 113 *
+> <201/1608>=<1/8>=<3/24>=v;\text{ and }<1/12>=<2/24>=y
+The common denominator 1608 is unnecessarily great.
+@n 113 †
+Let $x$ be the 1st legacy; $y$ the 2d; $v$ a daughter's share.
+@v x=212/1344 y=214/1344 v=153/1344
+> 1-x-y&=6v
+> x&=v+<1/5>[<1/3>-v]
+> y&=v+<1/3>[<1/4>-v]
+> \text{Then }1-<1/3>-<1/4>+<1/3>-v-<1/5>[<1/3>-v]+<1/4>-v-<1/3>[<1/4>-v]&=6v
+> \text{or }<5/12>+<4/5>[<1/3>-v]+<2/3>[<1/4>-v]&=6v
+> \therefore <5/12>+<4/15>+<2/12>&=[6+<4/5>+<2/3>]v
+> \therefore <51/60>=<112/15>v \qquad \therefore v=<51/448>&=<153/1344>
+> x=<212/1344>;\ y&=<214/1344>
+@e 113 The $v$ before $=\tfrac{51}{448}$ is wanting in the print.
+@n 114 *
+Let $x$ be the legacy to the 1st stranger, and $y$ …… 2d ……; $v=$ a son's share
+@v x=59/396 y=43/396 v=49/396
+> 1-x-y&=6v
+> x=v+<1/5>[<1/4>-v];\ y&=v-<1/4>[<1/3>-x-v]
+> \text{i.e. }<2/3>+<1/3>-x-v+<1/4>[<1/3>-x-v]&=6v
+> \text{or }<2/3>+<5/4>[<1/3>-x-v]&=6v
+> \text{or }<2/3>+<5/4>[<1/3>-<1/4>+<1/4>-v-<1/5>[<1/4>-v]-v]&=6v
+> \text{or }<2/3>+<5/4>[<1/12>+<4/5>[<1/4>-v]-v]&=6v
+> \therefore <2/3>+\frac{5}{4\times12}+<1/4>&=[7+<5/4>]v
+> \therefore <8/3>+<5/12>+1=33v \qquad \therefore \frac{49}{12\times33}=<49/396>&=v
+> \therefore x=v+<10/396>,\text{ and }y&=v-<6/396>
+@n 116 *
+> &\text{Let the capital}=1;\text{ a dirhem}=\delta;
+> &\text{the legacy}=x;\text{ and a son's share}=v
+@v v=11/57-12/57*d x=13/57+48/57*d
+> 1-x&=4v
+> x&=v+<1/4>[<1/3>-v]+\delta
+> \therefore <2/3>+<1/3>-v-<1/4>[<1/3>-v]-\delta&=4v
+> \therefore <2/3>+<3/4>[<1/3>-v]-\delta&=4v
+> \therefore <2/3>+<1/4>-\delta&=[4+<3/4>]v
+> \therefore <11/12>-\delta&=<19/4>v
+> \therefore <11/57>\text{ of the capital}-<12/57>\text{ of a dirhem}&=v
+> \text{and }<13/57>\text{ of the capital}+<48/57>\text{ of a dirhem}&=x,\text{ the legacy.}
+If we assume the capital to be so many dirhems, or a dirhem to be such a part of the capital, we shall obtain the value of the son's share in terms of a dirhem, or of the capital only.
+Thus, if we assume the capital to be 12 dirhems,
+@v d=1
+> v&=<12/57>[11-1]\delta=<120/57>\delta=2<2/19>\text{ dirhems,}
+> x&=<12/57>[13+4]\delta=<204/57>\delta=3<11/19>\text{ dirhems.}
+@n 118 *
+Let the legacy $=x$; and a son's share $=v$
+@v v=10/66-21/66*d x=16/66+105/66*d
+> 1-x&=5v
+> <2/3>+<1/3>-v-<1/3>[<1/3>-v]-\delta-<1/4>[<2/3>[<1/3>-v]-\delta]-\delta&=5v
+> \text{i.e. }<2/3>+<2/3>[<1/3>-v]-\delta-<1/4>[<2/3>[<1/3>-v]-\delta]-\delta&=5v
+> \text{i.e. }<2/3>+<3/4>[<2/3>[<1/3>-v]-\delta]-\delta&=5v
+> \therefore <2/3>+<1/6>-<1/2>v-<7/4>\delta&=5v
+> \therefore <5/6>-<7/4>\delta&=<11/2>v
+> \therefore <10/66>\text{ of the capital}-<21/66>\text{ of a dirhem}&=v
+> \therefore <16/66>\text{ of the capital}+<105/66>\text{ of a dirhem}&=x,\text{ the legacy.}
+If the capital $=<45/2>$ dirhems, or $<1/3>$ of the capital $=7<1/2>$ dirhems,
+> v=<34/11>\text{ dirhems}=3<1/11>\text{ dirhems.}
+@n 119 *
+There is an omission here of the words “less one third of a share.”
+@n 120 *
+Let the 1st legacy be $x$, the 2d $y$; and a son's share $=v$
+@v v=17/87-20/58*d x=14/87+33/58*d y=5/87+47/58*d
+> 1-x-y&=4v
+> \text{i.e. }<2/3>+<1/3>-v+<1/4>[<1/3>-v]-\delta-<1/3>[<1/3>-v+<1/4>(<1/3>-v)-\delta]-\delta&=4v
+> \text{i.e. }<2/3>+<2/3>[<1/3>-v+<1/4>(<1/3>-v)-\delta]-\delta&=4v
+> \text{i.e. }<2/3>+<2/3>[<5/4>(<1/3>-v)-\delta]-\delta&=4v
+> \therefore <2/3>+<5/18>-<5/6>v-<5/3>\delta&=4v
+> \therefore <17/18>-<5/3>\delta&=<29/6>v
+> \therefore <17/87>-<20/58>\delta&=v
+> \text{also }<14/87>+<33/58>\delta&=x
+> <5/87>+<47/58>\delta&=y
+@n 121 *
+Capital $=<87/17>v+<30/17>\delta$ $\therefore$ if $v=17$, and $\delta=17$, capital $=117$
+@n 122 *
+Let the legacies to the three first legatees be, severally, $x$, $y$, $z$; the fourth legacy $=<1/8>$; and let a daughters' share $=v$.
+@v v=181/2064-564/2064*d x=181/2064+1500/2064*d y=67/2064+1764/2064*d z=110/2064+1248/2064*d
+> \therefore <7/8>-x-y-z&=8v
+> x=v+\delta;\quad y=<1/5>[<1/4>-x]+\delta;\quad z&=<1/4>[<1/3>-x-y]+\delta
+> \text{Then }<7/8>-<1/3>+<1/3>-x-y-<1/4>[<1/3>-x-y]-\delta&=8v
+> \therefore <13/24>+<3/4>[<1/3>-x-y]-\delta&=8v
+> \text{but }<1/3>-x-y&=<1/3>-<1/4>+<1/4>-x-<1/5>[<1/4>-x]-\delta
+> &=<1/12>+<4/5>[<1/4>-x]-\delta
+> &=<1/12>+<1/5>-<4/5>v-<9/5>\delta
+> &=<17/60>-<4/5>v-<9/5>\delta
+> \therefore <13/24>+<3/4>\times<17/60>-<3/5>v-[<3/4>\times<9/5>+1]\delta&=8v
+> \therefore <181/240>-<47/20>\delta=<43/5>v \quad \therefore v&=<181/2064>-<564/2064>\delta,
+> \text{and }1&=<2064/181>v+<564/181>\delta
+> x=<181/2064>+<1500/2064>\delta;\ y=<67/2064>+<1764/2064>\delta;\ z&=<110/2064>+<1248/2064>\delta
+@n 123 *
+$v=<181/2064>$ of the capital $-<564/2064>$ of a dirhem. If we assume the capital to be equal to 24 dirhems
+@v d=1
+> v&=\frac{181\times24-564}{2064}\text{ dirhems}=\frac{4344-564}{2064}\delta
+> &=<3780/2064>\delta=1<143/172>\text{ dirhems.}
+@n 125 *
+The capital $=<2064/181>v+<564/181>\delta$
+If we assume $v=362$, and $\delta=362$, the capital $=5256$
+Then $x=724$; $y=480$; $z=499$; $<1/8>$th of capital $=657$.
+@n 125 †
+The text ought to stand “the two first legacies are” instead of “the legacy out of one-fourth is.”
+@t lr
+The first legacy is …………… | 724
+The second …………………… | 480
+---
+$\therefore$ the first $+$ second legacy $=$ | 1204
+@n 126 *
+In this case, the mother has $<2/13>$; and each daughter has $<1/13>$ of the residue.
+@v v=11/200 x=29/200 y=28/200
+> 1-x-y&=13v
+> \text{i.e. }1-<1/5>+v-<1/4>+2v&=13v
+> \therefore <11/20>=10v \qquad \therefore v=<11/200>;\ x=<29/200>;\ y&=<28/200>
+@n 127 *
+@v v=13/420
+> 1-[<1/3>-3v]-[<1/4>-2v]-[<1/5>-v]&=13v
+> \text{i.e. }1-<1/3>-<1/4>-<1/5>&=7v
+> \therefore <13/60>&=7v
+> \therefore v&=<13/420>
+@n 128 *
+@v v=3/52 x=7/52 y=6/52
+> 1-x-y&=13v
+> x=<1/4>-2v;\quad y&=<1/5>[1-x]-v
+> 1-x-<1/5>[1-x]+v&=13v
+> <4/5>[1-x]=12v \qquad \therefore <4/5>[<3/4>+2v]&=12v
+> \therefore <3/5>=[12-<8/5>]v&=<52/5>v
+> \therefore v=<3/52> \qquad \therefore x=<7/52>,\ y&=<6/52>
+@n 129 *
+@v v=1/17 x=7/85 y=13/85
+> 1-x-y&=13v
+> x=<1/5>-2v;\quad y&=<1/6>[1-x]
+> 1-x-<1/6>[1-x]&=13v
+> \therefore <5/6>[1-x]&=13v
+> \therefore <5/6>[<4/5>+2v]&=13v
+> \therefore <2/3>+<5/3>v&=13v
+> \therefore <2/3>=<34/3>v \qquad \therefore v=<1/17>;\quad x=<7/85>;\quad y&=<13/85>
+@n 129 †
+@v v=5/69 x=13/69 y=9/69
+> 1-x+y=13v;\quad\text{and }x=<1/3>-2v;\quad y&=<1/4>[1-x]-v
+> \therefore 1-x+<1/4>[1-x]-v&=13v
+> \therefore <5/4>[1-x]=14v \qquad \therefore <5/4>[<2/3>+2v]&=14v
+> \therefore <5/6>=<23/2>v \qquad \therefore v=<5/69>;\quad x-y&=<4/69>
+@n 130 *
+Since there are five daughters and one son, each daughter receives $<1/7>$, and the son $<2/7>$ of the residue.
+@v v=5/36 x=1/36
+> 1-x=7v;\quad <1/5>+<1/6>&=<11/30>
+> \therefore <2/3>+<1/3>-<11/30>+2v+<1/4>[<1/3>-<11/30>+2v]&=7v
+> \therefore <2/3>-<1/30>+2v+<1/4>[-<1/30>+2v]&=7v
+> \therefore <2/3>+<5/4>[-<1/30>+2v]&=7v
+> \therefore <4/6>-<1/24>&=<9/2>v
+> \therefore <5/8>=<9/2>v \qquad \therefore v=<5/36>,\text{ and }x&=<1/36>
+@n 131 *
+From the context it appears, that when the heirs of the residue are a mother, a wife, and 4 sisters, the residue is to be divided into 13 parts, of which the wife and one sister, together, take 5: therefore the mother and 3 sisters, together, take 8 parts. Each sister, therefore, must take not less than $<1/13>$, nor more than $<2/13>$. In the case stated at page 102, a sister was made to inherit as much as a wife; in the present case that is not possible; but the widow must take not less than $<3/13>$; and each sister not more than $<2/13>$. Probably, in this case, the mother is supposed to inherit $<2/13>$; the wife $<3/13>$; each sister $<2/13>$.
+@v v=19/276 x=43/276
+> x+5v=<1/2>;\quad 1-x+<2/7>[<1/3>-x]&=13v
+> \therefore <2/3>+<1/3>-x+<2/7>[<1/3>-x]&=13v
+> \therefore <2/3>+<9/7>[<1/3>-x]&=13v
+> \therefore <2/3>+<9/7>[-<1/6>+5v]&=13v
+> \therefore <2/3>-<3/14>&=[13-<45/7>]v
+> \therefore <19/42>=<46/7>v \qquad \therefore <19/276>&=v
+> \therefore x=<43/276>,\text{ and the residue}&=<247/276>
+The author unnecessarily takes $7\times276=1932$ for the common denominator.
+@e 131 The print has $x=\tfrac{29}{276}$, which is the whole of what the strangers receive, $1-\tfrac{247}{276}$.
+@n 133 *
+The solutions which the author has given of the remaining problems of this treatise, are, mathematically considered, for the most part incorrect. It is not that the problems, when once reduced into equations, are incorrectly worked out; but that in reducing them to equations, arbitrary assumptions are made, which are foreign or contradictory to the data first enounced, for the purpose, it should seem, of forcing the solutions to accord with the established rules of inheritance, as expounded by Arabian lawyers.
+The object of the lawyers in their interpretations, and of the author in his solutions, seems to have been, to favour heirs and next of kin; by limiting the power of a testator, during illness, to bequeath property, or to emancipate slaves; and by requiring payment of heavy ransom for slaves whom a testator might, during illness, have directed to be emancipated.
+@n 134 *
+Let $s$ be the sum, including the dowry, paid by the man, as a marriage settlement; $d$ the dowry; $x$ the gift to the wife, which she is empowered to bequeath if she pleases.
+She may bequeath, if she pleases, $d+x$; she actually does bequeath $<1/3>[d+x]$; the residue is $<2/3>[d+x]$, of which one half, *viz.* $<1/3>[d+x]$ goes to her heirs, and the other half reverts to the husband $\therefore$ the husband's heirs have $s-[d+x]+<1/3>[d+x]$ or $s-<2/3>[d+x]$; and since what the wife has disposed of, exclusive of the dowry, is $x$, twice which sum the husband is to receive, $s-<2/3>[d+x]=2x$ $\therefore <1/8>[3s-2d]=x$. But $s=100$; $d=10$ $\therefore x=35$; $d+x=45$; $<1/3>[d+x]=15$. Therefore the legacy which she bequeaths is 15, her husband receives 15, and her other heirs, 15. The husband's heirs receive $2x=70$.
+But had the husband also bequeathed a legacy, then, as we shall see presently, the law would have defeated, in part, the woman's intentions.
+@n 135 *
+In other cases, as appears from pages 92 and 93, a husband inherits one-fourth of the residue of his wife's estate, after deducting the legacies which she may have bequeathed. But in this instance he inherits half the residue. If she die in debt, the debt is first to be deducted from her property, at least to the extent of her dowry (see the next problem.)
+@n 135 †
+When the husband makes a bequest to a stranger, the third is reduced to one-sixth. Vide p. 137.
+@n 136 *
+The same things being assumed as in the last example, $s-[d+x]$ remains with the husband; $d$ goes to pay the debts of the wife; and $<x/3>$ reverts from the wife to the husband.
+> \therefore s-d-<2/3>x=2x \qquad \therefore <3/8>[s-d]=x
+$\therefore$ if $s=100$, and $d=10$, $x=33<3/4>$; she bequeaths $11<1/4>$; $11<1/4>$ reverts to her husband; and her other heirs receive $11<1/4>$. The husband's heirs receive $2x=67<1/2>$.
+@n 137 *
+This case is distinguished from that in page 133 by two circumstances; first, that the woman does not make any bequest; second, that the husband bequeaths one-third of his property.
+Suppose the husband not to make any bequest. Then, since the woman had at her disposal $d+x$, but did not make any bequest, $<1/2>[d+x]$ reverts to her husband; and the like amount goes to her other heirs.
+> \therefore s-[d+x]+<1/2>[d+x]=2x \qquad \therefore x=<1/5>[2s-d]
+and since $s=100$, and $d=10$; $x=38$; $d+x=48$; $<1/2>[d+x]=24$ reverts to the husband, and the like sum goes to her other heirs; and $2x=76$, belongs to the husband's heirs.
+Now suppose the husband to bequeath one-third of his property. The law here interferes with the testator's right of bequeathing; and provides that whatever sum is at the disposal of the wife, the same sum shall be at the disposal of the husband; and that the sum to be retained by the husband's heirs shall be twice the sum which the husband and wife together may dispose of.
+> \therefore s-<1/2>[d+x]-x=4x
+$\therefore <1/11>[2s-d]=x$; if $s=100$, and $d=10$; $x=<190/11>=17<3/11>$; $d+x=27<3/11>$; $<1/2>[d+x]=13<7/11>$ reverts to the husband, and the like sum goes to the other heirs of the woman; $17<3/11>$ is what the husband bequeaths; and $69<1/11>=4x$ goes to the husband's heirs.
+@n 138 *
+Let $c$ be the property which the wife leaves, besides $d$ the dowry, and $x$ the gift from the husband. She bequeaths $<1/3>[c+d+x]$; $<1/3>[c+d+x]$ goes to her husband; and $<1/3>[c+d+x]$ to her other heirs. The husband leaves property $s$, out of which must be paid the dowry, $d$; the gift to the wife, $x$; and the bequest he makes to the stranger, $x$; and his heirs receive from the wife's heirs $<1/3>[c+d+x]$
+$s-d-2x+<1/3>[c+d+x]=4x$, according to the law of inheritance.
+> \therefore 3s+c-2d=17x,\text{ and }x=\frac{3s+c-2d}{17}
+> \text{If }s=120,\ c=10,\text{ and }d=10,\ x=<350/17>=20<10/17>
+> c+d+x=40<10/17>;\quad <1/3>[c+d+x]=13<9/17>
+The wife bequeaths $13<9/17>$; $13<9/17>$ go to her husband, and $13<9/17>$ to her other heirs.
+The husband bequeaths to the stranger $20<10/17>$; he gives the same sum to the wife; and $4x=82<6/17>$ go to his heirs.
+@n 140 *
+From the property of the slave, who dies, is to be deducted and paid to the master's heirs, first, two-thirds of the original cost of that slave, and secondly what is wanting to complete the ransom of the other slave. Call the amount of these two sums $p$; and the property which the slave leaves $\alpha$.
+Next, as to the residue of the slaves' property:
+First. If the slave dies before the master, the master's son takes $<1/2>[\alpha-p]$; the master's daughter $<1/4>[\alpha-p]$, and the slave's daughter $<1/4>[\alpha-p]$.
+Second. If the slave dies after the master; the master's son is to receive $<2/3>p$, and the master's daughter $<1/3>p$; and then the master's son takes $<1/2>[\alpha-p]$, and the slave's daughter $<1/2>[\alpha-p]$.
+@n 141 *
+The slave retains one-third of his price; and this he must redeem at two-thirds of its value; namely at $<2/3>\times<1/3>=<2/9>$ of his original price.
+@n 142 *
+Let the slave's original cost be $a$; the property which he dies possessed of, $\alpha$; what the master bequeaths to the slave, in emancipating him, $x$. Then the net property which the slave dies possessed of is $\alpha+x-a$. $<1/2>[\alpha+x-a]$ belongs, by law, to the master; and $<1/2>[\alpha+x-a]$ to the slave's daughter. The master's heirs, therefore, receive the ransom, $a-x$, and the inheritance, $<1/2>[\alpha+x-a]$; that is, $<1/2>[\alpha+a-x]$; and on the same principle as the slave, when emancipated, is allowed to ransom himself at two-thirds of his cost, the law of the case is that 2 are to be taken, where 1 is given.
+> \therefore <1/2>[\alpha+a-x]=2x \qquad \therefore x=<1/5>[\alpha+a]
+> \text{The daughter's share of the inheritance}=<1/5>[3\alpha-2a]
+> \text{The master's heirs receive …… }<2/5>[\alpha+a]
+If, as in the example, $\alpha=a$, $x=<2/5>a$; the daughter's share $=<1/5>a$; the heirs of the master receive $<4/5>a$.
+@n 143 *
+Let the slave's original cost $=a$; the property he dies possessed of $=\alpha$; the debt he owes $=\varepsilon$
+He leaves two daughters, and bequeaths to a stranger one-third of his capital.
+The master owes debts to the amount $\mu$; where $a=300$; $\alpha=400$; $\varepsilon=10$; $\mu=20$.
+Let what the master gives to the slave, in emancipating him $=x$.
+Slave's ransom $=a-x$; slave's property $-$ slave's ransom $=\alpha+x-a$
+> \text{Slave's property}-\text{ransom}-\text{debt}&=\alpha+x-a-\varepsilon
+> \text{Legacy to stranger}&=<1/3>[\alpha+x-a-\varepsilon]
+> \text{Residue ……}&=<2/3>[\alpha+x-a-\varepsilon]
+The master, and each daughter, are, by law, severally entitled to $<1/3>\times<2/3>[\alpha+x-a-\varepsilon]$
+The master's heirs receive altogether $a-x+<2/9>[\alpha+x-a-\varepsilon]$ or $<7/9>[a-x]+<2/9>[\alpha-\varepsilon]$, which, on the principle that 2 are to be taken for 1 given, ought to be made equal to $2x$.
+But the author directs that the equation for determining $x$ be
+> <7/9>[a-x]+<2/9>[\alpha-\varepsilon]-\mu&=2x
+> \therefore x=<1/25>[7a+2[\alpha-\varepsilon]-9\mu]&=108
+@t lr
+Hence the slave receives, the debts which he owes, $\varepsilon$ | $=10$
+$+$ the legacy to the stranger $=<1/25>[9[\alpha-\varepsilon]-6a-3\mu]$ | $=66$
+$+$ the inheritance of 1st daughter $=<1/25>[6[\alpha-\varepsilon]-4a-2\mu]$ | $=44$
+$+$ the inheritance of 2d daughter $=<1/25>[6[\alpha-\varepsilon]-4a-2\mu]$ | $=44$
+---
+Total $=<1/25>[21\alpha+4\varepsilon-14a-7\mu]$ | $=164$
+And the master takes $\mu+2x=<1/25>[4\alpha-4\varepsilon+14a+7\mu]$ | $=236$
+Had the slave died possessed of no property whatever, his ransom would have been 200.
+His ransom, here stated, exclusive of the sum which the master inherits from him, or $a-x$, $=192$.
+@e 143 The print has $-7\mu$ in the last sum, $\mu+2x$.
+@n 145 *
+Were there the first slave only, who has paid off two-thirds of his original cost, the master having spent the money, that slave would have to complete his ransom by paying two-ninths of his original cost, that is $66<2/3>$ (see page 141).
+Were there the second slave only, who has paid off none of his original cost, he would have to ransom himself at two-thirds of his cost; that is by paying 200 (see also page 141).
+The master's heirs, in the case described in the text, are entitled to receive the same amount from the two slaves jointly, *viz.* $266<2/3>$, as they would be entitled to receive, according to the rule of page 141, from the two slaves, separately; but the payment of the sum is differently distributed; the slave who has paid two-thirds of his ransom being required to pay one-ninth only of his original cost; and the slave who has paid no ransom, being required to pay two-thirds of his own cost, and one-ninth of the cost of the first slave.
+@n 146 *
+Let A. be the first slave; his original cost $a$; the property he dies possessed of $\alpha$; and let B. be the second slave; and his cost $b$.
+Let $x$ be that which the master gives to A. in emancipating him.
+A.'s ransom is $a-x$; and his property, minus his ransom, is $\alpha-a+x$.
+A.'s daughter receives $<1/2>[\alpha-a+x]$, and the master's heirs receive $<1/2>[\alpha-a+x]$
+Hence the master receives altogether from A.,
+> a-x+<1/2>[\alpha-a+x]=<1/2>[\alpha+a-x.]
+B.'s ransom is $b-<b/a>x$
+The master's heirs receive from A. and B. together $<1/2>[\alpha+a+2b]-[[1//2a]][a+2b]x$; and this is to be made equal to twice the amount of the legacies to A. and B., that is, $<1/2>[\alpha+a+2b]-[[1//2a]][a+2b]x=2[[a+b//a]]x$
+> \therefore x=a\frac{\alpha+a+2b}{5a+6b}=<1700/15>=113<1/3>
+The master's heirs receive from A., $[[2a[\alpha+a+b]+3\alpha b//5a+6b]]=293<1/3>$
+A.'s daughter receives $[a+b][[3\alpha-2a//5a+6b]]=800\times<600/4500>=106<2/3>$
+The legacy to B. is $b[[\alpha+a+2b//5a+6b]]=188<8/9>$; his ransom is $b[[4a+4b-\alpha//5a+6b]]=311<1/9>$
+The master's heirs receive from A. and B. together $2[a+b][[\alpha+a+2b//5a+6b]]=604<4/9>$.
+@n 149 *
+The first slave is A.; his cost $a$; his property $\alpha$; he leaves a daughter.
+The second slave is B.; his cost $b$.
+Then (as in page 147) $<1/2>[\alpha-a+x]$ goes to the daughter; and $x=a[[\alpha+a+2b//5a+6b]]$
+The daughter receives $[a+b][[3\alpha-2a//5a+6b]]$
+The master receives from A. $[[2a[a+\alpha+b]+3\alpha b//5a+6b]]$ and the master receives from A. and B. together $2[a+b][[\alpha+a+2b//5a+6b]]$
+@t ll
+But if $b=a$ …… | $x=<1/11>[\alpha+3a]=127<3/11>$
+The daughter receives …… | $<2/11>[3\alpha-2a]=163<7/11>$
+The master receives from A. …… | $<1/11>[5\alpha+4a]=336<4/11>$
+The master receives from B. …… | $<1/11>[8a-\alpha]=172<8/11>$
+The master receives from A and B. …… | $<4/11>[\alpha+3a]=509<1/11>$
+If $b=0$, |
+The daughter receives | $<1/5>[3\alpha-2a]$
+The master …… | $<2/5>[\alpha+a]$, as in page 142.
+@n 150 *
+The slave A. dies before his master, and leaves a daughter. His cost is $a$, of which he has redeemed $\acute a$, which the master has spent; and he leaves property $\alpha$.
+@t ll
+Then the daughter receives …… | $<1/2>[\alpha+\acute a-a+x]$
+The master receives altogether | $<1/2>[\alpha+\acute a+a-x]$
+The master's heirs receive …… | $<1/2>[\alpha-\acute a+a-x]$
+> \text{And }<1/2>[\alpha-\acute a+a-x]=2x \qquad \therefore x=<1/5>[\alpha-\acute a+a]
+@t ll
+Hence the daughter receives | $<1/5>[3\alpha+2\acute a-2a]=140$
+The master's heirs …… | $<1/5>[2\alpha-2\acute a+2a]=160$
+The master receives, in toto, | $<1/5>[2\alpha+3\acute a+2a]=360$
+If the slave had not advanced, or the master had not spent $\acute a$, the daughter would have received $<1/5>[3\alpha+3\acute a-2a]=180$ and the master would have received $<1/5>[2\alpha+2\acute a+2a]=320$.
+@n 152 *
+A.'s price is $a$; he has advanced to his master $\acute a$; he leaves property $\alpha$. He dies before his master, and leaves a daughter.
+The master's debts are $\mu$; $x$ is what A. receives, in being emancipated; $a-x$ is the ransom; $<1/2>[\alpha+\acute a-a+x]$ is what the daughter receives.
+Then $\alpha-<1/2>[\alpha+\acute a-a+x]$ is what remains to the master; and $\alpha-<1/2>[\alpha+\acute a-a+x]-\mu$ is what remains to him, after paying his debts; and this is to be made equal to $2x$.
+> \text{Whence }x=<1/5>[\alpha+a-\acute a-2\mu]
+@t ll
+Hence the daughter receives …… | $<1/5>[3\alpha-2a+2\acute a-\mu]=640$
+The master receives, inclusive of the debt …… | $<1/5>[2\alpha+2a-2\acute a+\mu]=360$
+The master receives, exclusive of the debt …… | $<1/5>[2\alpha+2a-2\acute a-4\mu]=160$
+If the mode given in page 142 had been followed, it would have given $x=<1/5>[\alpha+a+\acute a-2\mu]$ and the daughter's portion $=<1/5>[3\alpha-2a+3\acute a-\mu]=740$.
+@e 152 The print has “The mother receives, inclusive of the debt”, and a bracket too many in the line after it.
+@n 154 *
+A. dies before his master, and leaves a mother. His price was $a$; he has redeemed $\acute a$, which the master has spent. The property he leaves is $\alpha$. He owes debts $\varepsilon$. The master owes debts $\mu$.
+> <1/3>[\alpha+\acute a-a+x-\varepsilon]\text{ is the mother's.}
+> \alpha-<1/3>[\alpha+\acute a-a+x-\varepsilon]-\varepsilon\text{ is the master's.}
+$\alpha-<1/3>[\alpha+\acute a-a+x-\varepsilon]-\varepsilon-\mu=2x=$ the master's, after paying his debts.
+@t ll
+Hence …… | $x=<1/7>[2\alpha+a-\acute a-2\varepsilon-3\mu]=300$
+Mother's …… | $=<1/7>[3\alpha-2a+2\acute a-3\varepsilon-\mu]=650$
+Master's, without $\mu$ …… | $=<1/7>[4\alpha+2a-2\acute a-4\varepsilon-6\mu]=600$
+Master's, with $\mu$ …… | $=<1/7>[4\alpha+2a-2\acute a-4\varepsilon+\mu]=900$
+A. receives, inclusive of $\varepsilon$ | $=<1/7>[3\alpha-2a+2\acute a+4\varepsilon-\mu]=850$.
+@e 154 The print has “Mother's, with $\mu$” for “Master's, with $\mu$”.
+@n 156 *
+A. is emancipated by his master, and then dies, leaving a daughter, who dies, leaving a husband. Then the master dies.
+A.'s price $=a$; his property $\alpha$. What he receives from the master $=x$.
+The daughter's property $=\delta$
+A.'s ransom $=a-x$. The daughter inherits $<1/2>[\alpha-a+x]$, and $<1/2>[\alpha-a+x]$ goes to the master.
+> <1/2>[\delta+<1/2>[\alpha-a+x]]\text{ goes to the daughter's husband}
+> \text{and }<1/2>[\delta+<1/2>[\alpha-a+x]]\text{ to the master.}
+Hence, according to the author, we are to make
+> a-x+<1/2>[\alpha-a+x]+<1/2>[\delta+<1/2>[\alpha-a+x]]&=2x
+> \therefore x=<1/9>[3\alpha+a+2\delta]&=200
+@t ll
+Daughter's share | $=<1/9>[6\alpha-4a+\delta]=100$
+Husband's …. | $=<1/9>[3\alpha-2a+5\delta]=200$
+Master's …… | $=<1/9>[6\alpha+2a+4\delta]=400$.
+@e 156 The print has $2\alpha+6a+4\delta$ in the last line; the value is the same, since here $\alpha=a=300$.
+@n 157 *
+A. is emancipated, and dies, leaving a daughter, and bequeathing one-third of his property to a stranger.
+The daughter dies, leaving a mother, and bequeathing one-third of her property to a stranger.
+A.'s price is $a$; his property is $\alpha$
+The daughter's property is $\delta$.
+A.'s ransom is $a-x$; $\alpha-a+x$ is his property, clear of ransom.
+$<1/3>[\alpha-a+x]$ goes to the stranger; and the like amount to A.'s daughter, and to the master.
+$<1/3>[3\delta+\alpha-a+x]$ is the property left by the daughter.
+$<1/9>[3\delta+\alpha-a+x]$ is the bequest of the daughter to a stranger.
+$<2/9>[3\delta+\alpha-a+x]$ is the residue, of which $<1/3>$d,
+> \text{\emph{viz.} }<2/27>[3\delta+\alpha-a+x]\text{ is the mother's,}
+> \text{and }<4/27>[3\delta+\alpha-a+x]\text{ is the master's;}
+Hence, according to the author, we are to make
+> a-x+<1/3>[\alpha-a+x]+<4/27>[3\delta+\alpha-a+x]=2x
+@t ll
+Therefore …… | $x=<1/68>[13\alpha+14a+12\delta]=210<5/17>$
+The daughter's share … | $=<1/68>[27\alpha-18a+4\delta]=136<13/17>$
+The daughter's bequest | $=<1/68>[9\alpha-6a+24\delta]=145<10/17>$
+The mother's share …. | $=<2/68>[3\alpha-2a+8\delta]=97<1/17>$
+The master's …… | $=<2/68>[13\alpha+14a+12\delta]=420<10/17>$.
+@n 159 *
+The price of the slave-girl being $a$; and what she receives on being emancipated $x$, her ransom is $a-x$.
+If her dowry is $\alpha$, he that receives her, takes $\alpha+x$.
+Hence, according to the author, we are to make
+> a-x=2[\alpha+x];\quad\text{whence }x=\frac{a-2\alpha}{3}
+And her ransom is $<2/3>[a+\alpha]$
+But if a male slave be at the same time emancipated by the master, the donee must pay the ransom of that slave. If his price was $b$, $b-<b/a>x$ is his ransom.
+Hence, according to the author, we are to make the sum of the two ransoms, *viz.* $a-x+b-<b/a>x=2[\alpha+x]$
+> \therefore a+b-2\alpha=\left[3+<b/a>\right]x \qquad \therefore x=a\frac{a+b-2\alpha}{3a+b}=125
+@t ll
+The donee pays ransom, in respect of the slave-girl | $(a-x)=375$
+and he pays ransom for the male slave …… | $b-<b/a>x=75$.
+@n 161 *
+The same notation being used as in the last example, the equation for determining $x$, according to the author, is to be
+> a-x+b-<b/a>x-x=2[\alpha+2x]
+> \therefore x=\frac{a}{6a+b}[a+b-2\alpha]=64<16/31>.
+@n 163 *
+The same notation being used as in the two former examples, the equation for determining $x$, according to the author, is
+> a-x+b-<b/a>x-<3/4>x=2[\alpha+1<3/4>x]
+> \text{Whence }x=\frac{4a}{21a+4b}[a+b-2\alpha]=73<43/109>.
+@n 164 *
+Let $a$ be the slave-girl's price $-$ $\alpha$ her dowry.
+Then, according to the author, we are to make
+> a-x+\alpha-<\alpha/a>x=2x
+> \text{Therefore }x=\frac{a}{3a+\alpha}[a+\alpha]=<3/10>\times400=120
+The donee is to receive the girl's dowry, worth 400, for 280.
+@n 165 *
+If the donor has cohabited with the slave-girl, the donor's heirs are to retain the dowry, but must allow the donee, in addition to the legacy $x$, the further sum of $<\alpha/a>x$;
+The ransom is then $a-x-<\alpha/a>x$, which according to the author is to be made equal to $2x$.
+> \text{Whence }x=\frac{a^2}{3a+\alpha}=90
+The donee is to receive the girl, worth 300, for 210.
+@e 165 The print has $3x+a$ in the denominator.
+@n 166 *
+If the donor has previously cohabited with the slave-girl, it appears from the last example, that the donee is entitled to ransom her for $a-x-<\alpha/a>x$.
+If the donee cohabits with the slave-girl, it appears from the last example but one, that he is entitled to redeem the dowry, $\alpha$, for $\alpha-<\alpha/a>x$
+The redemption of the girl and dowry is
+> a-x-<\alpha/a>x+\alpha-<\alpha/a>x,
+which, according to the author, is to be made equal to $2x$.
+> \text{That is }a+\alpha-\frac{a+2\alpha}{a}x=2x
+> \text{Whence }x=\frac{a}{3a+2\alpha}\times[a+\alpha]=109<1/11>
+The donee is to receive the girl and dowry, worth 400, for $290<10/11>$.
+@n 167 *
+The second case is here solved in a different way.
+> a-x-<\alpha/a>x&=2\left[x+<\alpha/a>x\right]
+> \therefore x&=\frac{a^2}{3[\alpha+a]}
+This being halved between the legatee and donee becomes
+> \frac{a^2}{6[\alpha+a]}=37<1/2>
+The donee receives the girl, worth 300, for $262<1/2>$.
+@n 168 *
+According to the author's rule, which is purely arbitrary,
+> a-2x+\alpha-<3\alpha/a>x=4\left[1+<\alpha/a>\right]x
+> \text{Whence }x=a\frac{a+\alpha}{6a+7\alpha}=48
+The donee will have to redeem the girl and dowry, worth 400, for 352.
+@n 169 *
+We have here the only instance in the treatise of a simple equation, involving two unknown quantities. For what the donee receives is one unknown quantity; and what the donor receives back again from the donee, called by the author “part of thing,” is the other unknown quantity.
+Let what the donee receives $=x$, and what the donor receives $=y$.
+Then, retaining the same notation as before, according to the author, the donee receives, on the whole
+> x-y-\left[\alpha-<\alpha/a>x\right]+<\alpha/a>[x-y]=2y
+and the donor receives, on the whole
+> a-x+y+\left[\alpha-<\alpha/a>x\right]-<\alpha/a>[x-y]=2\left[x+<\alpha/a>[x-y]\right]
+> \text{Whence }x&=<1/2>\,\frac{a}{4a^2+5a\alpha-\alpha^2}[3a^2+3a\alpha-2\alpha^2]=102
+> y&=<1/2>\,\frac{a}{4a^2+5a\alpha-\alpha^2}[a^2-2\alpha^2]=21
+But the reasons for reducing the question to these two equations are not given by the author, and seem to depend on the dicta of the sages of the Arabian law.
+@n 172 *
+Let $a$ be the gift of money; and the value of the measure $m\times a$.
+It appears from the context that the donee is to pay the heirs $<2/3>ma$.
+It is arbitrary how he shall apportion this sum between the money capital and the measure.
+If he pays on the money capital $p.\,a$ and on the measure …… $q.\,ma$ we have the equation
+> p.\,a+q.\,ma&=<2/3>ma
+> \text{or }p+q\,m&=<2/3>m
+> \text{The author assumes }p&=<m/2>\cdot q
+Whence $q=<4/9>$, and $p=<5/9>$, and therefore the donee pays
+@t lr
+on the money capital …. $<5/9>a$ | $=11<1/9>$
+and on the measure …. $<4/9>ma$ | $=22<2/9>$
+---
+Total …… | $33<1/3>$.
+@n 181 *
+This manuscript is apparently only an abridgement of <<Haji Khalfa’s>> work.
+@n 182 *
+I have not been able to find any information about this writer. The copy of the work to which I refer is comprized in the same volume with <<Mohammed ben Musa’s>> work in the Bodleian library. It bears no date.
+@n 184 *
+A full account of this work by Mr. <<Strachey>> will be found in the twelfth volume of the Asiatic Researches, and in <<Hutton’s>> Tracts on mathematical and philosophical subjects, vol. <<ii>>. pp. 179-193. See also <<Hutton’s>> Mathematical Dictionary, art. *Algebra.*
+@n 195 *
+> [x^2-\frac13x^2]\times3x=x^2
+> 2x^3=x^2
+> 2x=1
+> x=\frac12.
+@n 196 *
+هندسه بكسر اول و ثالث و فتح سين بي نقطه بمعني اندازه و شكل باشد و ارقامي را نيز گويند كه در زير حروف كلمات نويسند همچو ابجد هوز حطي ۱ ۲ ۳ ۴ ۵ ۶ ۷ ۸ ۹ ۱۰ “*Hindisah* is used in the sense of measurement and size; the same word is also applied to the signs which are written instead of the words (for numbers) as 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.” *Burhani Kati.*
+@n 197 *
+It is almost unnecessary to adduce further evidence in support of this remark. <<Baha-eddin>>, after a few preliminary remarks on numbers, says وقد وضع لها حكماء الهند الارقام التسعة المشهورة “Learned Hindus have invented the well known nine figures for them.” (*Kholāset al-Hisāb,* p. 16.) In a treatise on arithmetic, entitled متن النزهة في علم الحساب which forms part of Sir W. <<Ouseley’s>> most valuable collection of Oriental manuscripts, the nine figures are simply called الاشكال الهندية. See, on the subject generally, Professor <<von Bohlen’s>> work, *Das alte Indien,* (Königsberg, 1830. 1831. 8.) vol. <<ii>>. p. 224, and <<Alexander von Humboldt’s>> most interesting dissertation: *Ueber die bei verschiedenen Völkern üblichen Systeme von Zahlzeichen,* &c. (Berlin, 1829. 4.) page 24.
+@n 199 *
+The Sanskrit original of this passage affords an instance of the figurative method of the Hindus of expressing numbers by the names of objects of which a certain number is known: the expressions for the units and the lower ranks of numbers always preceding those for the higher ones. भ (lunar mansion) stands for 27; नन्द (treasure of Kuvera) for 9; and अग्नि (sacred fire) for 3: therefore भनन्दाग्नि = 3927. Again, ख (cypher) is 0; वाण (arrow of Kamadeva) stands for 5; सूर्य (the sun in the several months of the year), for 12: therefore खवाणसूर्य = 1250. For further examples, see *As. Res.* vol. <<xii>>. p. 281, ed. Calc., and the title-pages or conclusions of several of the Sanskrit works printed at Calcutta;—e. g. the *Sutras* of *Panini* and the *Siddhantakaumudi.*
+@n 199 †
+This would appear from the very manner in which our author introduces the several methods; but still more from the following marginal note of the manuscript to the present passage: وهو تقريب [p 200]لا تحقيق ولا يقف احد علي حقيقة ذلك ولا يعلم دورها الا الله لان الخط ليس بمستقيم فيوقف علي حقيقته وانما قيل ذلك تقريب كما قيل في جذر الاصم انه تقريب لا تحقيق لان جذره لا يعلمه الا الله واحسن ما في هذه الاقوال ان تضرب القطر في ثلثة وسبع لانه اخف واسرع والله اعلم ۞ “This is an approximation, not the exact truth itself: nobody can ascertain the exact truth of this, and find the real circumference, except the Omniscient: for the line is not straight so that its exact length might be found. This is called an approximation, in the same manner as it is said of the square-roots of irrational numbers that they are an approximation, and not the exact truth: for God alone knows what the exact root is. The best method here given is, that you multiply the diameter by three and one-seventh: for it is the easiest and quickest. God knows best!”
+@n 201 *
+The numbers in this and in part of the following scholium are in the MS. expressed by figures, which are never used in the text of the work.
+@n 205 *
+The name is written very indistinctly in the manuscript.
+@n 207 *
+These names are very indistinctly written in the manuscript.
+@n 208 *
+I doubt whether this is the meaning of the original, the words from محمد till يلزمه being very indistinctly written in the MS.
