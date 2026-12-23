@@ -29,7 +29,7 @@ In Tables 6–8 one finds, besides the mean longitude of the moon, its anomaly t
 @p 0077L31..0077L34
 For this one finds in Table 24 the *equation* 4° 55′ 7″[^45.3]; it is added to the mean longitude, which we found above to be 314° 6′ 28″, because the anomaly is greater than 180°; this gives 319° 1′ 35″ for the *true place* of the moon, that is, at the given time the moon was in 19° 1′ 35″ of Aquarius.
 @p 0077L35 + 0078L01..0078L02
-By the tables of Batt. one finds 330° 41′, for they give the mean longitude at the end of the 510th year as 50° 44′ 20″ instead of the 40° 56′ 38″ of our tables, and the equation is found to be 6° 19′ 57″ instead of 4° 55′ 7″.
+By the tables of Batt. one finds 330° 41′, for they give the [p. 46] mean longitude at the end of the 510th year as 50° 44′ 20″ instead of the 40° 56′ 38″ of our tables, and the equation is found to be 6° 19′ 57″ instead of 4° 55′ 7″.
 @p 0078L03..0078L06
 How Kh.'s tables of the moon are computed has not become clear to me. The greatest equation amounts to 4° 56′ at 90° of mean anomaly, which corresponds to a radius of the epicycle of c. 5$^{p}$ 10′ instead of the 5$^{p}$ 15′ of Batt.; but if one computes the equation for other anomalies (*m*) by the formula
 @m 0078L07

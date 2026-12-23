@@ -13,7 +13,7 @@ From Alexander to Christ | 311 years | 3 months | |
 From Christ to the *Hijra* | 621 years | 6 months | 15 days |
 From the *Hijra* to Yazdegerd | 9 years | 11 months | 4 days |
 @p 0067L31..0067L37 + 0068L01..0068L02
-In this Table 1 an *Aera azofar* is also named twice. This is an era that was in use in Spain among the Christian population before and after the time of *Maslama*, and that began exactly 38 years before our Christian reckoning, as our Table 1 also correctly states in the fifth and the fourth lines from the end; according to the sixth and the seventh lines from the end, however, the difference between the two eras would be 38 years and 2 days, and there is probably an error here. — This Spanish era was called by the Arabs *taʾrīkh al-ṣufr* (pronounced *aṣ-ṣufr*); that this is connected with *ṣifr* (= empty, zero), as Ideler[^36.1] conjectures, is very improbable.[^36.2]
+In this Table 1 an *Aera azofar* is also named twice. This is an era that was in use in Spain among the Christian population before and after the time of *Maslama*, and that began exactly 38 years before our Christian reckoning, as our Table 1 also correctly states in the fifth and the fourth lines from the end; according to the sixth and the seventh lines from the end, however, the difference between the two eras would be 38 years and 2 days, and there is probably an error here. — This Spanish era was called by the Arabs *taʾrīkh al-ṣufr* (pronounced *aṣ-ṣufr*); that this is connected with *ṣifr* [p. 36] (= empty, zero), as Ideler[^36.1] conjectures, is very improbable.[^36.2]
 @p 0068L03..0068L09
 At the end of this addition a second table is mentioned, with which the years of the Christian reckoning (but in the text *anni romani* stands as well as *anni domini*) can be converted into Arab years; this table is missing in all the manuscripts (see the introduction). There is only Table 3 in CO and N, headed *Pagina reducendi annos Alexandri ad elhigeram* (page for reducing the years of Alexander to the Hijra), which, however, serves in the first place to convert Arab years into years of the Seleucid era; it can, to be sure, also serve for the reverse; we shall come back to it below.
 @h 0068L10
@@ -27,7 +27,7 @@ Chapter 4. On the beginning of the Arab months
 @c 0068L32
 (Text p. 5, Tables 2–2$^{b}$.)
 @p 0068L33..0068L35 + 0069L01..0069L02
-This chapter, to which belongs Table 2 (found in all four manuscripts, but in O on the last page, 159$^{r}$), teaches how to determine the weekday (*feria*) on which any Arab month begins in any year. To make clear the rules of the text, which are often somewhat hard to understand, I give the following two examples.
+This chapter, to which belongs Table 2 (found in all four manuscripts, but in O on the last page, 159$^{r}$), teaches how to determine the weekday (*feria*) on which any Arab month begins in any year. [p. 37] To make clear the rules of the text, which are often somewhat hard to understand, I give the following two examples.
 @p 0069L03
 1. On what weekday did *Ramaḍān* of the year 529 AH begin?
 @t spec=lr 0069L04..0069L07

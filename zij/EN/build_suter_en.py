@@ -24,7 +24,7 @@ two units). Each unit is one file text/<unit>.txt:
 RANGES is FIRST..LAST, or one anchor, or several of these joined by " + ". An anchor is written in full
 (AK07-J0011-L02) or short (0011L02, 0276L100; 0011N01 for a line of the footnotes). Every line of a unit belongs to one block; a
 line may also end one block and begin another, where a sentence ends inside it. Every footnote is called once.
-In the canons [p. 2] marks the place where a page of the print begins; it is set as the page number in the margin.
+[p. 2] marks the word at which a page of the print begins; it is set as the page number in the margin. Without such a mark the page begins with the block.
 Inline: *...* italics, **...** bold, $...$ and \\[...\\] TeX math; Greek and the astronomical signs are set in
 FreeSerif.
 
@@ -167,7 +167,7 @@ def inline(s, notes=None, tn=None):
     """the English of a block: math passes as TeX; [^KEY] becomes Suter's footnote, [^n] the next note of the
     translator; {p. 2} is the beginning of a page, set in the margin"""
     out = []
-    for part in re.split(r"(\\\[.*?\\\]|\$[^$]+\$|\[\^[^\]]+\]|\{p\. \d+\} ?)", s):
+    for part in re.split(r"(\\\[.*?\\\]|\$[^$]+\$|\[\^[^\]]+\]|\{p\. [\dIVXL]+\} ?)", s):
         if part.startswith("{p. "):
             out.append(r"\Pg{" + part[4:].strip(" }") + "}")
         elif part == "[^n]":
@@ -342,11 +342,11 @@ def main():
             for x in idx:
                 if rows[x]["kind"] != "note" and rows[x]["page"] not in pages and rows[x]["page"] != "-":
                     pages.append(rows[x]["page"])
-            mark = "".join(r"\Pg{" + p + "}" for p in pages if p != last_page)
+            mark = "".join(r"\Pg{" + p + "}" for p in pages if p != last_page and "[p. " + p + "]" not in " ".join(b["text"]))
             last_page = pages[-1] if pages else last_page
-            text = " ".join(b["text"])
-            if u["part"] == "T":        # the canons mark the page where it begins
-                mark, text = "", re.sub(r"\[(p\. \d+)\]", r"{\1}", text)
+            text = re.sub(r"\[(p\. [\dIVXL]+)\]", r"{\1}", " ".join(b["text"]))      # the page mark at the word where the page turns
+            if u["part"] == "T":
+                mark = ""
                 if (m := re.match(r"\{p\. (\d+)\} ?", text)) and b["kind"] in ("part", "h", "c"):
                     mark, text = r"\Pg{" + m[1] + "}", text[m.end():]
             tn = [inline(x) for x in b["notes"]]
