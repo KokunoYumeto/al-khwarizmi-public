@@ -119,9 +119,10 @@ assert len(E)==len(P),(len(E),len(P))
 par=lambda i,x,s:'\\Unit{%s-u-%d}%s\n\n'%(x,i,s)
 w=lambda f,s:open(B+'/'+f,'w',encoding='utf-8',newline='\n').write(s)
 w('latin.tex','\\input{latin-head}\n'+''.join(par(i,'la',latin_tex(p['t'])) for i,p in enumerate(P,1)))
-w('english.tex','\\input{english-head}\n'+''.join(par(i,'en',english_tex(e)) for i,e in enumerate(E,1)))
+TIGHT=(13,16,17,21,22,23,24,25,26)                          # one line shorter where TeX can, so that the last footnote does not run over onto an empty page
+w('english.tex','\\input{english-head}\n'+''.join(par(i,'en',english_tex(e)+(r'\looseness=-1 ' if i in TIGHT else '')) for i,e in enumerate(E,1)))
 # ---- contents, notes, glossary
-SEC=[(1,'The praise of God and the purpose of the book','DIXIT algoritmi: laudes deo'),(3,'The nine letters; one as the root of number','Fecerunt igitur .ix. literas'),(4,'The places, and the little circle for an empty place','Inueni, inquid algorizmi'),(5,'Hundreds and thousands; carrying to the next place','Post differentiam decenorum'),
+SEC=[(1,'Praise, and the purpose of the book','DIXIT algoritmi: laudes deo'),(3,'The nine characters; one as the root of number','Fecerunt igitur .ix. literas'),(4,'The places, and the little circle for an empty place','Inueni, inquid algorizmi'),(5,'Hundreds and thousands; carrying to the next place','Post differentiam decenorum'),
 (6,'Reading a large number','Si autem fuerit numerus multus'),(8,'Addition and subtraction','Cum uolueris addere numerum super numerum'),(10,'Halving and doubling','Cum uolueris mediare aliquem numerum'),(11,'Multiplication, with the example 2326 by 214','Etiam patefeci in libro'),(13,'The proof by nines','Cum uolueris scire utrum inuenisti'),
 (14,'Division','In diuisione autem pones numerum'),(15,'The example 46468 by 324','Et scito quod diuisio sit similis'),(17,'Division by one figure, and a shortening','Et si uolueris diuidere differentias plures'),(18,'Fractions of sixty, and their multiplication','Hec sunt uniuersa que necessaria sunt'),(22,'Division with fractions','Scito quare cum uolueris diuidere'),
 (24,'Setting down, adding and subtracting fractions','Cum uolueris constituere numerum integrum'),(26,'Doubling and halving fractions; other fractions than sixtieths','Et cum duplare aliquem numerum')]

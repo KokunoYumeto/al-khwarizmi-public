@@ -6,11 +6,11 @@ This folder has two things: the Latin text of the treatise in English, and Bonco
 
 Read it in the bilingual reader, [../reader/algoritmi_la_en.pdf](../reader/algoritmi_la_en.pdf).
 
-- [algoritmi_en.txt](algoritmi_en.txt): the translation, one line for each Latin sentence. The marks for pages, leaves and notes are explained at the head of the file.
-- [notes.tsv](notes.tsv): 67 notes: where the print misreads the manuscript, where the manuscript itself is wrong, and the numbers of the examples, whose figures are missing in both. [small_differences.tsv](small_differences.tsv): 21 further differences between the print and the manuscript.
+- [algoritmi_en.txt](algoritmi_en.txt): the translation, one line for each paragraph. The marks for pages, leaves and notes are explained at the head of the file.
+- [notes.tsv](notes.tsv): 68 notes: where the print misreads the manuscript, where the manuscript itself is wrong, and the numbers of the examples, whose figures are missing in both. [small_differences.tsv](small_differences.tsv): 21 further differences between the print and the manuscript.
 - [glossary.tsv](glossary.tsv): 30 terms, with references to D. E. Smith, *History of Mathematics* II (1925), L. C. Karpinski, *Robert of Chester's Latin Translation of the Algebra of al-Khowarizmi* (1915), and Smith and Karpinski, *The Hindu-Arabic Numerals* (1911).
 
-The translation was made from the Latin alone. Where the print misreads the manuscript, it follows the manuscript. Where the manuscript has a wrong word, it gives the word that was meant; where it has a wrong number or a wrong kind of fraction, it keeps it, and the note gives the right one. AI-translated by Claude Opus 5.6 at effort max, December 2026. Each sentence was compared with its Latin sentence, and the numbers in the two were compared by program (`../reader/check_en.py`). No person has proofread it. Dedicated to the public domain (CC0 1.0).
+The translation was made from the Latin alone. Where the print misreads the manuscript, it follows the manuscript. Where the manuscript has a wrong word or a wrong number, it gives what was meant, and the note gives what stands there; only the rule for multiplying fractions of the same kind (p. 18) is left as the manuscript has it. AI-translated by GPT-6.2 Sol at reasoning effort max on 23 December 2026, with a page before it on how al-Khwārizmī talks where his Arabic survives ([the pages and the method](../../book/voice/)); corrected by Claude Opus 5.6 at effort max, and read whole beside the Latin by a second reader of the same model at effort high. The numbers in the two were compared by program (`../reader/check_en.py`). The translation of 22 December, sentence by sentence and closer to the Latin wording, is in the history of this folder. No person has proofread it. Dedicated to the public domain (CC0 1.0).
 
 ## Boncompagni's Italian
 

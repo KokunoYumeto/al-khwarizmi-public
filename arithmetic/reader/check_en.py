@@ -47,17 +47,14 @@ def lat(t):
         else:
             if cur is not None: out.append(cur); cur=None
     return Counter(v for v in out if v>2)
-bad=0; n=0
+# The English of 23 December 2026 has whole paragraphs, one line each; so the comparison goes paragraph by paragraph: numbers, page and leaf marks, and the length.
+# Where the English has a number that the Latin lacks, a slip of the scribe or of the print has been put right (each such place has a note), or an ordinal is written as a number.
+bad=0
 for i,(p,e) in enumerate(zip(P,E),1):
-    s=latin.sentences(p['text'])
-    if len(s)!=len(e):
-        print(f'## {i} {p["first"]} Latin {len(s)} English {len(e)}')
-        for k in range(max(len(s),len(e))): print('  ',k+1,(latin.plain(s[k])[:60] if k<len(s) else '-'),'|',(e[k][:60] if k<len(e) else '-'))
-        continue
-    n+=len(s)
-    for k,(a,b) in enumerate(zip(s,e),1):
-        A,B=lat(a),eng(b); m=(set(re.findall(r'\{[pf]:[^{}]*\}',a))^set(re.findall(r'\{[pf]:[^{}]*\}',b)))
-        if A!=B or m: bad+=1; print(f'{i}.{k} Latin only {dict(A-B)} English only {dict(B-A)} marks {m or ""} len {len(latin.plain(a).split())}/{len(b.split())}')
-        r=len(b.split())/max(1,len(latin.plain(a).split()))
-        if (r<1.0 or r>2.4) and len(b.split())>8: print(f'   length {i}.{k}: {r:.2f}')
-print('sentences compared',n,'with a difference',bad)
+    a=' '.join(latin.sentences(p['text'])); b=' '.join(e); A,B=Counter(),Counter()
+    for x in latin.sentences(p['text']): A+=lat(x)
+    for x in re.split(r'(?<=[.:;!?])\s+',b): B+=eng(x)
+    m=set(re.findall(r'\{[pf]:[^{}]*\}',a))^set(re.findall(r'\{[pf]:[^{}]*\}',b)); g=len(re.findall(r'\{gap[^{}]*\}',a)),len(re.findall(r'\{gap[^{}]*\}',b)); r=len(b.split())/max(1,len(latin.plain(a).split()))
+    if A!=B or m or g[0]!=g[1]: bad+=1; print(f'{i} Latin only {dict(A-B)} English only {dict(B-A)} marks {m or ""} gaps {g if g[0]!=g[1] else ""} words {r:.2f}')
+    elif r<1.0 or r>2.0: print(f'   length {i}: {r:.2f}')
+print('paragraphs compared',min(len(P),len(E)),'with a difference',bad)

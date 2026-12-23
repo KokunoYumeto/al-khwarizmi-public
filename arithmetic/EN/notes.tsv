@@ -1,5 +1,5 @@
 id	anchor	kind	in_print	in_manuscript	note
-T01	AK02-F007-L10	word	collectione quoque ac dispersione		Gathering together and separating: the Arabic pair al-jamʿ wa-l-tafrīq, addition and subtraction. Below, the text has *colligere* and *addere* for adding and *minuere* for subtracting.
+T01	AK02-F007-L10	word	collectione quoque ac dispersione		Putting together and taking apart: the Arabic pair al-jamʿ wa-l-tafrīq, addition and subtraction. Below, the text has *colligere* and *addere* for adding and *minuere* for subtracting.
 CN001	AK02-F007-N01	misprint	nelle linea 25		Read «nella linea 25»: the article is plural before a singular noun.
 T02	AK02-F009-L06	word	differentiis		*differentia*, “difference”, is this text's word for the place of a figure in a number; from p. 10 on it also has *mansio*, here “position”.
 CN002	AK02-F010-L13	print	.300.	200	The print repeats the 300 of the next clause. A reader of this copy wrote 200 in the margin.
@@ -15,7 +15,7 @@ T06	AK02-F017-L07	figure	et hec est figura eorum		The figure is missing: 2326 an
 T07	AK02-F017-L09	print	uel quod exierit	& quod exierit	The print writes out the sign &, “and”, as «uel», “or”: here, twice more on this page, and four times in the reading of the large number on p. 7. On p. 15 («uel .iiii.») the manuscript has «uel» too, in the sense of “that is”.
 T34	AK02-F017-L11	print	que succeditur	que succedit	“which follows”. A reader of this copy marked the word.
 CN006	AK02-F017-L18	print	pur successiones	per successiones	«pur» is a misprint.
-CN007	AK02-F018-L14	print	debebimus	delebimus	“we shall delete”: the figure above is erased and the product written in its place. «debebimus» is “we shall owe”. A reader of this copy wrote «delebimus» in the margin.
+CN007	AK02-F018-L14	print	debebimus	delebimus	“we will erase”: the figure above is erased and the product written in its place. «debebimus» is “we will owe”. A reader of this copy wrote «delebimus» in the margin.
 T08	AK02-F018-L23	figure	et hec est figura numeri		The figure is missing: 497764.
 T09	AK02-F019-L04	print	et proinde ex eo	et proice ex eo	“and throw out of it”. «proinde», “accordingly”, leaves the clause without a verb. A reader of this copy wrote «proice» in the margin.
 T10	AK02-F019-L20	print	plus 1 :	plus .i.	«.i.» is the short form of *id est*, “that is”. A reader of this copy wrote «idest» in the margin.
@@ -25,6 +25,7 @@ CN008	AK02-F021-L01	manuscript	quadringinta milia	the same	Read «quadraginta mi
 T13	AK02-F021-L11	figure	in ea que succedit .iiii.or idem .iiii.or		The figure is missing: 46468 and, below it, 324, with its 3 below the 4 of the ten thousands, its 2 below the 6 and its 4 below the 4 of the hundreds.
 T14	AK02-F021-L12	manuscript	insipientes	the same	For «incipientes», “beginning”. «insipientes» would be “foolish”.
 T15	AK02-F021-L14	manuscript	quater unum	the same	Read «quatuor», four: the one is written above the 4 of the hundreds. «quater» is “four times”.
+T37	AK02-F022-L08	manuscript	supra tres qui sunt .xx.	the same	Read «supra duos», above the two, as in the step before this one: the 2 of the twenty stands above the three, and its circle above the two.
 CN009	AK02-F022-L11	manuscript	cxxviii.	the same	Read «cxlviii.», 148: less 12 it leaves the 136 of the text.
 T16	AK02-F022-L15	figure	et hec figura eorum		The figure is missing. The quotient is 143 and 136/324.
 T17	AK02-F022-L20	manuscript	eo quod sint plus .viii.	the same	That nine is more than eight is not the reason. Nine is put below the 8 because it is more than the 1 in the last place, as the text says on p. 17.
@@ -33,7 +34,7 @@ T18	AK02-F022-L32	manuscript	qui erat eos (sic)	the same	The «(sic)» is Boncom
 T36	AK02-F023-L10	manuscript	et viii., et in tercia differentia	the same	The second «et» is superfluous: eight in the third place.
 T19	AK02-F023-L13	figure	fuitque figura eorum ita		The figures of this example are missing: 1800 with 9 below the 8, and the quotient, 200, above.
 T20	AK02-F023-L21	content	de extractione radicum		Nothing on the extraction of roots follows: the text breaks off in the multiplication of fractions.
-T21	AK02-F023-L24	word	exitum partium		*exitus*, “outcome”: the Arabic makhraj, the word for the denominator of a fraction.
+T21	AK02-F023-L24	word	exitum partium		*exitus*, “coming out”: the Arabic makhraj, the word for the denominator of a fraction.
 CN011	AK02-F024-L10	print	secunda in secundis tercia; et tercia in terciis quarta; et quarta in quartis quarta	… et quarta in quartis quinta	The manuscript gives each time the next kind. That is right for minutes by minutes, by seconds, by thirds and by fourths, but not for two numbers of the same kind: seconds by seconds are fourths, thirds by thirds sixths, and fourths by fourths eighths.
 T22	AK02-F024-L11	manuscript	coniunctis	the same	Read «coniungis», you join: the clause has an object and no other verb.
 T33	AK02-F024-L19	manuscript	omnia quoque lx.	the same	Read «omnia queque .lx.», every sixty, as twice further down the page.
@@ -61,8 +62,8 @@ M01	AK02-F007-L05	print	DIXIT algoritmi	algorizmi	So also eleven lines below («
 M02	AK02-F009-L28	print	esset decenis	decenus	The word is under a stain in the manuscript; its strokes fit «decenus», “a ten”, which a reader of this copy also wrote.
 M03	AK02-F010-L04	print	caracter qui sic	caracter qui sig^c^	The short form of «significat», “signifies”. The print has «sic», “thus”, four times here and once on p. 5. A reader of this copy corrected it.
 M04	AK02-F012-L11	print	addensque	adderesque	“and were to add”: the verb goes with «inuenisses» before it and «faceres» after it. For «remanet», two lines below, the manuscript has a short form of «remaneret».
-M05	AK02-F013-L18	manuscript	Due litere	the same	Read «Que litere cum collegeris eas», “when you have collected these letters”. The initial was painted in later. The small letter beside it, which told the painter what to paint, looks like a q. «Due» is “two”.
+M05	AK02-F013-L18	manuscript	Due litere	the same	Read «Que litere cum collegeris eas», “when you put these characters together”. The initial was painted in later. The small letter beside it, which told the painter what to paint, looks like a q. «Due» is “two”.
 M06	AK02-F014-L23	print	nichil in ceteris remanserit	nichil remanserit	In the manuscript points stand under «in ceteris» and strike it out. The words belong to the next sentence.
-M07	AK02-F016-L20	manuscript	Etiam patefeci	the same	Read «Et iam patefeci», “and I have already made plain”, as on p. 2.
+M07	AK02-F016-L20	manuscript	Etiam patefeci	the same	Read «Et iam patefeci», “and I have already explained”, as on p. 2.
 M08	AK02-F021-L02	print	uersus sinistram, et prima	uersus sinistram .iiii.^or^ et prima	The print leaves out the four. A reader of this copy supplied it.
 M09	AK02-F029-N02	print	dicque constitues .viii.	Sicque constitues .viii.	These words stand alone at the foot of the manuscript’s last page. They are a catchword: with them began the next leaves, which are lost. The top stroke of the S is faded, so that it looks like a d. The library reads «Sicque» too.

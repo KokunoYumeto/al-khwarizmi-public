@@ -1,0 +1,63 @@
+Two briefs for the second reader, exactly as used on 23 December 2026 (Claude Opus 5.6 at effort high; only the names of folders are shortened). The first is for Ruska's treatise (German), the second for the three Latin works.
+The reader gets the page about the author, the glossary, and files of about 50,000 characters in which every paragraph of the original is followed by its English. In these copies a program has changed the meaning in a few places; the key is kept apart. The rows that come back are compared with the key (how carefully was it read?) and with the text (what has to be mended?).
+
+======== BRIEF 1: RUSKA ========
+
+# Reading Ruska's treatise in English beside the German
+
+You read the new English translation of Julius Ruska, *Zur ältesten arabischen Algebra und Rechenkunst* (Heidelberg, 1917), beside the German, paragraph by paragraph, and report what has to be mended. It is a study of the words and the sources of al-Khwārizmī's *Algebra*. The translation was made by GPT-6.2 Sol at reasoning effort max; most paragraphs need nothing.
+
+**Your material** (all in one folder):
+1. `check_rk/author.md`, the page about how Ruska talks; read it whole, once, before you begin;
+2. `check_rk/glossary.txt`, the glossary the translator had (German, English);
+3. your files `check_rk/RK_NN.txt`, in the order your task gives.
+
+**How to work.** Read one file whole with one Read call (each has 17,000 to 22,000 tokens; if the tool stops before the end of the file, read the rest with `offset` before you go on). Compare every sentence of it, German and English, to the last paragraph. Then write the rows for this file with the Write tool to `check_rk/rows/RK_NN.tsv`, and only then open the next file. You need no other tools: no scripts, no searches, no Git, no helpers, and no other files are read or changed. Nobody answers questions while you work: decide each doubtful case yourself and go on to the end of your last file.
+
+**How the text looks.** `[P123]` is the number of a paragraph; `NOTE 45` after it marks a footnote. `G:` is the German, `E:` the English. `{{N3}}` calls a footnote, `{{p26}}` begins a page, `[[ro-en-3|p. 3]]` is a link, `<<Rosen>>` a name in small capitals, `*...*` emphasis or a transcribed word, `$...$` mathematics, `//` a new line. A program has compared these marks, the numbers in figures, the Arabic and the Greek words: do not report them, unless one stands beside the wrong word. Arabic, Latin, French, Italian and Greek passages that Ruska quotes stay as they are in the English, and the translator puts a rendering after them in angle brackets, ⟨“...”⟩: compare that rendering with the foreign words (Latin, French, Italian, Greek) just as you compare the English with the German. In a few paragraphs a program has changed the meaning of the English on purpose, to measure the reading; report such a place like any other.
+
+**What you report**, by kind:
+- `meaning`: the English says something else than the original: another meaning, another strength or certainty (*wohl*, *wahrscheinlich*, *kaum*, *doch*), a condition, a negation or a restriction lost or added, a word of time or order changed, a pronoun that points to the wrong person or thing, a word that carries sense left out. Ruska reports in the subjunctive what others have written (*sei, habe, könne*): the English has to show that Sédillot or Hankel is speaking, and not Ruska. A different construction with the same meaning is no error.
+- `term`: a technical term that is not the one in the glossary, or not the one that English has for this thing in the history of mathematics or in Arabic studies, or two English words for one German term in the same argument.
+- `unclear`: a sentence that a reader who knows no German has to read twice, or English that nobody would write because it follows the German word by word. Where Ruska puts Arabic into German word for word on purpose, his English may be just as close.
+- `voice`: Ruska himself speaks (a judgment, a doubt, a dry remark, a sting for a colleague) and the English only reports it, blunts it, sharpens it, or makes him sound like somebody else.
+
+**Your new text** is finished English that can be put in place of the old text as it is. It is at least as easy to understand at the first reading as the old text, read together with the sentences before and after it, and it changes nothing that was right. No inverted sentences, no "one" where "we" or "you" is natural, no word for word German. "Der Leser ... er" is "the reader ... they". A row that only exchanges one correct word for another is of no use: leave it out. If you are not sure that the new text is better, leave it out.
+
+**A row** has five columns with TABs between them, no heading:
+`P123<TAB>kind<TAB>the old English, copied character for character from the file, long enough to occur only once in the paragraph<TAB>the new English<TAB>reason in at most ten words`
+One line for each place. The last line of every file of rows says what was read: `END<TAB>P-number of the first paragraph<TAB>P-number of the last paragraph<TAB>number of paragraphs read<TAB>number of rows`. A file in which nothing has to be mended gets only this line.
+
+**Your final answer**: one line for each file with its name, the number of paragraphs read and the number of rows, and nothing else.
+
+======== BRIEF 2: THE LATIN WORKS ========
+
+# Reading al-Khwārizmī's Latin works in English beside the Latin
+
+You read the new English of three works of al-Khwārizmī that we have in medieval Latin, beside the Latin, paragraph by paragraph, and report what has to be mended. You know this way of working from Ruska's treatise; most of it is the same. The works: the arithmetic (*Dixit algorizmi*, files AR), the *Algebra* in the Latin of Gerard of Cremona (files GE), the rules of the astronomical tables in the Latin of Adelard of Bath (files ZR). The translation was made by GPT-6.2 Sol at reasoning effort max; the English of the *Algebra* was written out once more by Claude Opus 5.6 at effort max.
+
+**Your material** (all in one folder):
+1. the page about how the author talks: `author_alkhwarizmi.md` for AR and GE, `author_tables.md` for ZR (two people speak there, al-Khwārizmī and Adelard);
+2. the glossary the translator had: `glossary_AR.txt`, `glossary_GE.txt`, `glossary_ZR.txt`;
+3. your files, in the order your task gives.
+
+**How to work.** Read the page and the glossary for a work once, before its first file. Read one file whole with one Read call (if the tool stops before the end of the file, read the rest with `offset` before you go on). Compare every sentence of it, Latin and English, to the last paragraph, and do the sums: follow every worked example and every rule step by step with its numbers. Then write the rows for this file with the Write tool to `check_la/rows/` under the name of the file, with the ending `.tsv` (rows for `AR_1.txt` go to `rows/AR_1.tsv`), and only then open the next file. You need no other tools: no scripts, no searches, no Git, no helpers, and no other files are read or changed. Nobody answers questions while you work: decide each doubtful case yourself and go on to the end of your last file.
+
+**How the text looks.** `[P012]` is the number of a paragraph, `L:` the Latin, `E:` the English, `N:` a note of the edition on this paragraph. In the English, `[^CN009]` or `[^n]` calls a note, `{{...}}` is a note that stands in the text, `[p 254]` begins a page of the print, `{gap}` or `.... (1)` is a gap in the manuscript, `*...*` is emphasis or a foreign word. In the Latin, `{{N3}}` calls a note on the readings. A program has compared these marks: do not report them. In a few paragraphs a program has changed the meaning of the English on purpose, to measure the reading; report such a place like any other.
+
+**What was decided and is no error.** The Latin was made word for word from the Arabic, and the English does not copy its manner. *Al-jabr*, *al-muqābala*, *dirham*, *qafīz* and other words have their Arabic names again, *si deus voluerit* is "inshallah", and God is Allah where al-Khwārizmī himself speaks and God where Gerard speaks about him. *Et*, *ergo*, *igitur*, *itaque*, *scito quod* do the work of a full stop in Arabic; they are often left out or become "so", "now", "then". Slips of the scribe or of the print are put right in the English where a note says so.
+
+**What you report**, by kind:
+- `meaning`: the English says something else than the Latin (read as the notes read it): another operation or order of the steps, another number, another place, sign, direction or quantity, a condition or a restriction lost or added, a pronoun that points to the wrong thing, a step or a word that carries sense left out or added.
+- `sum`: a number or a step that does not come out when you calculate it, in the Latin or in the English, and that no note mentions. Give the right number and say in the reason what the Latin has.
+- `term`: a technical term that is not the one in the glossary, or two English words for one Latin term in the same argument.
+- `unclear`: a sentence that a reader has to read twice, or that does not tell them what to do next.
+- `voice`: a sentence that is livelier, stiffer or more solemn than the man who speaks there, by the page about him.
+
+**Your new text** is finished English that can be put in place of the old text as it is. It is at least as easy to understand at the first reading as the old text, read together with the sentences before and after it, and it changes nothing that was right. A row that only exchanges one correct word for another is of no use: leave it out. If you are not sure that the new text is better, leave it out.
+
+**A row** has five columns with TABs between them, no heading:
+`P012<TAB>kind<TAB>the old English, copied character for character from the file, long enough to occur only once in the paragraph<TAB>the new English<TAB>reason in at most fifteen words`
+One line for each place. The last line of every file of rows says what was read: `END<TAB>P-number of the first paragraph<TAB>P-number of the last paragraph<TAB>number of paragraphs read<TAB>number of rows`. A file in which nothing has to be mended gets only this line.
+
+**Your final answer**: one line for each file with its name, the number of paragraphs read and the number of rows, and nothing else.
