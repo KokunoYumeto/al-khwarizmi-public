@@ -6,13 +6,13 @@ Gerard of Cremona (d. 1187) translated al-Khwārizmī's *Kitāb al-jabr wa-l-muq
 
 ## Read
 
-- [gerard_la_en.pdf](gerard_la_en.pdf): the Latin, then the English, 41 pages. The numbers in the right margin are the pages of the print, those in the left margin the paragraphs; each opens the same place in the other language. At the end stand the corrections to the print, the Latin–English terms, and the sources and credits.
+- [gerard_la_en.pdf](gerard_la_en.pdf): the Latin, then the English, 42 pages. The numbers in the right margin are the pages of the print, those in the left margin the paragraphs; each opens the same place in the other language. At the end stand the corrections to the print, the Latin–English terms, and the sources and credits.
 
 ## How it is made
 
-- The Latin was put together from six machine readings of digitised copies of the book. Where they disagreed, and at every odd reading, the page image was looked at. The text was then read whole once.
+- The Latin was put together from six machine readings of digitized copies of the book. Where they disagreed, and at every odd reading, the page image was looked at. The text was then read whole once.
 - The medieval spelling of the print stays, with its varying forms. Seventy-six errors of the print or of its manuscripts are corrected in the text and listed with the reading of the print in [corrections.tsv](corrections.tsv). Words in angle brackets ⟨ ⟩ are supplied.
-- The English was made anew on 23 December 2026. Gerard translated word for word; the English does not copy his manner but lets al-Khwārizmī talk as he does in his Arabic, which survives ([the page on his voice and the method](../book/voice/)). It follows the Latin paragraph by paragraph, with one term for one meaning ([glossary.tsv](glossary.tsv), with references to Karpinski's Latin glossary of 1915). *Census* is “square” for the second power and “amount” where it is the quantity that a problem is about. *Al-jabr* and *al-muqābala* keep their names, *dragma* is the dirham, and *si deus voluerit* is inshallah.
+- The English was made on 24 December 2026 ([how, and with which instruction](../book/voice/)). Gerard keeps close to the words of the Arabic; the English follows the sense and not his word order. It follows the Latin paragraph by paragraph, with one term for one meaning ([glossary.tsv](glossary.tsv), with references to Karpinski's Latin glossary of 1915). *Census* is “square” for the second power and “amount” where it is the quantity that a problem is about. *Al-jabr* and *al-muqābala* keep their names, *dragma* is the dirham, and *si deus voluerit* is inshallah.
 - The number words of the two texts were compared by script (`check_numbers.py`), and the reckoning of every problem was computed again (`check_problems.py`).
 - The figures are drawn to scale after the text.
 
@@ -29,4 +29,4 @@ Gerard of Cremona (d. 1187) translated al-Khwārizmī's *Kitāb al-jabr wa-l-muq
 
 ## Credits and licence
 
-al-Khwārizmī (fl. c. 820), Gerard of Cremona (d. 1187) and Guillaume Libri (1803–1869): the text, in the public domain. The transcription, the notes and the drawings were made by AI (Claude Opus 5.6 at effort max, December 2026), and so was the English translation (GPT-6.2 Sol at reasoning effort max, gone through beside the Latin and written out once more by Claude Opus 5.6 at effort max, then read whole beside the Latin by a second reader of the same model at effort high), under the coordination of Floris Alderliefste. They are dedicated to the public domain (CC0 1.0).
+al-Khwārizmī (fl. c. 820), Gerard of Cremona (d. 1187) and Guillaume Libri (1803–1869): the text, in the public domain. The transcription, the notes and the drawings were made by AI (Claude Opus 5.6 at effort max, December 2026), and so was the English translation (GPT-6.2 Sol at reasoning effort max, read whole beside the Latin by Claude Opus 5.6 at effort high, with the findings decided by Claude Opus 5.6 at effort max), under the coordination of Floris Alderliefste. They are dedicated to the public domain (CC0 1.0).

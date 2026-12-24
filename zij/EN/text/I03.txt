@@ -14,7 +14,7 @@ Moon [Mond] see Motion [Bewegung], Latitude [Breite], Longitude [Länge], Sublim
 @e 0287L15
 Orbit of the moon, its obliquity to the ecliptic [Mondbahn] 59.
 @e 0287L16..0287L17
-Nodes of the moon, their longitude [Mondknoten], see Longitude of the dragon's head [Länge].
+Nodes of the moon, their longitude [Mondknoten], see Longitude of the Dragon's head [Länge].
 @e 0287L18
 μονή = the remaining, staying, see Mora.
 @e 0287L19
@@ -107,7 +107,7 @@ Puncta (= Minuta) 36.
 @c 0287L76
 **Q.**
 @e 0287L77..0287L78
-Square aspect (tetragonum) [Quadratschein] 30, 31, 98, 99, 101, T. 91–114.
+Quartile aspect (tetragonum) [Quadratschein] 30, 31, 98, 99, 101, T. 91–114.
 @e 0287L79
 Quadripartitum 96, 99.
 @e 0287L80
@@ -227,7 +227,7 @@ Star year [Sternjahr] see Year, sidereal [Jahr, siderisches].
 @e 0288L58
 Standing still of the planets [Stillstand], see Stations [Stationen].
 @e 0288L59
-Hours, unequal [Stunden, ungleiche], see Temporal hours [Zeitstunden].
+Hours, unequal [Stunden, ungleiche], see Seasonal hours [Zeitstunden].
 @e 0288L60
 Hour angle [Stundenwinkel] 92, 93.
 @e 0288L61
@@ -265,7 +265,7 @@ Tempora = equatorial degrees 97.
 @e 0288L85
 Termini see Bounds [Grenzen].
 @e 0288L86
-Tetragonum see Square aspect [Quadratschein].
+Tetragonum see Quartile aspect [Quadratschein].
 @e 0288L87
 Thābit b. Ḳurra XI.
 @e 0288L88
@@ -355,11 +355,11 @@ Time, mean [Zeit, mittlere] 80.
 @e 0289L38
 Equation of time [Zeitgleichung] 25, 80, 84, 106, T. 67–68.
 @e 0289L39..0289L41
-Temporal hours (unequal) [Zeitstunden] 20, 21, 25, 76, 81, 84, 97, 98; see also Night hours [Nachtstunden] and Day hours [Tagesstunden].
+Seasonal hours (unequal) [Zeitstunden] 20, 21, 25, 76, 81, 84, 97, 98; see also Night hours [Nachtstunden] and Day hours [Tagesstunden].
 @e 0289L42
 Zenith distance (of the moon) [Zenitdistanz] 92.
 @e 0289L43
-Centre [Zentrum] see Centrum.
+Center [Zentrum] see Centrum.
 @e 0289L44
 Zeuthen, H. G. VII, 68, 71.
 @e 0289L45

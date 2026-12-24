@@ -1,21 +1,21 @@
 @unit K19
 @p 0118L01..0118L04
-From these examples one sees that Kh. (or al-Majrīṭī) on the whole followed Ptol. in determining the syzygies, as Batt. did too. The determinations of the *Sūrya-Siddhānta* are incomplete and obscure in this respect[^86.1].
+From these examples we see that Kh. (or al-Majrīṭī) followed Ptol. on the whole in finding the syzygies, just as Batt. did. The rules in the *Sūrya-Siddhānta* are incomplete and obscure on this point[^86.1].
 @h 0118L05
-Chapter 33. How the eclipse of the moon is determined[^86.2]
+Chapter 33. How to determine an eclipse of the moon[^86.2]
 @c 0118L06
 (Text pp. 26–28, Tables 73–76.)
 @p 0118L07..0118L09
-Since chapter 32 appears to have been inserted at this place[^86.3], as it does not fit at all the subject treated in chapters 31 and 33, namely the computation of the syzygies and of the eclipses, we take chapter 33 directly here.
+Since chap. 32 appears to have been inserted at this point[^86.3]—it does not fit at all with the subject of chaps. 31 and 33, namely how to calculate syzygies and eclipses—we go straight on to chap. 33 here.
 @p 0118L10..0118L13
-Batt.'s rules for determining the time and the magnitude of eclipses are much more complicated than Kh.'s; he deals with them in chapters 43 and 44[^86.4]. Kh.'s tables, on the other hand, are worked out somewhat further: Batt. has left to computation various things that can be read off from the tables in Kh.
+Batt.'s rules for finding the time and magnitude of eclipses are much more complicated than Kh.'s; he deals with the subject in chaps. 43 and 44[^86.4]. On the other hand, Kh.'s tables go a little further: Batt. leaves several things to be calculated that can be read straight from Kh.'s tables.
 @p 0118L14..0118L17
-To compute an *eclipse of the moon*, one first determines and notes: the time of the opposition, the true places of the sun and the moon, and the corrected argument of latitude. For our example of an *opposition* given above (pp. 84–85) these quantities are the following:
+To calculate a *lunar eclipse*, we first find and write down the time of opposition, the true places of the sun and moon, and the corrected argument of latitude. For the example of an *opposition* we gave above (pp. 84–85), these quantities are as follows:
 @t spec=lll 0118L18..0118L20
 ! Time of the opposition: | True place of the sun // (or of the moon): | Corrected argument // of latitude:
 13 Rabīʿ II, 146, 14$^{h}$ | 97° 12′ 45″ (277° 12′ 45″) | 359° 11′ 53″
 @p 0118L21..0118L30
-We must now first examine whether the moon is near the earth or far from it, for on this depends the size of the earth's shadow, and with it also the duration and the magnitude of the eclipse. According to a remark at the end, which stands only in Mss. C and N[^86.5], the moon is *in spatio longinquo* (at the far distance) when its longitude amounts to 89°–91°, and *in spatio propinquo* (at the near distance) when it amounts to 269°–271°. In our case it amounts to c. 277° 13′, which is no longer taken as the near distance, at least as regards our computation; in this case, then, according to the precept, we must enter with the argument of latitude (359° 12′)[^86.6] both the tables *pro spatio propinquo* and those *pro spatio longinquo*. We now find in Table 76, for this argument of latitude (by interpolation), the following data:
+We must now first see whether the moon is at perigee or apogee, since the size of the shadow of the earth, and thus also the duration and magnitude of the eclipse, depend on this. According to a remark at the end that appears only in MSS C and N[^86.5], the moon is in *spatio longinquo* (apogee) when its longitude is 89°–91°, and in *spatio propinquo* (perigee) when it is 269°–271°. In our case it is about 277° 13′, and that no longer counts as perigee, at least for our calculation. So in this case, following the rule, we must enter both the tables *pro spatio propinquo* and those *pro spatio longinquo* with the argument of latitude (359° 12′)[^86.6]. In Table 76 we now find the following data for this argument of latitude (by interpolation):
 @t spec=lccc 0119L01..0119L05
 ! | Digits of the eclipse: | Min. and sec. of the casus: | Min. and sec. of the half mora:
 | 20$^{\text{dig.}}$ 14′ | 34′ 45″ | 27′ 8″
@@ -23,43 +23,43 @@ We must now first examine whether the moon is near the earth or far from it, for
 | 19$^{\text{dig.}}$ 16′ | 29′ 39″ | 21′ 2″
 differences: | 0$^{\text{dig.}}$ 58′ | 5′ 6″ | 6′ 6″
 @p 0119L06..0119L11
-These are the differences of the three data at the near and the far distance. What, then, do these data mean? Our text tells us nothing about it; but Batt. instructs us in chapter 43.[^87.1] He, like Kh., understands by the *digits* of the eclipse, in a *partial* as well as in a *total* eclipse of the moon, the distance from the edge of the earth's shadow to the edge of the disc of the moon that is convex towards it, in parts of which 12 go to the diameter of the moon.
+These are the differences in the three quantities between perigee and apogee. Now what do these quantities mean? Our text tells us nothing about this, but Batt. explains it in chap. 43.[^87.1] By the *digits* of an eclipse, both he and Kh. mean, for a *partial* as for a *total* lunar eclipse, the distance from the edge of the shadow of the earth to the edge of the moon's disk that is convex toward it, measured in parts of which 12 make up the moon's diameter.
 @p 0119L12..0119L14
-If *S* is the centre of the earth's shadow, which must lie in the ecliptic, and *M* the centre of the moon (in Fig. 1 for a partial, in Fig. 2 for a total eclipse), then in Fig. 1 *AM*, expressed in digits (inches), is the magnitude of the eclipse, in
+If *S* is the center of the shadow of the earth, which must lie on the ecliptic, and *M* the center of the moon (in Fig. 1 for a partial eclipse, in Fig. 2 for a total eclipse), then in Fig. 1 *AM*, expressed in Digiti (digits), is the magnitude of the eclipse, and in
 @t spec=cc 0119L15
 Fig. 1. | Fig. 2.
 @fig 87
 @p 0119L16..0119L21
-Fig. 2 *AB*. It is computed in the following way (by Batt.'s simple precept): one adds the two radii, of the shadow and of the moon (in both figures let this be *SC*), subtracts from this sum the latitude of the moon (*SM*), and so has the magnitude of the eclipse in minutes (in Fig. 1 *AM*, in Fig. 2 *CM* = *AB*). One multiplies this by 12 and divides the product by the diameter of the moon in minutes, and so has the eclipse in *digits*.
+Fig. 2 it is *AB*. Here is how to calculate it (by Batt.'s simple rule): we add the two radii of the shadow and the moon (let their sum be *SC* in both figures) and subtract the latitude of the moon (*SM*) from that sum. This gives the magnitude of the eclipse in minutes (in Fig. 1 *AM*, in Fig. 2 *CM* = *AB*). We multiply this by 12 and divide the product by the moon's diameter in minutes, and so have the eclipse in *digits*.
 @p 0119L22..0119L29 + 0120L01..0120L02
-As for the terms *casus* and *mora*, the former is the translation of the Arab. *suqūṭ*, which we must translate here by “falling in”; by this word the Arab astronomers render the Ptolemaic *ἔμπτωσις* = the “falling into”; *casus* therefore means the phase from the beginning of the eclipse to the beginning of totality. The second (*mora*) is the translation of the Arab. *mukth* (or *makth*) = “staying”, which in turn translates the Ptolemaic *μονή*; *mora* therefore means the phase of the total eclipse. — In the text of this chapter there also occurs *respiratio*, as the translation of the Arab. *injilāʾ* = “appearing”, which in turn corresponds to the Ptolemaic [p. 88] *ἀναπλήρωσις* = the “making full again” (of the moon); *emersio* would be better than *respiratio*.
+As for the terms *Casus* and *Mora*, the first is the translation of the Arabic *suqūṭ*, which we must translate here as “falling in.” This is the word the Arab astronomers use to render Ptolemy's *ἔμπτωσις* = “falling inside”; *Casus* thus means the phase from the beginning of the eclipse to the beginning of totality. The second (Mora) is the translation of the Arabic *mukth* (or *makth*) = “lingering,” which translates Ptolemy's *μονή*; *Mora* thus means the phase of total eclipse. — In the text of this chapter we also find *respiratio* as the translation of the Arabic *injilāʾ* = “appearing,” which in turn corresponds to Ptolemy's [p. 88] *ἀναπλήρωσις* = “making full again” (of the moon); *emersio* would be better than *respiratio*.
 @p 0120L03..0120L15
-For computing the minutes of the *casus* and of the *mora* we likewise give Batt.'s rules (I, 98, ll. 5–14), and show their correctness with the help of the following two figures. Batt. says first: from the square of the sum of the two radii (*MS*$^{2}$ in Fig. 3) subtract the square of the latitude of the moon (*SN*$^{2}$); then the root of the difference (thus *MN*), divided by the hourly motion of the moon, gives the time from the beginning of the eclipse to the middle of the total eclipse (thus the *casus* and the *half mora* together). — Secondly he says: if a total eclipse takes place (and one wants to know its time alone), subtract the diameter of the moon (*MT* in Fig. 4) from the sum of the two radii (*ST*)[^88.1], and from the square of this difference (*SM*$^{2}$) subtract the square of the latitude of the moon (*SN*$^{2}$); then the root of the difference (thus *MN*), divided by the hourly motion of the moon, gives half the time of the total eclipse (thus the *half mora*). If one subtracts this from the time obtained by the first rule, one obtains the time of the *casus*.
+To calculate the minutes of the *Casus* and the *Mora*, we again give Batt.'s rules (I, 98, lines 5–14) and show that they are correct with the help of the following two figures. Batt. says first: From the square of the sum of the two radii ($MS^{2}$ in Fig. 3), subtract the square of the moon's latitude ($SN^{2}$); the square root of the difference (that is, *MN*), divided by the moon's hourly motion, gives the time from the beginning of the eclipse to the middle of the total eclipse (that is, the *Casus* and *half the Mora* together). — Second, he says: If the eclipse is total (and we want to know how long the total eclipse alone lasts), subtract the moon's diameter (*MT* in Fig. 4) from the sum of the two radii (*ST*)[^88.1]; from the square of this difference ($SM^{2}$), subtract the square of the moon's latitude ($SN^{2}$). The square root of the difference (that is, *MN*), divided by the moon's hourly motion, gives half the duration of the total eclipse (that is, *half the Mora*). Subtracting this from the time found by the first rule gives the duration of the *Casus.*
 @t spec=cc 0120L16
 Fig. 3. | Fig. 4.
 @fig 88
 @p 0120L17..0120L25
-Let us now return to the differences obtained above between the data of the near and the far distance. They now undergo a correction which comes from the change of the diameter of the moon in its motion from the apogee to the perigee, and which is determined with the help of the second-to-last column of Table 74 (or 73), headed *Tabula proportionis*. One enters this column with the *anomalia aequata* (the corrected anomaly), which in our case is, in round numbers, 285° 45′ (see above, p. 85); the corresponding value, called *dakaicae superationum* (minutes of the excesses), is 20′ 43″; by this number, which is thus = 20$\tfrac{43}{60}$ ∶ 60, that is, as a decimal fraction, = 0.345, one multiplies the above three differences, and obtains the values:
+Let us now return to the differences we found above between the data for perigee and apogee. We now correct these for the change in the moon's diameter as it moves from apogee to perigee. The correction is found from the next-to-last column of Table 74 (or 73), headed *Tabula proportionis.* We enter this column with the *Anomalia aequata* (corrected anomaly), which in our case is about 285° 45′ (see p. 85 above). The corresponding value, called *dakaicae superationum*, is 20′ 43″. We multiply the three differences above by this number, which is thus = 20$\tfrac{43}{60}$ : 60, that is, as a decimal fraction, = 0.345, and get the values:
 @t spec=ccc 0120L26
 0$^{\text{dig.}}$ 20′ | 1′ 46″ | 2′ 6″
 @p 0120L27..0120L28
-these one adds to the corresponding values of the second row (for the far distance), and so obtains the corrected values:
+we add these to the corresponding values in the second row (for apogee) and so get the corrected values:
 @t spec=ccc 0120L29..0120L30
 ! Digits of the eclipse: | Min. and sec. of the casus: | Min. and sec. of the half mora:
 19$^{\text{dig.}}$ 36′ | 31′ 25″ | 23′ 8″
 @f 86.1 0118N01
 Transl. Burgess, p. 275.
 @f 86.2 0118N02..0118N04
-The title of the text speaks of the sun and the moon, but in this chapter only the eclipses of the moon are in fact treated; the eclipses of the sun follow in chapter 35, and I have therefore changed the title in this sense.
+The title in the text speaks of the sun and moon, but in fact this chapter deals only with lunar eclipses. Solar eclipses follow in chap. 35, so I have changed the title accordingly.
 @f 86.3 0118N05..0118N06
-It stands at this place only in Ms. C; in N only on fol. 56$^{r}$, that is, in its right place; in O it is missing altogether.
+Only in MS C does it appear at this point. In N it does not appear until fol. 56$^{r}$, that is, in the right place; in O it is missing altogether.
 @f 86.4 0118N07
-Ed. Nallino, I, 96–113, and 275–282.
+Ed. Nallino, I, 96–113 and 275–282.
 @f 86.5 0118N08..0118N09
-In N the wording of C has been corrected by a later hand, see p. 28, note 1; in my account I follow Ms. C, whose wording I regard as the right one.
+In N the wording of C has been corrected by a later hand; see p. 28, note 1. In my account I follow MS C, whose version I take to be correct.
 @f 86.6 0118N10
 Batt.'s tables (II, 90) have the latitude itself in the 1st column.
 @f 87.1 0119N01
-Ed. Nallino, I, 97, l. 25 – 98, l. 5.
+Ed. Nallino, I, p. 97, line 25, to p. 98, line 5.
 @f 88.1 0120N01..0120N02
-He could also have said more simply: the radius of the moon (*MP*) from the radius of the shadow (*SP*).
+He could also have put this more simply: subtract the moon's radius (*MP*) from the radius of the shadow (*SP*).

@@ -8,7 +8,7 @@ added: | = | 398° 50′
 | | −360°
 | = | 38° 50′ = *true longitude*
 @p 0085L08
-that is, at the given time Saturn was in 8° 50′ of Taurus.
+that is, at the given time Saturn was at 8° 50′ of Taurus.
 @c 0085L09
 2. By al-Khwārizmī.
 @t spec=lcl 0085L10..0085L17
@@ -21,25 +21,26 @@ centrum | = | 144° 28′
 To this belongs (by Table 31) the Examinatio centri | = | 4° 56′ 30″[^53.3]
 subtracted: | = | 139° 31′ 30″
 @p 0085L18
-This is the centrum aequatum or examinatum.
+This is the Centrum aequatum or examinatum.
 @t spec=lcl 0085L19..0085L21
 anomaly | = | 104° 28′
 Examinatio centri | = | 4° 56′ 30″
 added: | | 109° 24′ 30″
 @p 0085L22..0085L28
-This is the argumentum (anomalia) examinatum. For it the examinatio argumenti (*elheza*), that is, the equation of the anomaly, is looked up in Table 30; it is = 5° 35′ 35″, and it is to be added to the centrum examinatum = 139° 31′ 30″[^53.4]; this gives 145° 7′, a quantity that Kh. calls the centrum ultimum. If one again adds to it the sublimatio examinata = 242° 5′, one has the *true longitude* of Saturn for the given time, that is, = 387° 12′ = 27° 12′; that is, Saturn was in 27° 12′ of Aries.
+This is the Argumentum (Anomalia) examinatum. For this we look up the Examinatio argumenti (*elheza*), that is, the equation of the anomaly, in Table 30 and find it = 5° 35′ 35″. This must be added[^53.4] to the Centrum examinatum = 139° 31′ 30″, which gives 145° 7′. Kh. calls this quantity the Centrum ultimum; if we then add to it the Sublimatio examinata = 242° 5′, we have the *true longitude* of Saturn for the given time, thus = 387° 12′ = 27° 12′, that is, Saturn was at 27° 12′ of Aries.
 @p 0086L01..0086L07
-The error of c. 11° with respect to the determination of the true place by Batt. comes in the first place from the smaller mean longitude of Saturn in Kh., which, because Kh. neglects the precession, is c. 10° smaller than in Batt.; but in the second place also from deviating values in the equations of the centre and of the anomaly. If one takes the precession into account in Kh. too, but in other respects proceeds by his method, one obtains for the true place of Saturn c. 43′ less than by Batt.'s method.
+The error of about 11° compared with the true place found by Batt.'s method comes primarily from Saturn's smaller mean longitude in Kh., about 10° smaller than in Batt. because Kh. takes no account of precession, but also, in the second place, from differences in the values of the equations of the center and the anomaly. If we allow for precession in Kh. as well, but otherwise follow his method, we find Saturn's true place to be about 43′ less than by Batt.'s method.
 @h 0086L08
-Chapter 11. Determination of the (true) place of the two lower planets
+Chapter 11. Finding the (true) place of the two inferior planets
 @c 0086L09
 (Text p. 12, Tables 45–56.)
 @p 0086L10..0086L14
-Kh. remarks that the true place of Venus and Mercury is determined in the same way as for the upper planets, but that the mean longitude of these two planets is the same as that of the sun, and that in the tables for the mean course of these planets (Tables 15 and 16) the anomaly is given instead of the mean longitude[^54.1]. Batt.[^54.2] expresses himself in a similar way.
+Kh. remarks that the true places of Venus and Mercury are found in the same way as for the superior planets, but that the mean longitude of these two planets is the same as the sun's, and that the tables for their mean course (Tables 15 and 16)[^n] give the anomaly instead of the mean longitude[^54.1]. Batt.[^54.2] puts it much the same way.
+@n Tables 15 and 16 are those of Venus; for Mercury they are Tables 17 and 18.
 @p 0086L15..0086L17
-Here too we give an example, for the planet Venus, and for the theory and the computation of the equations, which depart somewhat from those of the upper planets (especially for Mercury), we refer to Batt.[^54.3]
+Here too we give an example, for the planet Venus; for the theory and calculation of the equations (especially for Mercury), which differ somewhat from those for the superior planets, we refer the reader to Batt.[^54.3]
 @p 0086L18..0086L19
-*Determination of the true place of Venus* for noon of 15 Ṣafar of the year 540 AH.
+*Finding the true place of Venus* for noon on 15 Ṣafar in the year 540 AH.
 @t spec=lcl 0086L20..0086L29
 Anomaly of Venus at the end of the 510th year (by Tables 15 and 16) | | 232° 45′
 increase in 29 years | | 216° 15′
@@ -56,46 +57,47 @@ Centrum | 71° 52′ | Anomaly | 116° 8′
 Examin. centri (by Table 47) | 2° 7′ | Exam. centri | 2° 7′
 Centrum aequat. | 69° 45′ | Argument. exam. | 118° 15′
 @p 0086L33..0086L35 + 0087L01..0087L02
-For this argum. exam. one finds in Table 48, as the equation of the anomaly (examinatio elheza), 44° 43$\tfrac{1}{2}$′; this is to be added to the centrum aequat., which gives 114° 28$\tfrac{1}{2}$′, the centrum ultimum; adding to it the sublim. examin. (= 59° 9′) gives [p. 55] 173° 37$\tfrac{1}{2}$′. This was the *true longitude* of Venus at the given time; that is, the planet was in 23° 37$\tfrac{1}{2}$′ of Virgo.
+For this Argum. exam. we find the equation of the anomaly (Examinatio elheza) = 44° 43$\tfrac{1}{2}$′ in Table 48. This must be added to the Centrum aequat., giving 114° 28$\tfrac{1}{2}$′, which is the Centrum ultimum. Add the Sublim. examin. (= 59° 9′) to this and we get [p. 55] 173° 37$\tfrac{1}{2}$′; this was the *true longitude* of Venus at the given time, that is, Venus was at 23° 37$\tfrac{1}{2}$′ of Virgo.
 @p 0087L03..0087L05
-By the tables of Batt. one finds the true longitude = 181° 17′. That the difference here is not 10°, as with Saturn, but only about 7° 40′, comes from the mean anomaly of Venus being c. 5° greater in Kh. than in Batt.
+From Batt.'s tables we find the true longitude = 181° 17′. The difference here is not 10° as with Saturn[^n] but only about 7° 40′, because the mean anomaly of Venus is about 5° greater in Kh. than in Batt.
+@n About 10° is the difference of Saturn's mean longitudes (396° 13′ and 386° 33′). Its true longitudes differ by 11° 38′ (38° 50′ and 27° 12′).
 @h 0087L06
-Chapter 12. Determination of the longitude of the nodes of the moon
+Chapter 12. Finding the longitude of the moon's nodes
 @c 0087L07
 (Text p. 12, Tables 19 and 20.)
 @p 0087L08..0087L13
-As in Batt., only the ascending node (the dragon's head) is considered, because the longitude of the descending node (the dragon's tail) differs from it by 180°. The mean longitude is computed, like that of the sun and of the moon, from Tables 19 and 20 for any given moment; the result is then subtracted from 360°, because the motion of the nodes is retrograde, and the remainder is the true longitude of the node. I refrain from giving an example of this.
+As in Batt., only the ascending node (the Dragon's head) is considered, because the longitude of the descending node (the Dragon's tail) differs from it by 180°. The mean longitude is calculated as for the sun and moon, from Tables 19 and 20 for any given time. The result is then subtracted from 360°, since the nodes move retrograde, and the remainder is the true longitude of the node. I will not give an example for this.
 @h 0087L14
 Chapter 13. On the stations and the forward and backward motion of the planets
 @c 0087L15
 (Text p. 12, Tables 27–56.)
 @p 0087L16..0087L19
-For these determinations Kh. does not set up tables of their own, as Batt. does (II, 138 and 139), but he has a special column for them in the tables of the equations of the planets, headed *Statio prima*; the column *Statio secunda* of Batt., which contains only the complements of the numbers of the *Statio prima* to 360°, Kh. leaves out.
+For these calculations Kh. does not draw up separate tables as Batt. does in II, 138 and 139, but has a special column for the purpose in the tables for the equations of the planets, headed *Statio prima*. He leaves out Batt.'s *Statio secunda* column, which contains only the complements to 360° of the numbers in *Statio prima*.
 @p 0087L20..0087L27
-The rule is the following: for any given moment one determines, as in computing the true place of the planet, its *centrum aequat.* (*examinat.*), looks up the *statio prima* for this argument and subtracts it from 360°, and so has the *statio secunda*; then one also determines the *anomalia* (*elheza*) *examinata* of the planet at this moment. If it is equal to one of the two stations, the planet is stationary; if it lies between the two, that is, is greater than the first and less than the second, the planet is retrograde; in the other case (that is, when it is less than the first or greater than the second), it is moving forward.[^55.1]
+The rule is as follows: For any given time, find the planet's *Centrum aequat.* (*examinat.*) as in calculating its true place, look up the *Statio prima* for this argument, and subtract it from 360° to get the *Statio secunda*. Then also find the planet's *Anomalia* (*elheza*) *examinata* at that time. If it equals either station, the planet is stationary; if it is between the two, that is, greater than the first and less than the second, the planet is moving backward; otherwise (that is, if it is less than the first or greater than the second) it is moving forward.[^55.1]
 @p 0087L28..0087L30
-The rule in Batt. (I, 114) runs exactly the same, except that he leaves out (probably because he thought it obvious) the case where the anomal. exam. is equal to one of the two stations.
+Batt. (I, 114) gives exactly the same rule, except that he leaves out (probably because he thought it went without saying) the case in which the Anomal. exam. is equal to either station.
 @p 0087L31..0087L32
-*Example*: How did Saturn stand in this respect at noon of 15 Ṣafar of the year 540 AH?
+*Example*: How was Saturn moving in this respect at noon on 15 Ṣafar in the year 540 AH?
 @p 0087L33
-We found above (p. 53) for Saturn:
+For Saturn we found above (p. 53):
 @t spec=cc 0087L34..0087L35
 ! Centrum aequatum | Anomalia aequata
 139° 31$\tfrac{1}{2}$′ | 109° 24$\tfrac{1}{2}$′
 @f 53.1 0085N01..0085N02
-We leave out the seconds when they are under 30, and round them up to 1′ when they are over 30.
+We drop the seconds if they are under 30, and round them up to 1′ if they are over 30.
 @f 53.2 0085N03..0085N05
-By the rules of the text, when the anomaly is greater than 180°, one must add the examin. argumenti (*elheza*) to the sublim. examin., and subtract the sum from the mean longitude of the planet.
+According to the rules in the text, if the anomaly is greater than 180°, one must also add the Examin. argumenti (*elheza*) to the Sublim. examin. and subtract the sum from the mean longitude of the planet.
 @f 53.3 0085N06..0085N07
-If the centrum is greater than 180°, the examin. centri must be added to the centrum, but subtracted from the anomaly.
+If the centrum is greater than 180°, the Examin. centri must be added to the centrum but subtracted from the anomaly.
 @n The print calls this note at both entries of the examinatio centri.
 @f 53.4 0085N08..0085N09
-When the argumentum (anomalia) examinatum is less than 180°; it is, on the other hand, to be subtracted from the centrum examinatum when the argumentum examinatum is greater than 180°.
+If the Argumentum (Anomalia) examinatum is less than 180°; if the Argumentum examinatum is greater than 180°, it must instead be subtracted from the Centrum examinatum.
 @f 54.1 0086N01..0086N02
-This is what the sentence, somewhat unclear in its first part, means to say: *quod eorum in libro scriptum est argumentum atque eorundem et solis unum idemque est elwacat* (that what is written for them in the book is the argument, and that the *elwacat* of them and of the sun is one and the same).
+That is what the following sentence is meant to say, though its first part is somewhat unclear: *quod eorum in libro scriptum est argumentum atque eorundem et solis unum idemque est elwacat.* ⟨“What is written for them in the book is the argument, and their elwacat and the sun's are one and the same.”⟩
 @f 54.2 0086N03
 Ed. Nallino, I, 113.
 @f 54.3 0086N04
-Ibid., II, 243–244.
+Ibid. II, 243–244.
 @f 55.1 0087N01..0087N04
-The second sentence in Batt., *si contra maior secunda statione et minor prima, directus* (if, on the contrary, greater than the second station and less than the first, direct), has a small error, for so put the case is impossible; it must simply read *aut* instead of *et*. The error is already in the Arabic text, where *aw* (or) should stand instead of *wa* (and). (Ed. Nallino, I, 114 and III, 173.)
+The second sentence in Batt., *si contra maior secunda statione et minor prima, directus* ⟨“if, on the other hand, it is greater than the second station and less than the first, it is direct”⟩, has a small error, for as it stands this case is impossible: instead of *et* it should simply read *aut*. The error is already in the Arabic text, where instead of *wa* it should read *aw* (au). (Ed. Nallino, I, 114 and III, 173).

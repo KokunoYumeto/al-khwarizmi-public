@@ -10,11 +10,11 @@ Julius Ruska (1867–1949), *Zur ältesten arabischen Algebra und Rechenkunst*, 
 
 ## How it is made
 
-- The German text was typed from the page images and then compared word by word, by script, with the digitised text of the Internet Archive. Where the two differed in a number or a word, the page image was looked at again.
+- The German text was typed from the page images and then compared word by word, by script, with the digitized text of the Internet Archive. Where the two differed in a number or a word, the page image was looked at again.
 - The Arabic was read a second time against enlarged images, and which words the print sets with spaced letters was measured on the page. Such words are in italics; names set that way are in ordinary type.
-- The translation was made anew on 23 December 2026, with a page before it on how Ruska talks ([the pages on the voices and the method](../book/voice/)). It was read against the German, and compared with it by script, block by block, in its numbers, notes, links, Arabic words and emphasised words. Greek, Latin and French quotations stand in the original with an English rendering in angle brackets ⟨ ⟩.
-- The page numbers of the 724 entries of the index were compared with the digitised text; the calculations and equations were worked through again.
-- 38 misprints are corrected and listed with the reading of the print in [corrections.tsv](corrections.tsv); four of them Ruska lists himself.
+- The translation was made on 24 December 2026 ([how, and with which instruction](../book/voice/)). It was read whole beside the German, and compared with it by script, block by block, in its numbers, notes, links, Arabic words and emphasized words. Greek, Latin and French quotations stand in the original with an English rendering in angle brackets ⟨ ⟩.
+- The page numbers of the 724 entries of the index were compared with the digitized text; the calculations and equations were worked through again.
+- 40 misprints are corrected and listed with the reading of the print in [corrections.tsv](corrections.tsv); four of them Ruska lists himself.
 - Ruska's transcription of Arabic is kept: *ǵ*, *ḫ*, *ḳ*, *š*, *j* where English books write *j*, *kh*, *q*, *sh*, *y*.
 
 ## Files

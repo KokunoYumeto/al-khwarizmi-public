@@ -1,23 +1,23 @@
 @unit K05
 @p+ 0076L01..0076L05
-*apogee* = 77° 55′, we obtain the *anomaly* = 53° 5′ 34″; with this argument one enters Table 22 and finds there, by interpolation, 1° 46′ for the *equation* of the sun; this equation, subtracted from the mean longitude, gives 129° 14′ 34″ as the *true place* of the sun, that is, at that moment the sun was in 9° 14′ 34″ of Leo.
+*apogee* = 77° 55′, we get the *anomaly* = 53° 5′ 34″. With this argument we enter Table 22 and find by interpolation that the sun's *equation* is 1° 46′. Subtracting this equation from the mean longitude gives 129° 14′ 34″ as the *true place* of the sun, that is, the sun was then at 9° 14′ 34″ of Leo.
 @p 0076L06..0076L09
-The explanation of how one is to proceed with any minutes of the anomaly is corrupt in our text (pp. 9–10: *Quod si ab argumento partes aliquae restiterint* . . ., but if some parts remain over from the argument ...); it is of course the same computation of proportional parts to be carried out as with our logarithmic-trigonometric tables.[^44.1]
+The explanation of what to do if there are any minutes left over in the anomaly is corrupt in our text (pp. 9–10: *Quod si ab argumento partes aliquae restiterint* ⟨“But if any parts of the argument are left over”⟩ . . .); of course, we must calculate proportional parts just as we do with our logarithmic trigonometric tables.[^44.1]
 @p 0076L10..0076L14
-We give below the geometrical explanation of the above procedure for determining the true longitude of the sun according to Ptol.-Batt., namely according to the eccentric hypothesis, that is, that the sun moves in a circle eccentric to the ecliptic, not on an epicycle. Ptol., moreover, already showed that one arrives at exactly the same result with the help of an epicycle.
+Below we give the geometric explanation of the procedure just described for finding the sun's true longitude, following Ptol.-Batt. and using the eccentric hypothesis, that is, assuming that the sun moves in a circle eccentric to the ecliptic, not on an epicycle. Ptol., incidentally, already showed that we get exactly the same result with an epicycle.
 @p 0076L15..0076L32
-Let *E* be the centre of the ecliptic, thus the centre of the earth, and *M* the centre of the eccentric circle in which the sun is supposed to move uniformly. *A* is then the apogee and *P* the perigee of the sun; let the sun be at the point *S*, and let *F* be the vernal point. Now ∢ *FMS* is the mean longitude of the sun; from it one subtracts the longitude of the apogee, that is, ∢ *FMA*, and then has ∢ *AMS*, the so-called *mean anomaly*, usually called *argument* in our tables. But we want ∢ *AES*, under which the arc *AS*, which the sun has run through from the apogee, appears as seen from the earth (*E*); we obtain this angle if we subtract from the mean anomaly ∢ *α*, the so-called *equation* of the sun. ∢ *AES*, or *AMG* if *MG* ∥ *ES*, is now called the *true anomaly*; if one again adds to it ∢ *AMF*, that is, the longitude of the apogee, one has ∢ *FMG* or the arc *FG*, that is, the *true longitude* of the sun. — In our text the equation *α* is subtracted directly from the mean longitude of the sun, which of course comes to the same thing.
+Let *E* be the center of the ecliptic, and thus the center of the earth, and *M* the center of the eccentric circle in which the sun is assumed to move uniformly. *A*, then, is the apogee and *P* the perigee of the sun; let the sun be at the point *S*, and let *F* be the vernal point. Now ∢ *FMS* is the mean longitude of the sun. From it we subtract the longitude of the apogee, that is, ∢ *FMA*, leaving ∢ *AMS*, the so-called *mean anomaly*, usually called the *argument* in our tables. But what we want is ∢ *AES*, the angle subtended, as seen from the earth (*E*), by the arc *AS* that the sun has traveled from the apogee. We get this angle by subtracting from the mean anomaly ∢ *α*, the so-called *equation* of the sun. Now ∢ *AES*, or equally *AMG* if *MG* ∥ *ES*, is called the *true anomaly*; add back ∢ *AMF*, that is, the longitude of the apogee, and we have ∢ *FMG* or the arc *FG*, that is, the *true longitude* of the sun. — In our text the equation *α* is subtracted directly from the mean longitude of the sun, which of course comes to the same thing.
 @fig 44
 @p 0076L33..0076L38
-How one computes the equation for each arc *AS*, or for each mean anomaly, I will not set out in detail here; I only remark that Ptol.[^44.2] and Batt.[^44.3] compute it by means of the Pythagorean theorem and trigonometric relations from the triangles *HME* and *HES*, whereas al-Bīrūnī[^44.4] first computes *ES* from the triangle *EMS* with the help of the cosine theorem, and then ∢ *α* from the right-angled triangle *HES*.
+I will not go into detail here about how to calculate the equation for each arc *AS*, or for each mean anomaly. I will only point out that Ptol.[^44.2] and Batt.[^44.3] calculate it from the triangles *HME* and *HES* using the Pythagorean theorem and trigonometric relations, whereas al-Bīrūnī[^44.4] first finds *ES* from the triangle *EMS* with the law of cosines and then calculates ∢ *α* from the right triangle *HES*.
 @p 0077L01..0077L13
-The values of the *equation* of the sun, moreover, do not agree with those of Batt. (ed. Nallino, II, 78–83), which are computed by the formula $\mathrm{tg\ aeq.} = \dfrac{e\sin m}{1+e\cos m}$; already for 1° of mean anomaly the difference is 16″. This can only come from a different value of the eccentricity *e* of the sun's orbit. Batt. takes it (thus *ME* in the preceding figure) as 2$^{p}$ 4$\tfrac{3}{4}$′ (when *MA* is put = 60$^{p}$); in Kh. there is no value for the eccentricity of the sun; from the maximum of the equation (2° 14′) at 90° we find *e* = 2$^{p}$ 20′, and in other tests that we have made we found it = 2$^{p}$ 22′; the *Sūrya-Siddhānta*, according to Burgess[^45.1], has a maximum equation of 2° 10′ 31″, which corresponds to an eccentricity *e* = 2$^{p}$ 17′; Ptol. takes an eccentricity of 2$^{p}$ 29′ 30″, but sometimes rounds it up to 2$^{p}$ 30′. We see, then, that Kh. follows neither the *Sūrya-Siddhānta* nor Ptol.; perhaps he took his value from the works of Brahmagupta, or from the Persian tables (see above, p. 32).
+The values of the sun's *equation*, incidentally, do not agree with those of Batt. (ed. Nallino, II, 78–83), which are calculated by the formula: tg aeq. = $\dfrac{e \sin m}{1 + e \cos m}$; already at 1° of mean anomaly the difference is 16″. This can only be due to a different value for the eccentricity *e* of the sun's orbit. Batt. takes it (that is, *ME* in the preceding figure) to be 2$^{p}$ 4$\tfrac{3}{4}$′ (if *MA* = 60$^{p}$); in Kh. we find no value given for the sun's eccentricity. From the maximum of the equation (2° 14′) at 90° we find *e* = 2$^{p}$ 20′; in other tests we made we found it = 2$^{p}$ 22′. The *Sūrya-Siddhānta*, according to Burgess[^45.1], has a maximum equation of 2° 10′ 31″, which corresponds to an eccentricity *e* = 2$^{p}$ 17′. Ptol. takes an eccentricity of 2$^{p}$ 29′ 30″, but sometimes rounds it up to 2$^{p}$ 30′. We see, then, that Kh. follows neither the *Sūrya-Siddhānta* nor Ptol.; perhaps he took his value from the works of Brahmagupta or from the Persian tables (see above, p. 32).
 @h 0077L14
 Chapter 9. On finding the (true) place of the moon
 @c 0077L15
 (Text p. 10, Tables 21–26.)
 @p 0077L16..0077L23
-In Tables 6–8 one finds, besides the mean longitude of the moon, its anomaly too, in an analogous way; the column that serves for this is headed *Argumentum lunae* in our tables. Kh.'s determination is very simple compared with Batt.'s: the former takes the equation of the moon from a single column, whereas the latter needs four of them, since he takes into account the inequalities of the moon's motion, the so-called *evectio* and *prosneusis*.[^45.2] Let us determine, by our rules and tables, the true place of the moon for noon of 15 Ṣafar of the year 540 AH.
+In Tables 6–8 we can find the moon's anomaly as well as its mean longitude, in much the same way; the column for this in our tables is headed *Argumentum lunae*. Kh.'s procedure is very simple compared with Batt.'s. The former takes the equation of the moon from a single column, while the latter needs four, since he takes account of the inequalities of the moon's motion known as *evection* and *prosneusis*.[^45.2] Let us use our rules and tables to find the true place of the moon at noon on 15 Ṣafar of the year 540 AH.
 @t spec=llcr 0077L24..0077L30
 *Example*: | the *anomaly* at the end of the 510th year is | = | 61° 52′ 40″
 | increase for 29 years | = | 348° 56′ 57″
@@ -27,43 +27,43 @@ In Tables 6–8 one finds, besides the mean longitude of the moon, its anomaly t
 | | | − 360°
 | *anomaly* | = | 265° 41′ 12″
 @p 0077L31..0077L34
-For this one finds in Table 24 the *equation* 4° 55′ 7″[^45.3]; it is added to the mean longitude, which we found above to be 314° 6′ 28″, because the anomaly is greater than 180°; this gives 319° 1′ 35″ for the *true place* of the moon, that is, at the given time the moon was in 19° 1′ 35″ of Aquarius.
+For this, Table 24 gives the *equation* 4° 55′ 7″[^45.3]. We found above the mean longitude = 314° 6′ 28″; we add the equation to it because the anomaly is greater than 180°. This gives 319° 1′ 35″ as the *true place* of the moon, that is, at the given time the moon was at 19° 1′ 35″ of Aquarius.
 @p 0077L35 + 0078L01..0078L02
-By the tables of Batt. one finds 330° 41′, for they give the [p. 46] mean longitude at the end of the 510th year as 50° 44′ 20″ instead of the 40° 56′ 38″ of our tables, and the equation is found to be 6° 19′ 57″ instead of 4° 55′ 7″.
+Batt.'s tables give 330° 41′, since for the [p. 46] mean longitude at the end of the 510th year they give 50° 44′ 20″, rather than 40° 56′ 38″ as in our tables, and the equation comes out at 6° 19′ 57″ instead of 4° 55′ 7″.
 @p 0078L03..0078L06
-How Kh.'s tables of the moon are computed has not become clear to me. The greatest equation amounts to 4° 56′ at 90° of mean anomaly, which corresponds to a radius of the epicycle of c. 5$^{p}$ 10′ instead of the 5$^{p}$ 15′ of Batt.; but if one computes the equation for other anomalies (*m*) by the formula
+I have not been able to see how Kh.'s lunar tables were calculated. The greatest equation, at 90° of mean anomaly, is 4° 56′, corresponding to an epicycle radius of c. 5$^{p}$ 10′ instead of 5$^{p}$ 15′ as in Batt.; but if we calculate the equation for other anomalies (*m*) by the formula
 @m 0078L07
 \mathrm{tg\ aeq.\ anom.} = \dfrac{e\sin m}{1+e\cos m},
 @p 0078L08..0078L10
-in which *e* is then to be put = $\dfrac{5^{p}\,10'}{60^{p}}$ = 0.08611, one finds no agreement; one or both of the inequalities named above must therefore surely have been taken into account after all, but in what way we could not find out.
+in which we must therefore set *e* = $\dfrac{5^{p} 10'}{60^{p}}$ = 0.08611, we find no agreement. So it seems that one or both of the inequalities mentioned above must after all have been taken into account, but we could not find out how.
 @p 0078L11..0078L20
-In the headings of the tables and of the columns we find for the Arabic *taʿdīl* = *equation* now the Arabic word in the form *Tadil*, now the Latin *Examinatio*; *Aequatio* does not occur; instead of this word N has *Coaequatio*. The word *elheza*, also written *elheca*, is the Arabic *al-khāṣṣa* (also written *al-ḥāṣṣa*) = the (motion) peculiar (to the planet); correct would be *al-ḥaraka al-khāṣṣa* = the motion peculiar (to it), that is, the so-called *anomaly*, that is, the arc that the moon or the planet has run through on the epicycle from its apogee up to a given moment. In our work this word is translated, especially in Ms. C, by *Argumentum*; it is confused with *al-ḥiṣṣa* = share, lot, that is, the argument with which one enters a table.
+In the table and column headings, for the Arabic *Taʿdīl* = *equation* we find sometimes the Arabic word in the form *Tadil*, sometimes the Latin *Examinatio*; *Aequatio* does not occur, and in place of this word N has *Coaequatio*. The word *elheza*, also written *elheca*, is the Arabic *al-khāṣṣa* (also written *al-ḥāṣṣa*) = the (motion) peculiar (to the planet); the correct form would be *al-ḥaraka al-khāṣṣa* = the motion peculiar (to it), that is, the so-called *anomaly*, meaning the arc that the moon or the planet has traveled on the epicycle from its apogee up to a given time. In our work, especially in MS C, this word is translated as *Argumentum*; it is confused with *al-ḥiṣṣa* = share, lot, that is, the argument with which we enter a table.
 @h 0078L21
-Chapter 10. Determination of the (true) place of the three upper planets
+Chapter 10. Finding the (true) place of the three superior planets
 @c 0078L22
 (Text pp. 10–11, Tables 27–44.)
 @p 0078L23..0078L24
-Let us first consider the *apogees* of the planets and of the sun; for them we find, in the text pp. 14–15 and in Tables 27–44, the following values:
+If we look first at the *apogees* of the planets and the sun, we find the following values for them on pp. 14–15 of the text and in Tables 27–44:
 @t spec=cccccc 0078L25..0078L26
 ! Saturn | Jupiter | Mars | Venus | Mercury | Sun
 244° 55′ | 172° 32′ | 128° 24′ | 81° 15′ | 224° 54′ | 77° 55′.
 @p 0078L27..0078L36
-These numbers, even when the *precession* is taken into account, agree neither with those of Ptol. nor with those of Batt., nor with the values in the *Sūrya-Siddhānta* and in the *Pañcasiddhāntikā*.[^46.1] In particular the values for Jupiter, Mercury and Venus differ considerably from one another in the works named. The value for the apogee of the sun agrees, if we read 15′ for 55′, as we have already remarked above (p. 43), with the value that the Arabic *Sindhind* gave according to the testimony of Ibn Hibintā; and the value for Jupiter likewise with that of the “tested tables” according to Ibn Yūnus[^46.2]. The value for Mercury differs most from those of the other tables, in which it does not go beyond 202°; but the *Sūrya-Siddhānta* is to be excepted from this, in which
+These numbers, even when *precession* is taken into account, do not agree with those of Ptol. or Batt., or with the values in the *Sūrya-Siddhānta* and the *Pañcasiddhāntikā*.[^46.1] The values for Jupiter, Mercury, and Venus in these works differ particularly widely from one another. For the apogee of the sun, if we read 15′ for 55′, as we already noted above (p. 43), the value agrees with the one given by the Arabic *Sindhind*, according to Ibn Hibintā's testimony; likewise, the value for Jupiter agrees with that of the “tested tables” according to Ibn Yūnus[^46.2]. The value for Mercury differs most sharply from those of the other tables, in which it does not go beyond 202°, though we must except the *Sūrya-Siddhānta*, in which
 @f 44.1 0076N01
-See also Batt., ed. Nallino, I, 72, ll. 9–13.
+Cf. also Batt., ed. Nallino, I, 72, lines 9–13.
 @f 44.2 0076N02
-*Almagest* III, 5 (ed. Heiberg, I, 240–255; German translation by K. Manitius, I, 173–180).
+*Almagest* III, 5 (ed. Heiberg, I, 240–255, German transl. by K. Manitius, I, 173–180).
 @f 44.3 0076N03
 Ed. Nallino, I, 48, 219–220.
 @f 44.4 0076N04
-See *Biblioth. mathem.* 11$_{3}$, 1910, pp. 45 and 71.
+Cf. *Biblioth. mathem.* **11**$_{3}$, 1910, pp. 45 and 71.
 @f 45.1 0077N01
-l. c., p. 220.
+Loc. cit., p. 220.
 @f 45.2 0077N02..0077N03
-For Batt.'s determination compare the rules of the text in Nallino, I, 50–54 and 75, and the explanations of them in II, 223–226.
+For Batt.'s calculation, cf. the rules in the text in Nallino, I, 50–54 and 75, and the explanations in II, 223–226.
 @f 45.3 0077N04
-For 265° one finds 4° 54′ 52″, and for the 41′ a further 15″ results.
+For 265° we find 4° 54′ 52″, and the 41′ give a further 15″.
 @f 46.1 0078N01..0078N02
-See Burgess, l. c., pp. 216 and 427; also *The Panchasiddhāntikā of Varāha Mihira*, ed. by G. Thibaut, etc., Benares 1889, p. 93 of the English translation.
+Cf. Burgess, loc. cit., pp. 216 and 427; also *the Pañcasiddhāntikā of Varāha Mihira*, ed. by G. Thibaut, etc., Benares 1889, p. 93 of the English translation.
 @f 46.2 0078N03
 Batt., ed. Nallino, I, 218 and 239–242.

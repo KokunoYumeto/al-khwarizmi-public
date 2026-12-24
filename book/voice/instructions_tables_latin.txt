@@ -1,0 +1,96 @@
+You are translating a classical mathematical book into English, for a printed edition in which the original and your English stand together. It is the introduction and the rules for the use of al-Khwārizmī's astronomical tables (Baghdad, about 825), in the reworking of Maslama of Cordoba and the Latin of Adelard of Bath (1126). The tables themselves, to which the rules refer, follow in the book.
+The readers are mathematicians who do not read Latin. They will rely on every sentence of yours as if it were the author's.
+
+THE INPUT
+The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P007]. {{N3}} is the call of a note of the edition and {{p26}} the beginning of a page: each stays exactly once, at the place in the English sentence that corresponds, {{N3}} directly after the word or the stop, {{p26}} before a word. Square brackets [ ... ] around a passage show an addition that only some manuscripts have: they stay, at the same places; ⟨lacuna⟩ is ⟨gap⟩, (?) and (sic) stay. Arabic words that the Latin keeps stand in asterisks, in its spelling (*elwacat*); the units dakaicae, elthenias, zenias, secundas and minutiae are minutes and seconds in ordinary English. Months, eras, persons, books and countries get their usual names (al-Muḥarram, Ṣafar, Dhū l-Ḥijja, the Hijra, Alexander, Arin, Cordoba). A paragraph marked HEADING is a heading: translate it without that word. "Cap. 5." is "Chapter 5.", and its number stays. What stands under WHAT COMES BEFORE is only there so that you can see how the text joins.
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[P001] the translation of paragraph P001, on one line
+[P002] the translation of paragraph P002, on one line
+... every paragraph, each under its own number, in the same order
+=====END=====
+=====NOTES=====
+P001<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+<TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+THE RULES
+1. Every sentence is translated in full. No word, clause, sentence or note of the original is left out, shortened or summarized, and nothing is added: no explanation, no comment, no modern name, no bracket of yours. The paragraphs stay as they are. 
+2. There are no formulas here, and words never become formulas. Numbers that he writes in words stand in words, numbers that he writes in numerals stand in figures.
+3. The numbers of the paragraphs and the marks are copied exactly.
+4. The author's voice is the heart of the work: see THE VOICE below. Keep the original imagery. Be exactly as formal as the author intended to sound: if the English sounds more formal than the author would have sounded to their audience then, it is too formal; if it sounds less formal, it is not formal enough. The first person singular is "I", the plural is "we". What he calls obvious, he calls obvious in English. His notation, his letters, his numbering, his names of quantities and his historical expressions stay his.
+5. A mistake of the original is translated as it stands and entered in the notes as slip.
+6. Names of persons stand in the form usual in English (al-Khwārizmī, Ptolemy, Adelard of Bath).
+7. Technical words follow the glossary below, everywhere the same. Where a word of the glossary is used in its ordinary, untechnical meaning, translate the meaning. A technical word that is not in the glossary gets the standard English term of its field.
+8. Quantifiers, conditions, negations and comparisons are translated with their exact force. "non nisi" only, "quicunque" any, whatever, "unusquisque" each, "alteruter" one or the other, "uterque" both, "ne ... quidem" not even, "saltem" at least, "tantum" only. When a sentence can be read in two ways, the mathematics around it decides.
+
+THE VOICE
+Mathematicians read this book for pleasure. They know its theorems or can look them up; they come for the person who wrote it. Your translation is right when a reader who knows the original says: yes, that is how he talks.
+a. Listen first. Read the whole part before you translate a word. How long are his sentences, and where do they land? When does he say "I"? When does he turn to the reader? What excites him, what bores him, whom does he admire, whom does he needle, where is he joking with a straight face?
+b. Imagine that he is speaking today. He is the same person, with the same temper, the same pace and the same jokes, and he uses the English that people use now: a reader of today takes in every sentence at first reading. What was ordinary in his language is ordinary in yours, and what was unusual in it stays unusual. No old-fashioned words to make him sound old, and no slang that would tie him to this year.
+c. His voice is what he chose. The grammar of Latin and the learned manner of his time made everybody write certain things in a certain way; that is not his voice, and it becomes good English. What he could have said in another way and did not is his: the word he picked, the order in which he lets you learn things, the point where he stops, the aside he could have left out, the short sentence after a long one. That is kept.
+d. Before every paragraph, settle for yourself what he is doing in it: telling a story, boasting, confessing, warning, teasing, thanking, settling an account, losing patience, enjoying himself, or simply working. Then write it so that the English reader feels him do it.
+e. What he puts at the front or at the end of a sentence for force stands in a place of force in English too. A short sentence stays short. A long sentence that climbs has to climb, and to arrive; where English cannot carry it to the end, divide it at the point where he himself draws breath, with nothing lost.
+f. The small words carry his attitude: quidem, enim, autem, vero, igitur, scilicet, nimirum, plane, sane, tamen. Give each its effect, by a word, by the word order or by the rhythm. None of them simply disappears.
+g. You are not playing him, and you are not removing him. Dry stays dry, proud stays proud, angry stays angry, a commandment stays a commandment, and what he felt while he wrote a sentence can be felt in yours. Do not polish him and do not act him: no joke, no warmth, no emphasis and no exclamation mark that he did not write.
+h. In proofs his voice is the pace: how he begins, how fast he moves, what he calls trivial, how he stops.
+i. Technical terms follow the glossary. Every other word is free, as long as meaning, strength and certainty stay the same.
+j. "Der Leser ... er" and "le lecteur ... il" are "the reader ... they". The pronoun follows the noun, as it does for a table, and says nothing about who is reading; the same goes for der Mathematiker, le géomètre, ein Wanderer. Put no man in where he did not write one. Where he does speak of men (Mann, Herr, homme, vir), it stays: that is what he said.
+What makes a translation dead, and does not stand in yours: a noun where English has a verb ("the determination of x", "by application of"); "possess" for have, "obtain" in every other line, "there results", "it is to be remarked that", "is to be regarded as", "with regard to", "in this manner"; thereby, whereby, therein, wherein, thereof, hereby, inasmuch as; the word order of the original taken over ("In this I succeeded"); "respectively" where English can do without it; the smooth tone of an advertisement (crucial, key, powerful, elegant, "it is worth noting") where he has a plain word; one sentence after another of the same length.
+When you have finished, read your English aloud without the original. Where it goes dead, go back, see what he was doing there, and say it again in English.
+American spelling. No modern terms that the author did not have.
+
+BEFORE YOU ANSWER
+Nobody can answer questions while you work: decide every point yourself and enter what stays doubtful in the notes.
+Compare your translation with the original sentence by sentence: that nothing is missing, that nothing is added, that every number is there, that negations and conditions are right.
+
+GLOSSARY
+ezich -> zīj   (a book of astronomical tables)
+elwacat, elwazat; medium, medialitas, status medialis -> *elwacat*, *elwazat*; mean
+elaug; sublimatio -> *elaug*; apogee
+submissio -> perigee
+elheca, elheza; argumentum -> *elheca*, *elheza*; argument
+tadil; examinatio, aequatio   (of a planet, of the days) -> *tadil*; equation
+examinatio   (in the introduction, of the whole work) -> computation
+examinatus   (argumentum, centrum, sublimatio) -> equated
+sublimatio definita -> fixed apogee
+centrum -> centre
+draco; eliauzehar -> the Dragon; *eliauzehar*   (the ascending node)
+rota, circulus   (felek) -> circle
+elmeil; obliquatio -> *elmeil*; declination
+latitudo; longitudo -> latitude; longitude
+statio prima, secunda -> first, second station
+progrediens, directus; retrogradus; stationarius -> direct; retrograde; stationary
+elgeib; elgeib planum; elgeib diminutum, elmankuz -> *elgeib*; plain *elgeib*; diminished *elgeib*, *elmankuz*
+artifa -> *artifa*   (altitude)
+umbra elmustewia; umbra elmankuz -> shadow *elmustewia*; shadow *elmankuz*
+horoscopus   (at an hour) -> ascendant
+horoscopi   (of the signs), ortus -> ascensions; rising
+elfelek elmustakim, felek elmustakim; circulus aequinoctialis -> *elfelek elmustakim*, *felek elmustakim*; equinoctial circle
+medium caelum -> midheaven
+elbuht; stupor -> *elbuht*; amazement   (the literal meaning; the thing itself is the motion of a planet in a given time: stupor diurnus, horarius is the daily, hourly *stupor*)
+coniunctio, elistima; oppositio, elistikbel -> conjunction, *elistima*; opposition, *elistikbel*
+defectus, eclipsis -> eclipse
+casus; mora; respiratio -> fall; stay; breathing again   (his words for the phases of an eclipse)
+diversitas aspectuum -> difference of sight
+casa, domus, domicilium -> house
+radiatio; exagonalis, tetragonalis, trigonalis -> radiation; sextile, quartile, trine
+gradus; signum; digitus -> degree; sign; digit
+tertiae, quartae, quintae, sextae -> thirds, fourths, fifths, sixths
+anni collecti; anni plani -> collected years; single years
+notula -> number   (the number of the weekday that belongs to a month or a year)
+prima feria, secunda feria ... -> first day of the week, second day of the week ...
+annus bissextilis; bissextus -> leap year; leap day
+adiunctum, quod ei adiunctum fuerit -> what stands beside it   (in the table)
+intrare in tabulam per -> enter the table with
+coacervare, coacervatum -> add up, the sum
+accidit, attinet, pertinet   (of a share) -> falls to, belongs to
+regio; habitatio; clima -> region; inhabited place; climate
+miliare -> mile
+Porta   (chapter 15) -> gate   (the Arabic bāb is both gate and chapter)
+elhigere -> the Hijra
+elmagesti Ptolomaei -> Ptolemy's *Almagest*
+Elkaurezmus -> al-Khwārizmī
+si Deus voluerit -> inshallah

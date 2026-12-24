@@ -2,55 +2,56 @@
 @part 0265L01
 Additions and corrections
 @p 0265L02..0265L05
-**1.** To chapter 10 of my commentary (the determination of the true place of the three upper planets) I have some additions and corrections to give, to which my attention was drawn by a communication by letter from the late[^n] Mr. C. F. Pechüle, astronomer at the royal observatory in Copenhagen.
+**1.** To chap. 10 of my commentary (finding the true place of the three superior planets) I have a few additions and corrections to make; Mr. C. F. Pechüle, late[^n] astronomer at the Royal Observatory in Copenhagen, drew my attention to them in a letter.
 @n The print has the abbreviation «w.», read as *weiland* (the late): Pechüle died in May 1914, as the foreword (p. VI) says.
 @p 0265L06..0265L08
-Nallino (ed. Batt., II, 241) was the first to point out that the values of the *prosthaphaeresis* of longitude (the equation of the *centre*) that Ptol. gives in the 3rd column of his tables for the true longitude of the planets[^233.1] do not correspond to the formula (p. 48)
+Nallino (ed. of Batt., II, 241) was the first to point out that the values of the *prosthaphaeresis* of longitude (equation of the *center*) that Ptol. gives in the 3rd column of his tables for the true longitude of the planets[^233.1] do not agree with the formula (p. 48)
 @c 0265L09
 $\mathrm{tg\ aeq.\ centri} = \dfrac{2e_{1}\sin m}{\sqrt{1-(e_{1}\sin m)^{2}}+e_{1}\cos m}$
 @p 0265L10
-but to the simpler one
+but with the simpler one:
 @c 0265L11
 $\mathrm{tg\ aeq.\ centri} = \dfrac{EN}{HN} = \dfrac{2e_{1}\sin m}{1+2e_{1}\cos m}$,
 @p 0265L12..0265L18
-which follows from the figure on p. 47 of the commentary if one takes the centre *H* of the epicycle to be on the *equant* (which we have left out), and then sets the radius *HE′* of the equant = 1. But since this is only approximately right, the centre *H* moving not on the equant but on the *deferent*, Ptol. corrects the values found by this formula by the differences of the 4th column; these corrected values Batt. then took into the 3rd column of his tables of the equations of the planets (ed. Nallino, II, 108–135).
+which follows from the figure on p. 47 of the commentary if we take the center *H* of the epicycle to be on the *equant* (which we left out) and then set the radius *HE′* of the equant = 1. But this is only approximately right, since the center *H* moves not on the equant but on the *deferent*, so Ptol. corrects the values found by this formula using the differences in the 4th column. Batt. then put these corrected values into the 3rd column of his tables of the equations of the planets (ed. Nallino, II, 108–135).
 @p 0265L19..0265L26 + 0266L01..0266L07
-Now, since the values of the equation of the centre in Kh. differ essentially from those in Ptol.-Batt., I drew the conclusion (p. 50) that one half of the halved equation of the anomaly might have been used in Kh. to correct the equation of the centre. But this seems in fact not to be the case: Mr. Pechüle has informed me that the values of the equation of the centre in Kh. were probably computed by the formula $C_{\alpha} = C_{90}\cdot\sin\alpha$, where $C_{\alpha}$ means the equation of the centre for the argument *α*, and $C_{90}$ that for the argument 90°, that is, the greatest equation (= 2*e*). Better, to be sure, would be in my [p. 234] view: $\sin C_{\alpha} = 2e\cdot\sin\alpha$; for very small angles one can, of course, put the arcs instead of the sines, but here it is after all a matter of angles of 8°–9°. If one computes the equations of the centre by the formula named, one finds the greatest deviation between the values so computed and those of Kh.'s tables to be 3$\tfrac{1}{2}$′–4′. — If Pechüle's view is right, and it really seems to me to be so, Kh. would then, in the formula (see the figure on p. 47)
+Now, since Kh.'s values for the equation of the center differ substantially from those of Ptol.-Batt., I concluded (p. 50) that when Kh. divided the equation of the anomaly in two, one half might have been used to correct the equation of the center. This, however, seems not in fact to be the case. Mr. Pechüle has told me that Kh.'s values for the equation of the center were probably calculated by the formula $C_{\alpha}$ = $C_{90}$ · sin *α*, where $C_{\alpha}$ is the equation of the center for the argument *α*, and $C_{90}$ that for the argument 90°, that is, the maximum equation (= 2*e*). In my [p. 234] view, though, a better formula would be: sin $C_{\alpha}$ = 2*e* · sin *α*; with very small angles one can of course use the arcs in place of the sines, but here we are dealing with angles of 8°–9°. If you calculate the equations of the center by that formula, you find the greatest difference between the values calculated this way and those in Kh.'s tables = 3$\tfrac{1}{2}$′–4′. — If Pechüle's view is right, and it really does seem to me that it is, then Kh. would be taking, in the formula (see the figure on p. 47)
 @c 0266L08
 $\sin E'HE = \sin\mathrm{aeq.\ centri} = \dfrac{EN}{HE}$,
 @p 0266L09
-take *HE* = 1 (or = 60$^{p}$); then, since $EN = 2e_{1}\sin m$,
+*HE* = 1 (or = 60$^{p}$); then, since *EN* = 2$e_{1}$ sin *m*, we have
 @c 0266L10
 $\sin\mathrm{aeq.\ centri} = 2e_{1}\sin m$.
 @p 0266L11..0266L17
-By this formula one can also determine the eccentricities of the orbits of the planets, which are recorded nowhere in Kh., neither in the text nor in the tables. For Saturn, for example, Kh. has the greatest equation 8° 36′ at 90° of centre, so that $\sin 8^{\circ}36' = 2e_{1}\sin 90^{\circ} = 2e_{1}$; this gives $2e_{1}$ = 0.1495 = 8$^{p}$ 58′; Ptol. has 6$^{p}$ 50′. The eccentricities of the orbits of Jupiter, Mars and Venus in Kh., computed in this way, agree fairly well with those in Ptol.-Batt.; in those for Saturn and Mercury, on the other hand, greater deviations show themselves, for Saturn more than 2$^{p}$.
+From this formula we can also find the eccentricities of the planetary orbits, which are nowhere recorded in Kh., either in the text or in the tables. For Saturn, for example, Kh. gives the maximum equation 8°36′ at a centrum of 90°, so sin 8°36′ = 2$e_{1}$ sin 90° = 2$e_{1}$, which gives 2$e_{1}$ = 0.1495 = 8$^{p}$58′; Ptol. has 6$^{p}$50′. Calculated this way, the eccentricities of the orbits of Jupiter, Mars, and Venus in Kh. agree fairly well with those in Ptol.-Batt.; the figures for Saturn and Mercury, on the other hand, show greater discrepancies, in Saturn's case more than 2$^{p}$.
 @p 0266L18..0266L19
-As for the computation of the equation of the *anomaly*, I gave on p. 49 the formula
+As for calculating the equation of the *anomaly*, on p. 49 I gave the formula:
 @c 0266L20
 $\mathrm{tg}\,RET = \mathrm{tg\ anom.} = \dfrac{r\sin\psi}{\text{Dist. centri epic.}+r\cos\psi}$,
 @p 0266L21..0266L24
-where *r* means the radius of the epicycle expressed in decimal parts of the radius of the deferent, and *ψ* the anomaly. Mr. Pechüle informed me that in Ptol. the values of the equations of the anomaly (in col. 6 of his tables for the true longitude of the planets) correspond almost exactly to the formula
+where *r* is the radius of the epicycle expressed as a decimal fraction of the radius of the deferent, and *ψ* is the anomaly. Mr. Pechüle told me that in Ptol. the values of the equations of the anomaly (in column 6 of his tables for the true longitude of the planets) agree almost exactly with the formula
 @c 0266L25
 $\mathrm{tg}\,B_{\alpha} = \dfrac{\mathrm{tg}\,B_{90}\cdot\sin\alpha}{1+\mathrm{tg}\,B_{90}\cdot\cos\alpha}$,
 @p 0266L26..0266L34
-where $B_{\alpha}$ means the equation of the anomaly for the argument (anomaly) *α*. I informed him that Ptol.'s values would agree with the formula still better if one put *sin aeq. anom. max.* (the sine of the greatest equation of the anomaly) instead of tg $B_{90}$, thus, for example, for Saturn sin $B_{96}$ instead of tg $B_{90}$; for Ptol. has the maximum of the anomaly for Saturn at 96° (Kh. likewise at 95°–98°), because it is not at 90° but at 96° of anomaly that the line *EP* (see the figure on p. 49) touches the epicycle, so that the triangle *EHP* then becomes right-angled at *P*, and sin *HEP* becomes = $\tfrac{HP}{HE}$, thus sin *HEP* = *HP* = *r* if *HE*, that is, the radius of the deferent, is set = 1; the formula would then run:
+where *Bα* denotes the equation of the anomaly for the argument (anomaly) *α*. I told him that Ptol.'s values would agree even better with the formula if, instead of tg $B_{90}$, we used *sin aeq. anom. max.*, for Saturn, for example, sin $B_{96}$ instead of tg $B_{90}$. For Ptol. has the maximum of the anomaly[^n] for Saturn at 96° (and Kh. likewise at 95°–98°), since it is not at 90° but at 96° of anomaly that the line *EP* (see the figure on p. 49) is tangent to the epicycle. The triangle *EHP* then has a right angle at *P*, and sin *HEP* = $\dfrac{HP}{HE}$, so sin *HEP* = *HP* = *r* if *HE*, that is, the radius of the deferent, is set = 1. The formula would then read:
+@n He means the maximum of the equation of the anomaly.
 @c 0266L35
 $\mathrm{tg}\,B_{\alpha} = \dfrac{r\cdot\sin\alpha}{1+r\cdot\cos\alpha}$,
 @p 0266L36..0266L37 + 0267L01..0267L07
-thus quite corresponding to the formula for the equation of the centre if in place of $2e_{1}$, that is, of the eccentricity of the orbit of the planet, the radius *r* of the epicycle is [p. 235] put. — Mr. Pechüle has now also tested the values of the equation of the anomaly in Kh.'s tables against this formula, and found on the whole fair agreement (greatest deviations 4′–5′); only for Mars did differences of up to 21′ show themselves (at an anomaly of 160°–170°). Kh. seems, then, in the formula given above for tg *RET*, to have taken the distance of the centre of the epicycle from the earth as constant, that is, = 1 (or 60$^{p}$), for then it changes into
+which thus corresponds exactly to the formula for the equation of the center if the radius *r* of the epicycle [p. 235] is substituted for 2$e_{1}$, that is, for the eccentricity of the planet's orbit. — Mr. Pechüle has now also checked the values of the equation of the anomaly in Kh.'s tables against this formula and found fairly good agreement on the whole (greatest discrepancies 4′–5′); only for Mars were there differences of up to 21′ (at an anomaly of 160°–170°). So in the formula for tg *RET* given above, Kh. seems to have assumed that the distance of the epicycle's center from the earth is constant, and thus = 1 (or 60$^{p}$), for the formula then becomes
 @c 0267L08
 $\mathrm{tg\ aeq.\ anom.} = \dfrac{r\sin\psi}{1+r\cdot\cos\psi}$.
 @p 0267L09..0267L11
-Only for Mars, which has a fairly large eccentricity, does he seem to have taken the variability of this distance somewhat into account; but in what way can hardly be found out.
+Only in the case of Mars, which has a fairly large eccentricity, does he seem to have taken some account of the variability of this distance; but it is hardly possible to make out how.
 @p 0267L12..0267L14
-With these additions to chapter 10, however, the reasons why Kh. diminished the mean apogee of the planets by half the equation of the anomaly are by no means revealed.
+These additions to chap. 10, however, by no means reveal the reasons why Kh. reduced the mean apogee of the planets by half the equation of the anomaly.
 @p 0267L15..0267L17
-**2.** On p. 48, line 10 from the top, instead of “because it is thought of as measured from the centre of the equant” it must read: “because it gives the position of the centre of the epicycle with respect to the apogee of the eccentric”.
+**2.** On p. 48, line 10 from the top, for “because it is taken to be measured from the center of the equant” read “because it gives the position of the center of the epicycle relative to the apogee of the eccentric.”
 @p 0267L18..0267L21
-**3.** On p. 46, etc., I have given the astronomical work of the Indian Varāhamihira in the form *Panchasiddhāntikā*, which Thibaut used after the English manner of transcription; by the manner of transcription now generally adopted by the orientalists it should be written *Pañcasiddhāntikā*.[^n]
+**3.** On p. 46, etc., I gave the title of the astronomical work of the Indian Varāhamihira in the form *Panchasiddhāntikā* used by Thibaut, who followed the English system of transliteration; according to the system now generally adopted by Orientalists, it should be written *Pañcasiddhāntikā*.[^n]
 @n This translation writes *Pañcasiddhāntikā* throughout, except in the title of Thibaut's edition.
 @p 0267L22..0267L27
-**4.** On p. 42 (chapter 7) I computed the mean motion of the sun in 360 days by multiplying the mean motion in 30 days by 12; this is not quite right, for if the 5″ in the mean motion in 30 days (= 29° 34′ 5″) still had a fraction that was thrown away, the error so arising would become that many times greater through the multiplication by 12; we therefore give another determination below:
+**4.** On p. 42 (chap. 7) I calculated the mean motion of the sun in 360 days by multiplying its mean motion in 30 days by 12. This is not quite right, for if the 5″ in the mean motion in 30 days (= 29°34′5″) had a fractional part that was dropped, multiplying by 12 would make the resulting error that many times as large. We therefore give a different calculation below:
 @t spec=lllrlcrl 0267L28..0267L32
 Mean motion | in | 1 year of | 354 | days | = | 348° 54′ 13″ | (see T. 4)
 — | — | | 11 | — | = | 10° 50′ 30″ | (see T. 5)
@@ -59,18 +60,18 @@ Mean motion | in | 1 year of | 354 | days | = | 348° 54′ 13″ | (see T. 4)
 ---
 Mean motion | in | <3> 365$^{d}$ 6$^{h}$ 12$^{m}$ | = | 360° 0′ 0″ |
 @p 0267L33..0267L39 + 0268L01..0268L02
-that is, Kh. took the length of the sidereal year as 365$^{d}$ 6$^{h}$ 12$^{m}$. This would agree with what al-Bīrūnī reports to us in his Chronology (ed. Sachau, Arabic text p. 11, English transl. pp. 12–13) about the Persian solar year; in another place of the same work (Arabic text p. 52, English transl. pp. 61–62), to be sure, he then adds a further 9$^{s}$ to this length of the year, and so obtains the value that the *Brahma-Siddhānta* and the Arabic *Sindhind* also have. It seems, then, that in this point too Kh. had probably followed the *Persian* tables of the *Shāh* (compare also [p. 236] Batt., ed. Nallino, I, 206–209). — This remark is also to be taken into account in my statements on pp. 65 and 103.
+that is, Kh. took the sidereal year to be 365$^{d}$ 6$^{h}$ 12$^{m}$ long. This would agree with what al-Bīrūnī tells us about the Persian solar year in his chronology (ed. Sachau, Arabic text p. 11, English translation pp. 12–13). Elsewhere in the same work (Arabic text p. 52, English translation pp. 61–62), however, he adds a further 9$^{s}$ to the length of the year and thus arrives at the value also found in the *Brahma-Siddhānta* and the Arabic *Sindhind*. So it seems that here too Kh. probably followed the *Persian* Tables of the *Shāh* (cf. also [p. 236] Batt., ed. Nallino, I, 206–209). — This remark should also be taken into account in what I say on pp. 65 and 103.
 @p 0268L03..0268L13
-**5.** On Table 92, in the notes, *S... elmirech* should probably read *Secundum Emirethium* (according to Emirethius) (compare also Table 7), and refer to the astronomical tables of Eumathius (that is, probably Ammonius), which were improved by al-Zarqālī; of this improvement there is a Ms. in Munich (no. 853 of Aumer's catalogue), whose end runs: “Finished is the *Kānōn* of Eumathius, improved by Abū Isḥāq al-Naqqāsh, known by the name al-Zarqālah, in the middle of *Dhū l-Ḥijja* 655 (end of 1257).” — Ammonius lived at Alexandria at the end of the 5th century AD (compare also Batt., ed. Nallino, I, XXXV, n. 5). — I have also thought of *al-mirrīkh* = Mars, and likewise of *al-mizāj* = temperament, the astrological nature of a heavenly body (compare Batt., ed. Nallino, II, 352–353), but neither gives any sense in that place (Table 92).
+**5.** In the notes to Table 92, *S... elmirech* probably stands for *Secundum Emirethium* (cf. also Table 7) and refers to the astronomical tables of Eumathius (that is, probably Ammonius), which were corrected by al-Zarqālī. There is a manuscript of his corrected version in Munich (no. 853 of Aumer's catalog), which ends: “Here ends the *Kānōn* of Eumathius, corrected by Abū Isḥāq al-Naqqāsh, known by the name al-Zarqālah, in the middle of *Dhū l-Ḥijja* 655 (end of 1257).” — Ammonius lived in Alexandria at the end of the 5th century AD (cf. also Batt., ed. Nallino, I, XXXV, n. 5). — I also considered *al-mirrīkh* = Mars, and likewise *al-mizāj* = temperament, the astrological nature of a star (cf. Batt., ed. Nallino, II, 352–353), but neither makes sense at that point (Table 92).
 @p 0268L14..0268L22
-**6.** When this work was already half printed, I received from Prof. C. H. Haskins in Cambridge (Mass.) the information that in Ms. 283 of *Corpus Christi Coll.* in Oxford there is a copy of Adelard's translation of Kh.'s[^n] tables, which, however, is probably rather incomplete. He remarks further that, as far as he could establish, this text agrees rather with that of the Oxford Ms. *Auct. F. I. 9* than with that of the Mss. of Chartres and Madrid. It would certainly be of interest to draw on this Ms. for comparison even now; but I must leave this work to such scholars as have easier access to this Ms. than I, that is, in the first place to the English ones.
+**6.** When this work was already half printed, I received word from Prof. C. H. Haskins in Cambridge (Mass.) that MS 283 of *Corpus Christi Coll.* in Oxford contains a copy of Adelard's translation of Kh.'s[^n] tables, but that the copy is probably rather incomplete. He adds that, as far as he could establish, this text agrees more closely with that of the Oxford MS *Auct. F. I. 9* than with that of the MSS of Chartres and Madrid. It would certainly be of interest to bring this MS in for comparison even now; but I must leave that work to scholars who have easier access to it than I do, above all, then, to English scholars.
 @n The print has «Kb.’s».
 @p 0268L23..0268L27
-**7.** In chapter 34 it was forgotten to draw the reader's attention to the fact that in Tables 77 and 77$^{a}$ the parallax of latitude is given in parts of the circle, not in parts of time like that of longitude. — In Table 77$^{a}$ the heading *Longitudo et Latitudo* (longitude and latitude) is misleading, for the values entered in these columns for the arguments 91–150 are only parallaxes of longitude.
+**7.** In chap. 34 I forgot to point out to the reader that in Tables 77 and 77$^{a}$ the parallax in latitude is given in units of arc, not in units of time like the parallax in longitude. — In Table 77$^{a}$ the heading *Longitudo et Latitudo* ⟨“Longitude and Latitude”⟩ is misleading: the values listed in these columns for arguments 91–150 are in fact only parallaxes in longitude.
 @h 0269L01
 Addendum to the corrections
 @p 0269L02..0269L08
-On p. 47, l. 14 from below, instead of “The upper planets complete . . . . times” it should read: The two uppermost planets (Jupiter and Saturn) complete their circuit on the epicycle in about one year, Mars, on the other hand, in c. 2 years (780 days); the centres of their epicycles complete their circuit on the deferent in different times, which agree fairly well with the present sidereal periods.[^n]
+On p. 47, line 14 from the bottom, for “The superior planets complete . . . . periods” read: The two outermost planets (Jupiter and Saturn) complete their circuit on the epicycle in about a year, whereas Mars does so in about 2 years (780 days); the centers of their epicycles complete their circuits on the deferent in different periods, which agree fairly well with the present-day sidereal periods of revolution.[^n]
 @n A slip printed on one side, without a page number, tipped in after p. 236. The translation of p. 47 gives the new wording.
 @h 0271L01
 Misprints
@@ -95,4 +96,4 @@ Page | 3, | note 32: read kiteb hea (librum canonum N) for librum hea (canonum N
 — | 131 | (Tab. 20) n. 7: read in for tn.
 — | 145 | (Tab. 34) n. 1: read Jauzegarhu for Jauzezarhu.
 @f 233.1 0265N01
-Edition of Heiberg, II, 436–444; translation by Manitius, II, 261–265.
+Heiberg's edition, II, 436–444, Manitius's translation, II, 261–265.

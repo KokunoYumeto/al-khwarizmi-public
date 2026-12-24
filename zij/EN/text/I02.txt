@@ -12,7 +12,7 @@ Dispositio (casarum duodecim) see Houses, astrological [Häuser, astrol.].
 @e 0285L08
 Distantia definita 16, 68.
 @e 0285L09
-Distance, geocentric, of the centre of the epicycle [Distanz] 48, 49.
+Distance, geocentric, of the center of the epicycle [Distanz] 48, 49.
 @e 0285L10
 Diversitas aspectus vel aspectuum see Parallax [Parallaxe].
 @e 0285L11
@@ -110,7 +110,7 @@ Gerlandus X.
 @e 0285L70
 Ghoarizmi see Khwārizmī.
 @e 0285L71..0285L72
-Equation of the anomaly and of the centre (in Battānī) [Gleichung] 48, 50.
+Equation of the anomaly and of the center (in Battānī) [Gleichung] 48, 50.
 @e 0285L73
 — of the apogee 50.
 @e 0285L74
@@ -118,7 +118,7 @@ Equation of the anomaly and of the centre (in Battānī) [Gleichung] 48, 50.
 @e 0285L75
 — of the conjunction 51.
 @e 0285L76..0285L77
-Equations (of the sun, of the moon, of the anomaly, of the centre) [Gleichungen] see Examinatio.
+Equations (of the sun, of the moon, of the anomaly, of the center) [Gleichungen] see Examinatio.
 @e 0285L78..0285L79
 — (of the planets) 33, 49, 55, 105; see also Examinatio (argumenti and centri).
 @e 0285L80
@@ -160,7 +160,7 @@ Heza see Argumentum.
 @e 0286L02
 Altitude of the sun (artifa solis) [Höhe] 21–22, 76, 77.
 @e 0286L03..0286L04
-Horae aequales see Equinoctial hours [Aequatorial-Stunden]; — inaequales see Temporal hours [Zeitstunden].
+Horae aequales see Equinoctial hours [Aequatorial-Stunden]; — inaequales see Seasonal hours [Zeitstunden].
 @e 0286L05
 — diurnae see Day hours [Tagesstunden].
 @e 0286L06
@@ -260,7 +260,7 @@ Longitude, true, of the moon [Länge, wahre] 10, 14, 16, 33, 45, 46, 58, 59, 66�
 @e 0286L67..0286L68
 — — of the lower planets 12, 33, 54, 55, 60, 62, T. 15–18, 45–56.
 @e 0286L69..0286L70
-— — of the dragon's head 12, 55, 58, 59, 67, 68, T. 19, 20.
+— — of the Dragon's head 12, 55, 58, 59, 67, 68, T. 19, 20.
 @e 0286L71
 Latitudo lunae, etc., see Latitude [Breite].
 @e 0286L72

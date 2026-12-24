@@ -119,7 +119,7 @@ assert len(E)==len(P),(len(E),len(P))
 par=lambda i,x,s:'\\Unit{%s-u-%d}%s\n\n'%(x,i,s)
 w=lambda f,s:open(B+'/'+f,'w',encoding='utf-8',newline='\n').write(s)
 w('latin.tex','\\input{latin-head}\n'+''.join(par(i,'la',latin_tex(p['t'])) for i,p in enumerate(P,1)))
-TIGHT=(13,16,17,21,22,23,24,25,26)                          # one line shorter where TeX can, so that the last footnote does not run over onto an empty page
+TIGHT=tuple(range(1,27))                          # one line shorter where TeX can, so that the last footnote does not run over onto an empty page
 w('english.tex','\\input{english-head}\n'+''.join(par(i,'en',english_tex(e)+(r'\looseness=-1 ' if i in TIGHT else '')) for i,e in enumerate(E,1)))
 # ---- contents, notes, glossary
 SEC=[(1,'Praise, and the purpose of the book','DIXIT algoritmi: laudes deo'),(3,'The nine characters; one as the root of number','Fecerunt igitur .ix. literas'),(4,'The places, and the little circle for an empty place','Inueni, inquid algorizmi'),(5,'Hundreds and thousands; carrying to the next place','Post differentiam decenorum'),

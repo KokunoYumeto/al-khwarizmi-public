@@ -38,7 +38,8 @@
 \newcommand{\OtherKey}{\Cur\PgMarks}\newmarks\FolMarks\newmarks\PgMarks\newmarks\UnMarks\newif\ifFirstPage
 \newcommand{\WorkKey}{}\newcommand{\WorkName}{}\newcommand{\WorkLangs}{}\newcommand{\Here}{en}\newcommand{\Other}{en}
 \def\L@ar{Arabic}\def\L@la{Latin}\def\L@en{English}\def\L@de{German}\def\L@it{Italian}
-\newcommand{\LangName}[1]{\csname L@#1\endcsname}
+\newcommand{\LangName}[1]{\ifcsname L@\WorkKey @#1\endcsname\csname L@\WorkKey @#1\endcsname\else\csname L@#1\endcsname\fi}
+\def\L@ne{English}\expandafter\def\csname L@ro@en\endcsname{Rosen}\newcommand{\RoOther}{en}
 \newcommand{\OpenWork}[3]{\clearpage\renewcommand{\OtherKey}{\Cur\PgMarks}\renewcommand{\WorkKey}{#1}\renewcommand{\WorkName}{#2}\renewcommand{\WorkLangs}{#3}}
 \newcommand{\Enter}[2]{\clearpage\renewcommand{\Here}{#1}\renewcommand{\Other}{#2}\setcounter{footnote}{0}\marks\UnMarks{}}
 \newcommand{\Cur}[1]{\ifFirstPage\firstmarks#1\else\topmarks#1\fi}
@@ -182,7 +183,7 @@
 \newcommand{\GFiveN}[7]{\GBase{#1}{#2}{#3}{#4}{#5}{#6}\nobreak\noindent\hskip31mm\vtop{\hsize=123mm\parindent=0pt\footnotesize\raggedright\color{Ink}#7\strut}\par\vskip 1pt\Rule\vskip 1pt}
 \newcommand{\MisP}[3]{\par\noindent\hangindent=1.6em\hangafter=1 \makebox[1.6em][l]{}\kern-1.6em#1\enspace #2\enspace\textcolor{Faint}{\(\to\)}\enspace #3\par}
 % Rosen's Arabic: a text from right to left in large letters; the pages of the print in the right margin lead to the English
-\newcommand{\PgA}[1]{\leavevmode\strut\AtKey{\WorkKey-\Here-#1}\marks\PgMarks{#1}\vadjust{\SideR{\Go{\WorkKey-\Other-f#1}{#1}}}}
+\newcommand{\PgA}[1]{\leavevmode\strut\AtKey{\WorkKey-\Here-#1}\AtKey{\WorkKey-\Here-f#1}\marks\PgMarks{#1}\vadjust{\SideR{\Go{\WorkKey-\Other-f#1}{#1}}}}
 \newcommand{\PgAF}[1]{\par\noindent\PgA{#1}\par\nobreak\vskip-\baselineskip}
 \newenvironment{ArabicText}{\begin{RightToLeft}{AR}\fontsize{14}{23.5}\selectfont\parindent=1.7em\parskip=3pt plus 1.5pt\emergencystretch=4em\relax}{\end{RightToLeft}}
 \newcommand{\ArStar}{\unskip\nobreak\hskip.6em\LR{\raisebox{-.1ex}{\(\ast\)}}\hskip.6em plus .2em\relax}
@@ -194,5 +195,12 @@
 \newcommand{\ArRun}[3]{\par\addvspace{13pt plus 4pt minus 2pt}\Needspace{4\baselineskip}\noindent\Drop{\WorkKey-\Here-#1}{1}{#2}\marks\UnMarks{#3}\ignorespaces}
 \newcommand{\ArCen}[2]{{\color{Ink}\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\fontsize{#1}{\dimexpr#1pt*17/10\relax}\selectfont\noindent#2\par}}
 \newcommand{\MisA}[3]{\par\noindent\hbox to 8mm{\Go{ro-ar-#1}{#1}\hfil}\AR{#2}\enspace\textcolor{Faint}{\(\to\)}\enspace\AR{#3}\par}
+% a reading of the Arabic print and the words that are translated, side by side, each from right to left
+\newcommand{\RdCol}[1]{\vtop{\hsize=70mm\parskip=0pt\parindent=0pt\leftskip=0pt plus 1fil\rightskip=0pt\begin{RightToLeft}{AR}\noindent\strut\ScaleText{1.14}#1\strut\end{RightToLeft}}}
+\newcommand{\RdRow}[3]{\par\noindent\hbox to\linewidth{\hbox to 10mm{\Go{ro-ar-#1}{#1}\hfil}\RdCol{#2}\hskip 6mm\RdCol{#3}\hfil}\par\nobreak\vskip .5pt\Rule\vskip .5pt}
+\newcommand{\RdHead}{\par\noindent{\sffamily\footnotesize\bfseries\color{Ink}\hbox to\linewidth{\hbox to 10mm{Page\hfil}\hbox to 70mm{\hfil Print of 1831}\hskip 6mm\hbox to 70mm{\hfil Translated in our English}\hfil}}\par\nobreak\vskip 3pt\Rule\nobreak\vskip 1pt}
+% two versions of a passage side by side
+\providecommand{\CompareNo}{5}
+\newcommand{\TwoCol}[2]{\par\noindent\hbox to\linewidth{\vtop{\hsize=75mm\parindent=1.2em\parskip=0pt\small\emergencystretch=3em\noindent\strut#1\strut\par}\hskip 6mm\vtop{\hsize=75mm\parindent=1.2em\parskip=0pt\small\emergencystretch=3em\noindent\strut#2\strut\par}\hfil}\par\vskip 3pt}
 % texts that depend on whether Rosen's Arabic is in the book
 \newcommand{\CoverArabic}{}\newcommand{\RosenArabicErrata}{}\newcommand{\RosenMade}{}\newcommand{\LiteratureList}{}

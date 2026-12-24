@@ -1,36 +1,36 @@
 @unit K12
 @p 0097L01..0097L11
-For the moon he remarks again that its nodes are movable, and that their motion amounts to 3′ 11″ 48‴ a day and 7″ 57‴ an hour; if one multiplies the latter number by 24, one obtains 3′ 10″ 48‴, and so it must read instead of 3′ 11″ 48‴; then it also agrees with Table 20, which, like Batt., has 3′ 11″ for the daily motion of the dragon's head and 8″ for the hourly. That this motion of the nodes is opposite to that of the apsides is not mentioned by Kh. According to the more recent determinations the line of the nodes needs 6798.3355$^{d}$ for a full revolution, which makes a motion of 3′ 10″ 38‴ in a day, so again a very fine agreement. The tables of Batt.[^65.1] agree with those of Kh. only up to 4 days; from there on the deviations begin, and they grow to 1′ 14″ in one year and to 34′ 46″ in 30 years.
+For the moon he again remarks that its nodes are movable and that their motion amounts to 3′ 11″ 48‴ daily and 7″ 57‴ hourly. Multiplying the latter number by 24 gives 3′ 10″ 48‴, so this is what it must read instead of 3′ 11″ 48‴. This then agrees with Table 20 as well, which gives 3′ 11″ for the daily motion of the Dragon's head and 8″ for the hourly motion, as does Batt. Kh. does not mention that this motion of the nodes is opposite to that of the apsides. According to more recent determinations, the line of nodes takes 6798$^{d}$,3355 to make a full revolution; this gives a motion of 3′ 10″ 38‴ per day, so here again the agreement is very good. Batt.'s tables[^65.1] agree with Kh.'s only up to 4 days; after that discrepancies begin and grow to 1′ 14″ in one year and to 34′ 46″ in 30 years.
 @h 0097L12
 Chapters 20 and 21. On the daily motion of the moon and of the sun
 @c 0097L13
 (Text pp. 15–16.)
 @p 0097L14..0097L16
-These two chapters do not stand in the right place here; they should immediately follow chapter 7, “On the mean motion of the planets”, or better be united with it.
+These two chapters are out of place here; they should follow immediately after Chapter 7, “On the mean motion of the planets,” or better still be combined with it.
 @p 0097L17..0097L19
-The mean daily motion of the moon is given as 13° 10′ 34″ 52‴ 48$^{\mathit{IV}}$, the hourly as 32′ 56″ 47‴ 52$^{\mathit{IV}}$; the last two numbers are wrong: it must read 27‴ 12$^{\mathit{IV}}$.
+The mean daily motion of the moon is given as 13° 10′ 34″ 52‴ 48$^{IV}$ and the hourly motion as 32′ 56″ 47‴ 52$^{IV}$; the last two numbers are wrong: they should read 27‴ 12$^{IV}$.
 @p 0097L20..0097L23
-The mean daily motion of the sun is given as 59′ 8″, the hourly as 2′ 27″ 50‴ 25$^{\mathit{IV}}$; but the division of 59′ 8″ by 24 gives only 2′ 27″ 50‴, so ten thirds have probably dropped out, or been left out, after 59′ 8″.
+The mean daily motion of the sun is given as 59′ 8″ and the hourly motion as 2′ 27″ 50‴ 25$^{IV}$; but dividing 59′ 8″ by 24 gives only 2′ 27″ 50‴, so ten thirds have probably dropped out or been left out of 59′ 8″.
 @p 0097L24..0097L38 + 0098L01..0098L02
-If we take as the basis for the motion of the sun the above mean hourly motion of 2′ 27″ 50‴ 25$^{\mathit{IV}}$, we obtain for the mean motion in 365 days 359° 44′ 40″ 50‴. To this mean motion there corresponds a length of the year of 365$^{d}$ 6$^{h}$ 13$^{m}$ 2$^{s}$, about the same quantity as we found above (p. 42), which shows us again that Kh. took the sidereal year as the basis of his tables of the sun and the planets. But this length of the year does not quite correspond to the values found in the Indian *Siddhāntas*[^65.2]: it is c. 25$^{s}$ greater than that given by the *Sūrya-Siddhānta* and the later *Ārya-Siddhānta*, and 53$^{s}$ greater than that given by the *Brahma-Siddhānta*. If, conversely, we start from the length of the year of these *Siddhāntas*, we arrive, for the *Sūrya-Siddhānta* (365$^{d}$ 6$^{h}$ 12$^{m}$ 36.5$^{s}$), at a mean daily motion of 59′ 8″ 10‴ 10$^{\mathit{IV}}$, and for the *Brahma-Siddhānta* (365$^{d}$ 6$^{h}$ 12$^{m}$ 9$^{s}$) at one of 59′ 8″ 10‴ 21$^{\mathit{IV}}$ 22$^{\mathit{V}}$[^n]; to the former value there corresponds an hourly motion of 2′ 27″ 50‴ 25.4$^{\mathit{IV}}$, to the latter one of 2′ 27″ 50‴ 25.8$^{\mathit{IV}}$. Since Kh. gives the hourly motion as 2′ 27″ 50‴ 25$^{\mathit{IV}}$, the probability is somewhat greater that he followed the *Sūrya-Siddhānta* and the [p. 66] later *Ārya-Siddhānta*; but this question can by no means be decided definitively from the numbers given[^66.1].
+If we take the mean hourly motion of the sun given above, 2′ 27″ 50‴ 25$^{IV}$, as the basis for its motion, we get a mean motion in 365 days of 359° 44′ 40″ 50‴. This mean motion corresponds to a year of 365$^{d}$ 6$^{h}$ 13$^{m}$ 2$^{s}$, about the same figure as we found above (p. 42), which thus shows us once again that Kh. took the sidereal year as the basis for his solar and planetary tables. This length of the year does not quite agree, however, with the values we find in the Indian *Siddhāntas*[^65.2]: it is c. 25$^{s}$ greater than the figure given by the *Sūrya-Siddhānta* and the later *Ārya-Siddhānta*, and 53$^{s}$ greater than the figure given by the *Brahma-Siddhānta*. But if, conversely, we start from the length of the year in these *Siddhāntas*, we get a mean daily motion of 59′ 8″ 10‴ 10$^{IV}$ for the *Sūrya-Siddhānta* (365$^{d}$ 6$^{h}$ 12$^{m}$ 36.5$^{s}$), and one of 59′ 8″ 10‴ 21$^{IV}$ 22$^{V}$[^n] for the *Brahma-Siddhānta* (365$^{d}$ 6$^{h}$ 12$^{m}$ 9$^{s}$). The first value corresponds to an hourly motion of 2′ 27″ 50‴ 25.4$^{IV}$, the second to one of 2′ 27″ 50‴ 25.8$^{IV}$. Since Kh. gives the hourly motion as 2′ 27″ 50‴ 25$^{IV}$, it is a little more likely that he followed the *Sūrya-Siddhānta* and the [p. 66] later *Ārya-Siddhānta*, but the figures given are by no means enough to settle the question definitively[^66.1].
 @n Recomputed from the year of 365$^{d}$ 6$^{h}$ 12$^{m}$ 9$^{s}$, the daily motion is 59′ 8″ 10‴ 21$^{\mathit{IV}}$ 33$^{\mathit{V}}$ and the hourly motion 2′ 27″ 50‴ 25.9$^{\mathit{IV}}$; the two hourly motions of the text are truncated, not rounded.
 @p 0098L03..0098L10
-In a note that only Ms. C contains, the data of Ptol. for the length of the year and for the monthly, daily and hourly mean motion of the sun are given correctly, and so is the path of the sun in a year (of 365 whole days) and in 18 years[^66.2]. As for the length of the year, it is given as 365$^{d}$ 14′ 48″, that is, 365 + $\tfrac{14}{60}$ + $\tfrac{48}{3600}$ days; converted into hours, minutes and seconds this makes 365$^{d}$ 5$^{h}$ 55$^{m}$ 12$^{s}$, that is, the length of Ptol.'s tropical year. — It is curious that nowhere in the whole of Kh.'s work is there a statement of the length of the sidereal year on which it is based.
+A note found only in MS C gives Ptol.'s data correctly for the length of the year and the mean monthly, daily, and hourly motions of the sun, and likewise for the course of the sun in one year (of 365 whole days) and in 18 years[^66.2]. As for the length of the year, it is given as 365$^{d}$ 14′ 48″, that is, as 365 + $\tfrac{14}{60}$ + $\tfrac{48}{3600}$ days; in hours, minutes, and seconds, this = 365$^{d}$ 5$^{h}$ 55$^{m}$ 12$^{s}$, that is, the length of Ptol.'s tropical year. — Oddly enough, nowhere in the whole of Kh.'s work is there any statement of the length of the sidereal year on which it is based.
 @h 0098L11
 Chapter 22. On the appearance of the moon on the evening of the 29th day (of the month)
 @c 0098L12
 (Text pp. 16–17, Table 57$^{a}$.)
 @p 0098L13..0098L18
-This chapter is one of the most difficult of Arabic astronomy. Al-Bīrūnī says about it in his *Chronology*[^66.3]: “As for the appearance of the new moon, its exact determination is lengthy and difficult (to explain), and it needs complicated computations and many tables; let it suffice to refer to what is said on this subject in the tables of al-Battānī and of Ḥabash the Reckoner”.
+This chapter is among the most difficult in Arabic astronomy. Al-Bīrūnī says on the subject in his *Chronology*[^66.3]: “As for the appearance of the new moon, determining it precisely is a lengthy and difficult matter (to explain) and requires complicated calculations and many tables; let it suffice to point to what is said on this subject in the tables of al-Battānī and Ḥabash the Calculator.”
 @p 0098L19..0098L32
-Batt. treats this question in chapter 41[^66.4], and G. Schiaparelli and Nallino have commented on it excellently[^66.5]. I cannot go into this subject more closely here; let it suffice to remark that Kh.'s rule and his table must probably rest on a different basis from Batt.'s account. I bring out only one point that can support this assertion. According to Batt., the first appearance of the lunar crescent depends not only on the difference of the true longitudes of the sun and the moon, but also on the latitude of the moon; he gives (p. 87) the precept that one must add the square of the difference of the true longitudes of the sun and the moon to the square of the latitude of the moon, and one then obtains approximately the square of the distance of the moon from the sun; the correctness of this precept follows at once from the figure beside:
+Batt. treats this question in Chapter 41[^66.4], and G. Schiaparelli and Nallino have commented on it admirably[^66.5]. I cannot go any further into this subject here; let it suffice to say that Kh.'s rule and his table must in all probability rest on a different basis from Batt.'s account. I will single out just one point that may support this claim. According to Batt., the first appearance of the crescent depends not only on the difference between the true longitudes of the sun and moon but also on the moon's latitude. He then gives the rule (p. 87) that one must add the square of the difference between the true longitudes of the sun and moon to the square of the moon's latitude, which gives approximately the square of the moon's distance from the sun; the accompanying figure shows at once that this rule is correct:
 @fig 66
 @c 0098L33
 *MS* ∽ $\sqrt{CS^{2}+MC^{2}}$.
 @p 0098L34..0098L36 + 0099L01..0099L03
-But Kh., who does take the latitude of the moon into account too, says (p. 16): “If the latitude of the moon is northern, it is to be added to the difference of the true longitudes of the sun and the moon; if it is southern, it is to be subtracted from that [p. 67] difference.” — How Table 57$^{a}$ is to be used to determine the time of the first visibility of the lunar crescent will best become clear from an example.
+Kh., however, who does take the moon's latitude into account as well, says (p. 16): “If the latitude of the moon is northern, it is to be added to the difference between the true longitudes of the sun and moon; if it is southern, it is to be subtracted from that [p. 67] difference.” — An example will best show how to use Table 57$^{a}$ to find the time when the crescent first becomes visible.
 @p 0099L04..0099L05
-*Example:* We are to examine whether the lunar crescent became visible on the evening of 29 *Shaʿbān*[^67.1] of the year 540 AH.
+*Example:* We are to find out whether the crescent became visible on the evening of 29 *Shaʿbān*[^67.1] in the year 540 AH.
 @t spec=lr 0099L06..0099L18
 ! <2> *Mean longitude of the sun:*
 at the end of the 510th year | = 38° 35′ 45″
@@ -62,10 +62,10 @@ increase for 6 hours | = 3° 15′ 58″
 *anomaly:* | 257° 25′ 54″
 <2> For this one finds in Table 24 the equation 4° 48′ 29″, which, added to the mean longitude, gives in round numbers 332° 4′ for the *true longitude* of the moon.
 @p 0099L39..0099L40
-Difference of the two true longitudes = 9° 37′. We now have to determine the *latitude* of the moon for this time:
+Difference between the two true longitudes = 9° 37′. We now have to find the *latitude* of the moon for this time:
 @t spec=lr 0099L41..0099L48
 <2> True longitude of the moon = 332° 4′.
-! <2> Longitude of the dragon's head (by Tables 19 and 20):
+! <2> Longitude of the Dragon's head (by Tables 19 and 20):
 at the end of the 510th year | = 92° 38′ 42″
 increase for 29 years | = 184° 41′ 57″
 increase for 7 months | = 10° 58′ 16″
@@ -75,17 +75,18 @@ increase for 6 hours | = 48″
 @f 65.1 0097N01
 Ed. Nallino, II, 19–22.
 @f 65.2 0097N02
-Batt., ed. Nallino, I, 206.
+Batt. ed. Nallino, I, 206.
 @f 66.1 0098N01
-See also p. 103.
+Cf. also p. 103.
 @n The print has «Kap. 38» (chapter 38); Suter's list of misprints corrects it to p. 103.
 @f 66.2 0098N02
-This statement is faulty in the degrees: instead of 1350 it must read 355.
+The degrees in this figure are wrong; instead of 1350 it should read 355.
 @f 66.3 0098N03
-Ed. Sachau, Arabic text p. 196, English translation p. 176.
+Ed. Sachau, Arabic text p. 196, English trans. p. 176.
 @f 66.4 0098N04
-Ed. Nallino, I, 85–92.
+Ed. Nallino I, 85–92.
 @f 66.5 0098N05
-Ibid., I, 265–272.
+Ibid. I, 265–272.
 @f 67.1 0099N01..0099N07
-My reason for choosing this day is that the determination of the visibility of the lunar crescent is really of importance only for this day, for with the end of 29 *Shaʿbān* (at 6 o'clock in the evening) the month of fasting, *Ramaḍān*, begins. The fast, however, does not begin at 6 o'clock, but at the moment when the lunar crescent first becomes visible. This can happen some time before or after 6 o'clock. Since the weather does not always permit the appearance of the lunar crescent to be observed, computation and the tables must be called in to help.
+My reason for choosing this day is that finding when the crescent becomes visible really matters only for this day, since the end of 29 *Shaʿbān* marks the beginning (at 6 in the evening) of the fasting month of *Ramaḍān*. The fast, however, does not begin at 6, but at the moment when the crescent first becomes visible. This can happen a considerable time before or after 6. Now since the weather does not always let us observe the appearance of the crescent, we have to fall back on calculation and the tables.
+@n The sighting begins the month; the fast of each day lasts from daybreak until night (Qurʾān 2:187).
