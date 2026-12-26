@@ -60,4 +60,4 @@ The edition corrects what its editors judged obvious copying errors of the manus
 - Muḥammad ibn Mūsā al-Khwārizmī: the text, in the public domain.
 - ʿAlī Muṣṭafā Mušarrafa and Muḥammad Mursī Aḥmad: the edition (1939).
 - Columbia University Libraries and Arabic Collections Online: the photographs of the copy.
-- Transcription, records and scripts: made by AI (Claude Opus 5.5 at effort max), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).
+- Transcription, records and scripts: made by AI (Claude Opus 5.5 at effort max), 2026. Dedicated to the public domain (CC0 1.0).

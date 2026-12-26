@@ -51,6 +51,6 @@
  "lines_translated": 6200,
  "blocks": 1544,
  "english_words": 66194,
- "canonical_source_checkpoint_sha256": "20eab51e45ace76ef951794f71cc07791399b407ab9e94644d580dd0e8302719",
+ "canonical_source_checkpoint_sha256": "9ee196a07ded7afcc4e045bd2595013f19c7db12fea6cda5b75e0c281d43e1a8",
  "canonical_source_checkpoint_note": "SHA-256 over the unit files in order: file name, a NUL byte, the bytes"
 }

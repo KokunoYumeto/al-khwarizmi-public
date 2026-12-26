@@ -240,9 +240,11 @@ def front(done):
         r"misprint set right, with the reading of the print, a slip in Suter's reckoning, checked against his "
         r"numbers; in the canons they explain a word or give a "
         r"correction from Suter's commentary, with its page. The figures are drawn again after the print. The pages of Suter's book are given in the margin.",
-        r"\par\smallskip\noindent " + done + ". It is AI-translated, 2026: the canons by GPT-6.2 Sol at reasoning effort max, corrected by Claude Opus 5.6 at effort max; Suter's German "
-        r"by Claude Opus 5.5 at effort max; no person has proofread it. "
-        r"The Latin text and Suter's work are in the public domain; the translation is dedicated to the public domain (CC0 1.0).",
+        r"\par\smallskip\noindent " + done + ". Generated under the coordination of Floris Alderliefste. "
+        r"Latin and German texts AI-transcribed by Anthropic Claude Opus 5.5 at effort max; AI-translated, 2026: "
+        r"the canons by OpenAI GPT-6.2 Sol at reasoning effort max, reviewed beside the Latin by Claude Opus 5.6 at effort high and max; Suter's German "
+        r"by Claude Opus 5.5 at effort max, reviewed by Claude Opus 5.6 at effort max. "
+        r"The Latin text and Suter's work are in the public domain.",
         r"\par\clearpage"])
 
 
