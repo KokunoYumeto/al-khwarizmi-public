@@ -216,12 +216,12 @@ def render(blocks, rows):
         last_frame = frames[-1]
         if notes:
             raise SystemExit(f"{b['spec']}: notes left over")
-    return PREAMBLE + "\n\n".join(body) + "\n" + END
+    return PREAMBLE + "\n\n".join(body) + "\n" + glossary_tex() + "\n" + END
 
 
 PREAMBLE = r"""\documentclass[11pt]{article}
 \usepackage[a4paper,top=25mm,bottom=25mm,left=26mm,right=34mm,marginparwidth=16mm,marginparsep=5mm]{geometry}
-\usepackage{fontspec,polyglossia,bigfoot,perpage}
+\usepackage{fontspec,polyglossia,bigfoot,perpage,longtable,array}
 \usepackage[unicode,hidelinks]{hyperref}
 \setmainlanguage{english}\setotherlanguage{arabic}
 \setmainfont{Linux Libertine O}[Ligatures=TeX]
@@ -273,13 +273,26 @@ editor's corrections of it that the translation follows (his additions and corre
 stay open. The qualifier \textit{mukhayyar} (\textarabic{مخيّر}) of some colours of the mountains is left
 untranslated; its sense here is not certain.
 
-AI-translated (Claude Opus 5.5 at effort max), 2026, from the transcription in this repository; no person has proofread it.
-al-Khwārizmī's text is in the public domain. To the extent that any rights exist in this AI-produced translation,
-they are dedicated to the public domain under CC0 1.0. The dedication does not concern Mžik's edition or its German
-matter.}
+al-Khwārizmī's text is in the public domain. AI-translated by Anthropic Claude Opus 5.5 at effort max from the line-by-line transcription in this repository, with primary-Arabic glossary provenance and cross-work lexical alignment by Google Gemini 4 Carbon at high effort (December 2026). Generated under the coordination of Floris Alderliefste.}
 \bigskip
 
 """
+
+def glossary_tex():
+    lines = [l.split("\t") for l in (HERE / "glossary.tsv").read_text(encoding="utf-8").splitlines()[1:] if l.strip()]
+    out = [
+        r"\clearpage\pdfbookmark[1]{Glossary}{glossary}\noindent{\large\bfseries Glossary and Primary References\par}\medskip",
+        r"{\footnotesize\begin{longtable}{@{}>{\raggedright}p{38mm}>{\raggedright}p{32mm}>{\raggedright\arraybackslash}p{72mm}@{}}",
+        r"\textbf{Arabic / Translit.} & \textbf{English} & \textbf{Meaning and primary/scholarly references} \\[3pt]\endhead"
+    ]
+    for ar, tr, en, note, ref in lines:
+        out.append(
+            r"\textarabic{" + ar + r"}\newline\textit{" + inline(tr) + r"} & \textbf{" + inline(en) + r"} & " +
+            inline(note) + r" \textit{Ref.:} " + inline(ref) + r" \\[3pt]"
+        )
+    out.append(r"\end{longtable}}")
+    return "\n".join(out)
+
 END = r"\end{document}" + "\n"
 
 

@@ -10,7 +10,7 @@ Read it in the bilingual reader, [../reader/algoritmi_la_en.pdf](../reader/algor
 - [notes.tsv](notes.tsv): 70 notes: where the print misreads the manuscript, where the manuscript itself is wrong, and the numbers of the examples, whose figures are missing in both. [small_differences.tsv](small_differences.tsv): 21 further differences between the print and the manuscript.
 - [glossary.tsv](glossary.tsv): 30 terms, with references to D. E. Smith, *History of Mathematics* II (1925), L. C. Karpinski, *Robert of Chester's Latin Translation of the Algebra of al-Khowarizmi* (1915), and Smith and Karpinski, *The Hindu-Arabic Numerals* (1911).
 
-The translation was made from the Latin alone. Where the print misreads the manuscript, it follows the manuscript. Where the manuscript has a wrong word or a wrong number, it gives what was meant, and the note gives what stands there; only the rule for multiplying fractions of the same kind (p. 18) is left as the manuscript has it. AI-translated by GPT-6.2 Sol at reasoning effort max on 24 December 2026 ([how, and with which instruction](../../book/voice/)), read whole beside the Latin and corrected by Claude Opus 5.6 at effort max. The numbers in the two were compared by program (`../reader/check_en.py`). Earlier translations are in the history of this folder. No person has proofread it. Dedicated to the public domain (CC0 1.0).
+The translation was made from the Latin alone. Where the print misreads the manuscript, it follows the manuscript. Where the manuscript has a wrong word or a wrong number, it gives what was meant, and the note gives what stands there; only the rule for multiplying fractions of the same kind (p. 18) is left as the manuscript has it. AI-translated by GPT-6.2 Sol at reasoning effort max on 24 December 2026 ([how, and with which instruction](../../book/voice/)), read whole beside the Latin and corrected by Claude Opus 5.6 at effort max. The numbers in the two were compared by program (`../reader/check_en.py`). Earlier translations are in the history of this folder. Dedicated to the public domain (CC0 1.0).
 
 ## Boncompagni's Italian
 
@@ -26,4 +26,4 @@ Read [italian_en.pdf](italian_en.pdf) (3 pages): each line as transcribed, besid
 ## Credits
 
 - Baldassarre Boncompagni: the edition (1857), in the public domain.
-- The English: AI-translated (Claude Opus 5.5 at effort max), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).
+- The English: AI-translated (Claude Opus 5.5 at effort max), 2026. Dedicated to the public domain (CC0 1.0).

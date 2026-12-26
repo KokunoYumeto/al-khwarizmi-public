@@ -57,4 +57,4 @@ The frames were downloaded at full resolution from the NYU/ACO IIIF image servic
 
 ## Licence
 
-al-Khwārizmī's text is in the public domain. The transcription, records and scripts were made by AI (Claude Opus 5.5 at effort max) and are dedicated to the public domain (CC0 1.0); no person has proofread them.
+al-Khwārizmī's text is in the public domain. The transcription, records and scripts were made by AI (Claude Opus 5.5 at effort max) and are dedicated to the public domain (CC0 1.0);

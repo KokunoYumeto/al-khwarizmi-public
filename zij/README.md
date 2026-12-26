@@ -45,4 +45,4 @@ The 296 JP2 images are those of the Internet Archive item b24872489; the invento
 
 ## Licence
 
-The Latin text and Suter's edition are in the public domain. The transcription, records and scripts were made by AI (Claude Opus 5.5 at effort max) and are dedicated to the public domain (CC0 1.0); no person has proofread them.
+The Latin text and Suter's edition are in the public domain. The transcription, records and scripts were made by AI (Claude Opus 5.5 at effort max) and are dedicated to the public domain (CC0 1.0);

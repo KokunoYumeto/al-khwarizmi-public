@@ -68,4 +68,4 @@ Seven readings remain unresolved (`unresolved_readings.tsv`): «والصاحة»
 - The Dāʾirat al-Maʿārif al-ʿUthmāniyya, Hyderabad: the edition (1947/1948); no editor is named.
 - Arabic Wikisource: the scan of the collection; the scan bears the stamp of al-mostafa.com.
 - François de Blois, "Some early Islamic and Christian sources regarding the Jewish calendar (9th to 11th centuries)", in Sacha Stern and Charles Burnett (eds), *Time, Astronomy, and Calendars in the Jewish Tradition* (Leiden: Brill, 2014), pp. 65–78: consulted for the critical notes.
-- Transcription, records and scripts: made by AI (Claude Opus 5.5 at effort max), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).
+- Transcription, records and scripts: made by AI (Claude Opus 5.5 at effort max), 2026. Dedicated to the public domain (CC0 1.0).

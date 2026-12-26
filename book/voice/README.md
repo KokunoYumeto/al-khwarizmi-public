@@ -18,11 +18,10 @@ It says nothing about al-Khwārizmī himself. The day before we had done it anot
 4. Four readers (Claude Opus 5.6 at effort high) read the *Algebra* from the Arabic and from the Latin, the rules of the tables, Ruska's treatise and Suter's introduction and commentary whole beside the originals. To see how well they read, changes of meaning had been put into their copies in 42 places; they found all 42. Their 96 other findings were decided one by one (Claude Opus 5.6 at effort max), who also read the arithmetic whole beside the Latin. Slips of the originals that the translator had reported were reckoned again or looked up, and the real ones have a note.
 5. Wherever the original seemed to have a slip, the sums were done again. What the numbers show to be meant stands in the English; a note or the list in the appendix says so.
 
-No person has proofread the English.
 
 | Work | Words of the original | Words of the English | Cost of the translation |
 |---|---|---|---|
-| *Algebra*, from the Arabic | 20,400 | 32,700 | $1.30 |
+| *Algebra*, from the Arabic | 20,400 | 32,800 | $1.30 |
 | *Algebra*, from Gerard's Latin | 10,300 | 13,200 | $0.51 |
 | Arithmetic, from the Latin | 6,700 | 8,800 | $0.25 |
 | Rules of the tables, from the Latin | 8,800 | 12,300 | $0.53 |

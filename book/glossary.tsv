@@ -1,76 +1,94 @@
 section	arabic	translit	latin	german	english	note	reference
-Numbers and reckoning	صفر	ṣifr	circulus; cifra	Null	circle; zero	the sign for an empty place	Smith, p. 72; Smith and Karpinski, p. 60
-Numbers and reckoning	مراتب	marātib	differentia; mansio	Rangstufen	place; position; ranks	the place of a figure in a number	Smith, p. 69 (place value)
-Numbers and reckoning	عقد	ʿaqd	articulus	Glied; Gliedzahl	article; limb number	a number of tens, hundreds or thousands	Karpinski, p. 160
-Numbers and reckoning	احاد	āḥād	unitates; digitus	Einheiten	units		Smith, pp. 12–14 (digits, articles)
-Numbers and reckoning	جمع	jamʿ	addere; aggregare; colligere	Addition; Vereinigung	addition		Smith, pp. 88–89
-Numbers and reckoning	تفريق / نقصان	tafrīq, nuqṣān	minuere; diminutio	Subtraktion; Trennung	subtraction	the Arabic word first means scattering, the opposite of collecting	Smith, pp. 96–97
-Numbers and reckoning			duplare	Verdoppelung	doubling		Smith, pp. 33–35 (duplation)
-Numbers and reckoning			mediare	Halbierung	halving		Smith, pp. 33–35 (mediation)
-Numbers and reckoning	ضرب	ḍarb	multiplicare in	Multiplikation	multiplication; multiply by		Smith, p. 102
-Numbers and reckoning	قسمة	qisma	dividere	Division	division; divide by		Smith, p. 129
-Numbers and reckoning	كسر	kasr	fractio; pars	Bruch	fraction; part		Smith, pp. 217–221
-Numbers and reckoning			genus		kind	fractions *of one kind* have the same denominator	Smith, p. 220 (denominator)
-Numbers and reckoning	اصم	aṣamm	surda	stumm	mute; surd	a root, or a fraction, that has no name of its own	Smith, p. 252; Karpinski, p. 164
-Numbers and reckoning	دقيقة / ثانية / ثالثة	daqīqa, thāniya, thālitha	minutum, secundum, tercium; dakaicae, eltheniae	Minuten, Sekunden, Tertien	minutes, seconds, thirds	sixtieths, sixtieths of sixtieths, and so on	Smith, pp. 228–232
-The Algebra	الجبر	al-jabr	algebra; restaurare	Ergänzung; Wiederherstellung	al-jabr; restore; completion	a term taken away on one side is added on both. Rosen has *completion*	Karpinski, p. 67 (restoration, making whole); Smith, p. 388
-The Algebra	المقابلة	al-muqābala	almuchabala; opponere	Ausgleichung; Gegenüberstellung	al-muqābala; balance; opposition; reduction	equal terms on the two sides are dropped against each other. Rosen has *reduction*	Karpinski, p. 67 (opposition, balancing); Smith, p. 388
-The Algebra	جذر	jidhr	radix	Wurzel	root	the unknown, as the root of the square	Karpinski, p. 163
-The Algebra	مال	māl	census	Vermögen	square; fortune; amount	the second power of the root, and also the sum that a question is about	Karpinski, p. 160
-The Algebra	شىء	shayʾ	res	Etwas; Ding	thing; something	the unknown	Karpinski, p. 163
-The Algebra	عدد مفرد	ʿadad mufrad	numerus simplex	alleinstehende Zahl; absolute Zahl	simple number; number standing alone	a number without relation to a root or a square	Karpinski, p. 162
-The Algebra	درهم	dirham	dragma	Dirhem	dirham; dirhem	the unit of money, and of a simple number. Rosen and Ruska have *dirhem*	Karpinski, pp. 48, 161
-The Algebra	اكمال	ikmāl	reintegrare	Vervollständigung	make whole	to multiply until a fraction of a square becomes one square	Karpinski, p. 162
-The Algebra	رد	radd	reducere	Zurückführung; Reduktion	reduce; reduction	to divide by the number of the squares	Karpinski, p. 163
-The Algebra	زائد	zāʾid	additus	additiv	added; additive	of a term with the sign plus	Karpinski, p. 159
-The Algebra	ناقص	nāqiṣ	diminutus	subtraktiv	taken away; subtractive	of a term with the sign minus	Karpinski, p. 160
-Dealings and legacies	معاملات	muʿāmalāt	conventiones negotiationis	Geschäfte	dealings; merchants’ dealings; mercantile transactions	the rule of three	Karpinski, pp. 121, 160; Smith, p. 478 (rule of three)
-Dealings and legacies	مسعر	musaʿʿar	appretiatum	Geschätztes	quantity rated; thing appraised; goods	the quantity of goods that goes with a price	Karpinski, p. 159
-Dealings and legacies	سعر	siʿr	pretium	Schätzung	rate; appraisal; price		Karpinski, p. 163
-Dealings and legacies	مثمن	muthamman		Gewertetes	quantity priced; thing valued		our word, after Ruska
-Dealings and legacies	ثمن	thaman		Wert	price; value		our word, after Ruska
-Dealings and legacies	وصايا	waṣāyā		Testamente; Vermächtnis	bequests; legacies; wills		Karpinski, p. 46
-Dealings and legacies	علم الفرائض	ʿilm al-farāʾiḍ		Erbteilungs­wissenschaft	division of inheritances	the lawful shares of the heirs	Smith, pp. 212, 544
-Dealings and legacies	نصيب	naṣīb		Anteil	portion; share		Rosen, p. 86
-Dealings and legacies	عتق	ʿitq		Freilassung	setting free; emancipation		Rosen, p. 140
-Dealings and legacies	عقر	ʿuqr		Entschädigung	compensation	what a man owes the owner of a slave woman for intercourse with her. Rosen has *dowry*, which Ruska (p. 27) calls wrong	Rosen, p. 133
-Dealings and legacies	دور	dawr		Schicksalswechsel	return; turn of fate	a part of the legacy that comes back to the estate	Rosen, p. 133
-Measurement	مساحة	misāḥa		Messung	mensuration; measurement		Rosen, p. 70; Karpinski, p. 46
-Measurement	تكسير	taksīr		Fläche	area		Rosen, p. 70
-Measurement	سطح	saṭḥ	superficies	Fläche	surface		Karpinski, p. 164
-Measurement	ضلع	ḍilʿ	latus	Seite	side		Karpinski, p. 162
-Measurement	قوس	qaws	arcus	Bogen	arc; bow		van Dalen, p. 563
-Measurement	وتر	watar	corda	Sehne	chord		Smith, pp. 614–619
-Measurement	سهم	sahm		Pfeil	arrow	the height of a segment of a circle; in astronomy the versed sine	Smith, p. 619; van Dalen, p. 558
-Measurement	قطر	quṭr	diametrum	Durchmesser	diameter		van Dalen, p. 562
-The calendar and the astronomical tables	زيج	zīj	ezich	astronomische Tafeln	zīj; astronomical tables		van Dalen, p. 557
-The calendar and the astronomical tables	تاريخ	taʾrīkh	era	Aera	era		van Dalen, p. 553
-The calendar and the astronomical tables	سنون مجموعة	sinūn majmūʿa	anni collecti	anni collecti	collected years	years in groups of thirty	van Dalen, p. 558
-The calendar and the astronomical tables	سنون مبسوطة	sinūn mabsūṭa	anni plani; anni residui	anni plani	single years		van Dalen, p. 558 (extended years)
-The calendar and the astronomical tables	سنة كبيسة	sana kabīsa	annus bissextilis; elkebice	Schaltjahr	leap year		Sachau, p. 15
-The calendar and the astronomical tables	علامة	ʿalāma	notula; nota	Nota; Wochentag	nota; weekday	the number of the weekday, Sunday being 1	van Dalen, p. 561
-The calendar and the astronomical tables	وسط	wasaṭ	elwacat; medialitas; medius cursus	mittlere Bewegung; mittlere Länge	mean motion; mean longitude		van Dalen, p. 565
-The calendar and the astronomical tables	اوج	awj	aug; sublimatio	Apogeum	apogee		van Dalen, p. 553
-The calendar and the astronomical tables	حضيض	ḥaḍīḍ	submissio	Perigeum	perigee		Sachau, p. 249
-The calendar and the astronomical tables	خاصة	khāṣṣa	elheza; argumentum	Anomalie; Argument	anomaly; argument		van Dalen, p. 556
-The calendar and the astronomical tables	مركز	markaz	centrum	Centrum	center; centrum		van Dalen, p. 557
-The calendar and the astronomical tables	تعديل	taʿdīl	examinatio; aequatio; tadil	Gleichung	equation		van Dalen, p. 561
-The calendar and the astronomical tables	تعديل الايام	taʿdīl al-ayyām	aequatio dierum	Zeitgleichung; Tagesgleichung	equation of time; equation of days		van Dalen, p. 561
-The calendar and the astronomical tables	ميل	mayl	elmeil; obliquatio	Deklination	declination		van Dalen, p. 563
-The calendar and the astronomical tables	عرض	ʿarḍ	latitudo	Breite	latitude		van Dalen, p. 561
-The calendar and the astronomical tables	جوزهر	jawzahar	draco; eliauzehar	Drachenkopf; Knoten	the Dragon; node	the point where the orbit crosses the ecliptic	Sachau, p. 91 (Caput Draconis)
-The calendar and the astronomical tables	مقام	maqām	elmukaam; statio	Station	station		van Dalen, p. 563
-The calendar and the astronomical tables	رجوع	rujūʿ	retrogradatio	Rückläufigkeit	retrogradation		van Dalen, p. 557
-The calendar and the astronomical tables	جيب	jayb	elgeib	Sinus	sine		van Dalen, p. 555
-The calendar and the astronomical tables	ظل مستو	ẓill mustawī	umbra elmustewia	Cotangente	shadow *elmustewia*; cotangent	the shadow that an upright rod throws on the ground	van Dalen, p. 560
-The calendar and the astronomical tables	ظل معكوس	ẓill maʿkūs	umbra elmankuz	Tangente	shadow *elmankuz*; tangent	the shadow of a level rod on a wall	van Dalen, p. 560
-The calendar and the astronomical tables	ارتفاع	irtifāʿ	artifa; altitudo	Höhe	*artifa*; altitude		van Dalen, p. 557
-The calendar and the astronomical tables	مطالع	maṭāliʿ	horoscopi	Aufgänge; Rectascension	ascensions		van Dalen, p. 560
-The calendar and the astronomical tables	الفلك المستقيم	al-falak al-mustaqīm	elfelek elmustakim	gerade Sphäre	right sphere		Suter's glossary
-The calendar and the astronomical tables	بهت	buht	elbuht	elbuht	*elbuht*; true daily motion		van Dalen, p. 554 (velocity)
-The calendar and the astronomical tables	اجتماع	ijtimāʿ	elistima; coniunctio	Konjunktion	conjunction		van Dalen, p. 555
-The calendar and the astronomical tables	استقبال	istiqbāl	elistikbel; oppositio	Opposition	opposition		van Dalen, p. 562
-The calendar and the astronomical tables	كسوف	kusūf	defectus; eclipsis	Verfinsterung	eclipse		van Dalen, p. 563
-The calendar and the astronomical tables	اختلاف المنظر	ikhtilāf al-manẓar	diversitas aspectuum	Parallaxe	difference of sight; parallax		van Dalen, p. 556
-The calendar and the astronomical tables	بيوت	buyūt	domus; elbuiut	Häuser	houses	the twelve astrological houses	van Dalen, p. 554
-The calendar and the astronomical tables	مطرح الشعاع	maṭraḥ al-shuʿāʿ	radiatio	Strahlenwerfung	radiation; projection of the rays		Suter's glossary
+Numbers and reckoning	صفر	ṣifr	circulus; cifra	Null	circle; zero	the sign for an empty decimal or sexagesimal place (*Mafātīḥ al-ʿulūm*, p. 219)	Smith, p. 72; Smith and Karpinski, p. 60
+Numbers and reckoning	مراتب	marātib	differentia; mansio	Rangstufen	place; position; ranks	the decimal place of a figure (units, tens, hundreds, thousands; *Mafātīḥ*, p. 218; cf. al-Battānī *Zīj* p. 11 for sexagesimal rank)	Smith, p. 69
+Numbers and reckoning	عقد / عقود	ʿaqd, ʿuqūd	articulus	Glied; Gliedzahl	decimal order; tens; article	a finger-reckoning “knot” or round decimal order—tens, hundreds, thousands, ten being the first *ʿaqd* (*Algebra* pp. 3, 15; al-Jāḥiẓ, *al-Bayān* I, 79–80; *Mafātīḥ*, p. 218)	Karpinski, p. 160
+Numbers and reckoning	احاد	āḥād	unitates; digitus	Einheiten	units; ones	numbers from one to nine (*Algebra* pp. 3, 15; *Mafātīḥ*, p. 218)	Smith, pp. 12–14
+Numbers and reckoning	جمع	jamʿ	addere; aggregare; colligere	Addition; Vereinigung	addition; add	collecting quantities into one sum (*Algebra* pp. 19, 24; *Mafātīḥ*, p. 219)	Smith, pp. 88–89
+Numbers and reckoning	تفريق / نقصان	tafrīq, nuqṣān	minuere; diminutio	Subtraktion; Trennung	subtraction; take away	*tafrīq* first means separating or scattering, the converse of *jamʿ* (al-Khalīl V, 138; *Algebra* p. 19)	Smith, pp. 96–97
+Numbers and reckoning	تضعيف / اضعاف	taḍʿīf, iḍʿāf	duplare	Verdoppelung	doubling; double	multiplying by two (*Algebra* pp. 6, 19: *wa-maʿnā iḍʿāfika iyyāhu an taḍribahu fī ithnayn*)	Smith, pp. 33–35
+Numbers and reckoning	تنصيف	tanṣīf	mediare	Halbierung	halving; halve	taking half, especially halving the roots in the three compound cases (*Algebra* pp. 5–8)	Smith, pp. 33–35
+Numbers and reckoning	ضرب	ḍarb	multiplicare in	Multiplikation	multiplication; multiply by	taking one number as many times as there are units in the other (*Algebra* p. 15)	Smith, p. 102
+Numbers and reckoning	قسمة	qisma	dividere	Division	division; divide by	splitting a dividend among units of the divisor (*Algebra* p. 20; *Mafātīḥ*, p. 220)	Smith, p. 129
+Numbers and reckoning	كسر	kasr	fractio; pars	Bruch	fraction; part	a part below the unit (*Algebra* p. 3; *Mafātīḥ*, p. 220)	Smith, pp. 217–221
+Numbers and reckoning	جنس / اجناس	jins, ajnās	genus		kind	in arithmetic, fractions of the same denominator; in algebra, an equation species (*Algebra* p. 5; cf. al-Battānī *Zīj* p. 8 for sexagesimal order)	Smith, p. 220
+Numbers and reckoning	معلوم	maʿlūm	notus	bekannt	known	on pp. 19–20 paired with *aṣamm* for an extractable square root (matching Gerard's *notus*); the later Euclidean term *munṭaq* (“rational”) does not occur in the *Algebra*	Karpinski, p. 161
+Numbers and reckoning	اصم	aṣamm	surda	stumm	mute; surd	an incommensurable root, or a prime fraction without a single Arabic name (*Algebra* pp. 19–20; *Mafātīḥ*, p. 221, 224)	Smith, p. 252; Karpinski, p. 164
+Numbers and reckoning	دقيقة / ثانية / ثالثة	daqīqa, thāniya, thālitha	minutum, secundum, tercium; dakaicae, eltheniae	Minuten, Sekunden, Tertien	minutes, seconds, thirds	successive sixtieths (*Mafātīḥ*, p. 221; al-Battānī *Zīj* Ch. 2, p. 8)	Smith, pp. 228–232
+The Algebra	الجبر	al-jabr	algebra; restaurare	Ergänzung; Wiederherstellung	al-jabr; restore	restoring a subtracted (*nāqiṣ*) term on one side by adding its equal to both sides (*Algebra* pp. 24–37; al-Jurjānī, p. 73). Rosen has *completion*	Karpinski, p. 67; Smith, p. 388
+The Algebra	المقابلة	al-muqābala	almuchabala; opponere	Ausgleichung; Gegenüberstellung	al-muqābala; balance	three operational scopes in the *Algebra*: (1) cancelling opposite-signed terms inside a product (p. 18), (2) cancelling like terms across an equation (pp. 28–66, including two subtracted squares on p. 60), and (3) in 14 of 22 places (pp. 37–42, 106–119), carrying out the full canonical equation resolution. In al-Battānī *Zīj* Ch. 54 *muqābala* means 180° astronomical opposition. Rosen has *reduction*	Karpinski, p. 67; Smith, p. 388
+The Algebra	جذر	jidhr	radix	Wurzel	root	any quantity multiplied by itself, whether the algebraic unknown $x$ or a numerical square root (al-Khalīl, *al-ʿAyn* VI, 92; *Algebra* p. 3; al-Tahānawī I, 554)	Karpinski, p. 163
+The Algebra	مال	māl	census	Vermögen	square; amount; estate	three distinct roles across the 335 occurrences in the *Algebra*: (1) the second power $x^2$ in equations (65×, pp. 3–24), (2) an unknown sum or amount in problem statements before naming *shayʾ* (112×, pp. 25–47), and (3) the deceased's estate in bequests (151×, pp. 65–122; *Mafātīḥ*, p. 224)	Karpinski, p. 160
+The Algebra	شىء	shayʾ	res	Etwas; Ding	thing	the posited unknown $x$ during equation setup and multiplication, explicitly equated with *jidhr* on p. 16 (*Mafātīḥ*, p. 224; al-Sarakhsī XXIX, 54)	Karpinski, p. 163
+The Algebra	عدد مفرد	ʿadad mufrad	numerus simplex	alleinstehende Zahl; absolute Zahl	simple number	a constant number without reference to a root or a square (*Algebra* p. 3; cf. al-Battānī *Zīj* p. 10 *ʿadad muṭlaq* for an integer outside sexagesimal fractions)	Karpinski, p. 162
+The Algebra	درهم	dirham	dragma	Dirhem	dirham; dirhem	the silver coin of Iraq, and the unit label for simple numbers in equations (*Algebra* pp. 5–47). Rosen and Ruska have *dirhem*	Karpinski, pp. 48, 161
+The Algebra	اقتران / مقترنة	iqtirān, muqtarina	coniunctio; composita	Verbindung	combine; compound kinds	the three three-term compound quadratic equation types, as opposed to the three two-term simple ones (*Algebra* p. 5; al-Tahānawī II, 1618)	Rosen, p. 8
+The Algebra	اكمال / تكميل	ikmāl, takmīl	reintegrare; complere	Vervollständigung	complete; make whole	scaling a fractional square or thing up to one full unit, either by multiplying by the reciprocal (9×, pp. 6–46, 94) or by adding the missing fractional complement (14×, pp. 4, 45, 65–96, 122); in pp. 68–97 also written *tammim mālaka* (10×)	Karpinski, p. 162
+The Algebra	رد	radd	reducere	Zurückführung; Reduktion	bring it back; reduce; reduction; return	bringing $a$ squares back to one square—bidirectionally for $a>1$ or $a<1$ on pp. 4–8, by division for $a>1$ on pp. 6, 42, 75 (once called *ḥaṭṭ*, “lowering”, on p. 113), and in bequests (pp. 77, 118–122) returning an unspent remainder, compensation, or rescinded grain	Karpinski, p. 163
+The Algebra	زائد	zāʾid	additus	additiv	added	an added term in a binomial or polynomial (*Algebra* pp. 15–19)	Karpinski, p. 159
+The Algebra	ناقص	nāqiṣ	diminutus	subtraktiv	taken away	a subtracted term introduced by *illā* or *ghayr* (*Algebra* pp. 15–19)	Karpinski, p. 160
+The Algebra	قياس	qiyās	regula	Regel; Analogie	rule; example	analogical working model (*taqdīr al-shayʾ bi-l-shayʾ*, Ibn Fāris V, 40; *Algebra* pp. 19, 21 *fa-ʿalā hādhā l-mithāl fa-qishu*); in al-Battānī *Zīj* p. 28 both analogical inference and instrument measurement	Rosen, p. 7
+The Algebra	علة / برهان	ʿilla, burhān	causa; demonstrare	Grund; Beweis	reason; prove	all geometric demonstrations of algebraic rules use *ʿilla* (“reason”) and *ṣūra* (“figure”, pp. 8–24); *burhān* (“proof”, al-Nayrīzī p. 7) occurs once, for the Pythagorean theorem on p. 53	Rosen, pp. 13, 75
+The Algebra	اضطرار / اصطلاح	iḍṭirār, iṣṭilāḥ	necessitas	Notwendigkeit	necessity; convention	demonstrative mathematical necessity (*Algebra* pp. 8, 24, 51; Thābit, *Madkhal*, p. 26; al-Nayrīzī, p. 6) contrasted on p. 51 with practical convention (*iṣṭilāḥ*, $\pi \approx 3\tfrac{1}{7}$)	Rosen, p. 71
+The Algebra	تبارك / توفيق	tabāraka, tawfīq			exalted in blessing; guidance to what is right; right enabling	opening and closing formulas (*Algebra* pp. 1, 2, 19, 122; Qurʾān 11:88, 72:3): *tabāraka* denotes abiding abundance of divine good (al-Rāghib, p. 118); *tawfīq* denotes God's aligning human effort with what hits the mark (al-Jawharī IV, 1567), paired on p. 122 with *tasdīd* (“setting straight”, II, 484)	Rosen, pp. 1, 4
+The Algebra	احتساب / ادب	iḥtisāb, adab			recompense with God; cultivated learning	*iḥtisāban li-l-ajr* (p. 1): reckoning one's reward with God alone without worldly fee (al-Khalīl III, 148); *adab* (p. 2): Abbasid literary and technical cultivation, which Ibn Qutayba (*Adab al-kātib*, pp. 8–9) explicitly extends to land surveying, canal hydraulics, and *masāqiṭ al-aḥjār*	Rosen, pp. 2–3
+Dealings and legacies	معاملات	muʿāmalāt	conventiones negotiationis	Geschäfte	dealings; mercantile transactions	proportional commercial problems worked by the four-number rule of three (*Algebra* pp. 48–50)	Karpinski, pp. 121, 160; Smith, p. 478
+Dealings and legacies	مسعر	musaʿʿar	appretiatum	Geschätztes	quantity rated	the reference quantity of goods stated with the unit rate (*Algebra* p. 48)	Karpinski, p. 159
+Dealings and legacies	سعر	siʿr	pretium	Schätzung	rate	the stated reference price per *musaʿʿar* (*Algebra* p. 48)	Karpinski, p. 163
+Dealings and legacies	مثمن	muthamman		Gewertetes	quantity priced	the transacted quantity whose price is paid or sought (*Algebra* p. 48)	Ruska, p. 93
+Dealings and legacies	ثمن	thaman		Wert	price	the money paid for the *muthamman* (*Algebra* p. 48)	Ruska, p. 93
+Dealings and legacies	مبائن	mubāyin	oppositus		opposite	disjoint or unlike in kind (Ibn Fāris I, 326): cross-pairs *musaʿʿar* with *thaman* and *siʿr* with *muthamman* across the proportion (*Algebra* pp. 48–50), distinct from spatial *muqābil*	Rosen, p. 68
+Dealings and legacies	قفيز / كر	qafīz, kurr			qafīzes; kurr	Iraqi dry measures (*Algebra* pp. 35–36, 121–122): in Baghdad and Kufa one *kurr* of wheat (*ṭaʿām*) equals 60 *qafīz*, and in land surveying one *qafīz* is a tenth of a *jarīb* (Abū Yūsuf, *Kharāj*, pp. 50–51; *Mafātīḥ*, p. 91)	Rosen, pp. 49, 172
+Dealings and legacies	وصايا	waṣāyā		Testamente; Vermächtnis	bequests; legacies	testamentary bequests capped at one third of the net estate unless ratified (*ijāza*) by the heirs (*Algebra* pp. 65–122; al-Shaybānī, *al-Aṣl* V, 472)	Karpinski, p. 46
+Dealings and legacies	علم الفرائض	ʿilm al-farāʾiḍ		Erbteilungs­wissenschaft	legal shares; division of inheritances	the Qurʾānic fixed inheritance shares (*Algebra* pp. 65–98; *Mafātīḥ*, p. 35)	Smith, pp. 212, 544
+Dealings and legacies	نصيب / سهم	naṣīb, sahm		Anteil	portion; share	*naṣīb* denotes a specific heir's portion, *sahm* (161× in pp. 67–98) the unit integer share of the common denominator, including 13-share *ʿawl* estates on pp. 73–75, 93–97 (al-Shaybānī, *al-Aṣl* VI, 23–24)	Rosen, p. 86
+Dealings and legacies	العين والدين	al-ʿayn wa-l-dayn			ready money and debt	tangible cash on hand (*ʿayn*) versus a debt (*dayn*) owed to the deceased by an heir (*Algebra* pp. 65–67; identical 10 + 10 dirham case in al-Shaybānī, *al-Aṣl* V, 472; al-Sarakhsī XXVIII, 143–144)	Rosen, p. 86
+Dealings and legacies	تكملة	takmila			completion	a bequest of the difference between a fraction of the estate (such as a third) and an heir's statutory portion (*Algebra* pp. 93–98; al-Shaybānī, *al-Aṣl* V, 472; al-Sarakhsī XXVIII, 74), distinct from algebraic *ikmāl*	Rosen, p. 125
+Dealings and legacies	عتق / سعاية	ʿitq, siʿāya		Freilassung	setting free; works off	emancipation in fatal illness (*Algebra* pp. 101–112): under Abū Ḥanīfa's rule a slave whose value exceeds the disposable third works off (*yasʿā*) the excess for the heirs (identical 300-dirham case in al-Shaybānī, *al-Aṣl* V, 255–256; al-Sarakhsī VII, 76–77), while patronage (*walāʾ*, p. 102) passes to agnatic male heirs (*al-Aṣl* VI, 107)	Rosen, p. 140
+Dealings and legacies	مهر / عقر	mahr, ʿuqr		Entschädigung	dower; compensation	*mahr* (pp. 98–101) is a wife's marriage dower (*mahr al-mithl* = customary dower of her peers); *ʿuqr* (pp. 116–120) is indemnity equal to customary dower owed to a slave woman's owner for intercourse without full ownership (al-Kāsānī VII, 384). Rosen's *dowry* was corrected by Ruska (p. 27)	Rosen, p. 133
+Dealings and legacies	محاباة / سلم / اقالة	muḥābāh, salam, iqāla			payment in advance; cancel the sale; principal	death-illness *salam* (advance payment of *raʾs al-māl*, “principal”, for grain, pp. 121–122) or *iqāla* (agreed cancellation): any price concession (*muḥābāh*) acts as a bequest out of the disposable third (identical 30/10/20-dirham cases in al-Shaybānī, *al-Aṣl* V, 281, 286; solved algebraically in al-Sarakhsī XXIX, 54–55)	Rosen, p. 172
+Dealings and legacies	دور	dawr		Schicksalswechsel	returns; return; turn of fate	circular mutual dependence (*tawaqquf al-shayʾ ʿalā mā yatawaqquf ʿalayhi*, al-Jurjānī, p. 104): the net estate depends on a reverting share or debt that itself depends on the disposable third (*Algebra* pp. 98–122). Already an established Baghdad Ḥanafī treatise title before al-Khwārizmī (*Kitāb al-Dawr* in al-Shaybānī, d. 805, *al-Aṣl* VII, 98–141; al-Sarakhsī XII, 103; XXIX, 90–92). Ruska's *Schicksalswechsel* (“turn of fate”) is a lexicographical error	Rosen, p. 133; Ruska, p. 47
+Measurement	مساحة	misāḥa		Messung	mensuration; measure	the discipline and procedure of measuring lengths, surfaces, and solids (*Algebra* pp. 2, 50, 53 *an tamsaḥa saṭḥahu fa-taʿrifa taksīrahu*; *Mafātīḥ*, p. 225)	Rosen, p. 70; Karpinski, p. 46
+Measurement	تكسير	taksīr		Fläche	area; content	numerical content broken into unit square or cubic cubits (*dhirāʿ mukassara*, *Mafātīḥ*, pp. 91, 94; Ikhwān Ep. 2): in the *Algebra* covers both 2D area (pp. 50–64) and 3D solid volume (“content”, pp. 53, 62–63); in al-Battānī *Zīj* Chs. 43–44 restricted to 2D disk area	Rosen, pp. 70, 74
+Measurement	سطح	saṭḥ	superficies	Fläche	surface	a two-dimensional plane figure (*Algebra* pp. 8–14, 50; *Mafātīḥ*, p. 225)	Karpinski, p. 164
+Measurement	ضلع	ḍilʿ	latus	Seite	side	the bounding side of a polygon, whose multiplication by one gives the root of a square (*Algebra* pp. 8, 51)	Karpinski, p. 162
+Measurement	مربع / معينة	murabbaʿ, muʿayyana	quadrata		quadrilaterals; rhombus	p. 55 classifies *murabbaʿāt* into five kinds: square, rectangle, rhombus (*muʿayyana*), rhomboid (*mushabbaha bi-l-muʿayyana*), and irregular quadrilateral	Rosen, p. 77
+Measurement	عمود	ʿamūd			perpendicular; column	literally an upright tent-pole or pillar (al-Khalīl II, 56), explaining both p. 61 (*li-annahu mustawin*, “it stands straight”) and p. 62 *ʿamūd makhrūṭ* (“tapering column”); in al-Battānī *Zīj* p. 35 also the physical gnomon rod	Rosen, pp. 82–84
+Measurement	مسقط الحجر	masqaṭ al-ḥajar			place where the stone falls	9th-century surveying idiom for a dropped plumb-stone (Ibn Qutayba, *Adab al-kātib*, p. 8; Ikhwān L445; al-Tahānawī II, 1537): shifts across pp. 58–60 from the perpendicular's foot-point to the base side and the cut-off base segment	Rosen, p. 79
+Measurement	مخروط	makhrūṭ			tapering body; tapering column	any solid tapering uniformly to a pointed top—triangular or square pyramid or circular cone (*makhrūṭ mudawwar*)—while *ʿamūd makhrūṭ* is a truncated square pyramid (*Algebra* pp. 53, 62–63)	Rosen, pp. 74, 84
+Measurement	ذراع	dhirāʿ			cubit	the linear, square, and cubic unit of mensuration (*Algebra* pp. 50–64; feminine in Iraqi usage, Ibn al-Sikkīt, *Iṣlāḥ*, p. 212; Abbasid standards in al-Māwardī, pp. 234–235)	Rosen, p. 70
+Measurement	دور	dawr			returns; return; turn of fate	the perimeter enclosing a circle (*al-dawr alladhī yuḥīṭu bihā*, *Algebra* pp. 51, 62); in al-Battānī *Zīj* circumference is *muḥīṭ* while *dawr* is a 360° revolution	Rosen, p. 71
+Measurement	قوس	qaws	arcus	Bogen	arc; bow	curved arc of a circle, and on pp. 52–53 shorthand for the 2D bow-shaped circular segment (*taksīr al-qaws*)	van Dalen, p. 563
+Measurement	وتر	watar	corda	Sehne	chord	straight bowstring subtending an arc (*Algebra* p. 52; *Mafātīḥ*, p. 227)	Smith, pp. 614–619
+Measurement	سهم	sahm		Pfeil	arrow	height (sagitta) of a circular segment from chord midpoint to arc (*Algebra* p. 52, 3×, and al-Battānī *Zīj* Chs. 43–44); in *Sindhind* trigonometry also versed sine (*Mafātīḥ*, p. 227, whereas al-Battānī uses *al-watar al-rājiʿ*); in bequests (161×) inheritance share	Smith, p. 619; van Dalen, p. 558
+Measurement	قطر	quṭr	diametrum	Durchmesser	diameter; diagonal	used in the *Algebra* for circle diameter (p. 51), quadrilateral diagonal (p. 56), and right-triangle hypotenuse conceived as the diagonal of a doubled rectangle (pp. 57–58; likewise in al-Battānī *Zīj* pp. 57, 206)	van Dalen, p. 562
+The calendar and the astronomical tables	زيج	zīj	ezich	astronomische Tafeln	zīj; astronomical tables	from Middle Persian *zīg* (“warp-cord” of a loom, by analogy with ruled columns; *Mafātīḥ*, pp. 241–242; *Lisān* II, 293)	van Dalen, p. 557
+The calendar and the astronomical tables	تاريخ	taʾrīkh	era	Aera	era	chronological epoch and dating system (al-Jawharī I, 417; al-Masʿūdī, *Tanbīh*, p. 166)	van Dalen, p. 553
+The calendar and the astronomical tables	سنون مجموعة	sinūn majmūʿa	anni collecti	anni collecti	collected years	grouped multi-year tabular intervals (30-year groups in the Arab calendar; al-Ḥajjāj, *Majisṭī*, p. 36; Thābit, *Sanat al-shams*, p. 61)	van Dalen, p. 558
+The calendar and the astronomical tables	سنون مبسوطة	sinūn mabsūṭa	anni plani; anni residui	anni plani	single years	individual years within one collected cycle (Thābit, *Sanat al-shams*, p. 61)	van Dalen, p. 558
+The calendar and the astronomical tables	سنة كبيسة	sana kabīsa	annus bissextilis; elkebice	Schaltjahr	leap year	intercalated year (al-Khalīl V, 315; *Mafātīḥ*, p. 245)	Sachau, p. 15
+The calendar and the astronomical tables	علامة	ʿalāma	notula; nota	Nota; Wochentag	nota; weekday	weekday remainder modulo 7, Sunday = 1 (al-Bīrūnī, *Hind*, p. 350; standardized as *year-mark / weekday mark* in al-Battānī *Zīj* to avoid colliding with zodiacal *sign*)	van Dalen, p. 561
+The calendar and the astronomical tables	وسط	wasaṭ	elwacat; medialitas; medius cursus	mittlere Bewegung; mittlere Länge	mean motion; mean longitude	uniform mean planetary motion (Thābit, *Tashīl*, p. 7; *Mafātīḥ*, p. 244)	van Dalen, p. 565
+The calendar and the astronomical tables	اوج	awj	aug; sublimatio	Apogeum	apogee	Indo-Persian *Sindhind* term (from Sanskrit *ucca*; *Mafātīḥ*, p. 243); al-Battānī uses Ptolemaic *al-buʿd al-abʿad* (“farthest distance”, bridged explicitly by Thābit, *Sanat al-shams*, p. 28)	van Dalen, p. 553
+The calendar and the astronomical tables	حضيض	ḥaḍīḍ	submissio	Perigeum	perigee	converse of *awj* (*Mafātīḥ*, p. 243); al-Battānī uses *al-buʿd al-aqrab* (“nearest distance”)	Sachau, p. 249
+The calendar and the astronomical tables	خاصة	khāṣṣa	elheza; argumentum	Anomalie; Argument	anomaly; argument	angular anomaly on the epicycle or eccentric (*Mafātīḥ*, p. 244: *al-khāṣṣa wa-yusammā l-ḥiṣṣa*; Adelard's *elheza* reflects unpointed *ḥāʾ*, matching al-Battānī's *al-ḥāṣṣa*)	van Dalen, p. 556
+The calendar and the astronomical tables	مركز	markaz	centrum	Centrum	center; centrum	sphere center or angular distance from apogee (*Mafātīḥ*, p. 244)	van Dalen, p. 557
+The calendar and the astronomical tables	تعديل	taʿdīl	examinatio; aequatio; tadil	Gleichung	equation	additive or subtractive correction from mean to true position (Thābit, *Tashīl*, p. 8; *Mafātīḥ*, p. 244)	van Dalen, p. 561
+The calendar and the astronomical tables	تعديل الايام	taʿdīl al-ayyām	aequatio dierum	Zeitgleichung; Tagesgleichung	equation of time; equation of days	conversion between unequal solar days and equal time (*Mafātīḥ*, p. 245; al-Battānī *Zīj* Ch. 29)	van Dalen, p. 561
+The calendar and the astronomical tables	ميل	mayl	elmeil; obliquatio	Deklination	declination	solar or ecliptic declination from the celestial equator (Ibn al-Haytham, *Hayʾa*, p. 27)	van Dalen, p. 563
+The calendar and the astronomical tables	عرض	ʿarḍ	latitudo	Breite	latitude	celestial departure from the ecliptic, or geographical latitude (*Mafātīḥ*, p. 240)	van Dalen, p. 561
+The calendar and the astronomical tables	جوزهر	jawzahar	draco; eliauzehar	Drachenkopf; Knoten	the Dragon; node	from Middle Persian *gōzihr* (*Mafātīḥ*, pp. 242–243; Ikhwān L706); al-Battānī normally writes *al-ʿuqdatān* or *al-raʾs wa-l-dhanab*	Sachau, p. 91
+The calendar and the astronomical tables	مقام	maqām	elmukaam; statio	Station	station	planetary stationary point before or after retrogradation (al-Qabīṣī, pp. 98–102; shared with al-Battānī)	van Dalen, p. 563
+The calendar and the astronomical tables	رجوع	rujūʿ	retrogradatio	Rückläufigkeit	retrogradation	apparent westward planetary motion (*Mafātīḥ*, p. 243)	van Dalen, p. 557
+The calendar and the astronomical tables	جيب	jayb	elgeib	Sinus	sine	from Sanskrit *jīvā* (*Mafātīḥ*, p. 227); al-Battānī defines *al-watar al-munaṣṣaf* (“halved chord”, Ch. 3, p. 15) and never uses the word *jayb*	van Dalen, p. 555
+The calendar and the astronomical tables	ظل مستو	ẓill mustawī	umbra elmustewia	Cotangente	shadow *elmustewia*; cotangent	shadow of a 12-digit upright gnomon on level ground; called *al-ẓill al-mabsūṭ* (“horizontal shadow”) in al-Battānī (equated explicitly in al-Tahānawī II, 1149)	van Dalen, p. 560
+The calendar and the astronomical tables	ظل معكوس	ẓill maʿkūs	umbra elmankuz	Tangente	shadow *elmankuz*; tangent	shadow of a 12-digit horizontal gnomon on a vertical wall; called *al-ẓill al-muntaṣib / al-qāʾim* (“vertical shadow”) in al-Battānī (al-Tahānawī II, 1150)	van Dalen, p. 560
+The calendar and the astronomical tables	ارتفاع	irtifāʿ	artifa; altitudo	Höhe	*artifa*; altitude	elevation above the horizon (Thābit, *Tashīl*, p. 2; *Mafātīḥ*, p. 240)	van Dalen, p. 557
+The calendar and the astronomical tables	مطالع	maṭāliʿ	horoscopi	Aufgänge; Rectascension	ascensions	equatorial degrees co-rising with an ecliptic arc (al-Ḥajjāj, *Majisṭī*, f. 4a; *Mafātīḥ*, p. 242)	van Dalen, p. 560
+The calendar and the astronomical tables	الفلك المستقيم	al-falak al-mustaqīm	elfelek elmustakim	gerade Sphäre	right sphere	spheara recta at the terrestrial equator (al-Ḥajjāj, *Majisṭī*, f. 4a; al-Masʿūdī, *Tanbīh*, p. 8)	Suter's glossary
+The calendar and the astronomical tables	بهت	buht	elbuht	elbuht	*elbuht*; true daily motion	from Sanskrit *bhukti*, corrected daily planetary velocity (*Mafātīḥ*, p. 244; al-Bīrūnī, *Hind*, p. 353); al-Battānī uses *al-masīr al-mukhtalif* and *sabaq al-qamar*	van Dalen, p. 554
+The calendar and the astronomical tables	اجتماع	ijtimāʿ	elistima; coniunctio	Konjunktion	conjunction	lunisolar conjunction (al-Ḥajjāj, *Majisṭī*, f. 66a; Thābit, *Tashīl*, p. 9)	van Dalen, p. 555
+The calendar and the astronomical tables	استقبال	istiqbāl	elistikbel; oppositio	Opposition	opposition	lunisolar full-moon opposition (Thābit, *Tashīl*, p. 9)	van Dalen, p. 562
+The calendar and the astronomical tables	كسوف	kusūf	defectus; eclipsis	Verfinsterung	eclipse	used for both solar and lunar eclipses (al-Ḥajjāj, *Majisṭī*, f. 92a; likewise throughout al-Battānī)	van Dalen, p. 563
+The calendar and the astronomical tables	اختلاف المنظر	ikhtilāf al-manẓar	diversitas aspectuum	Parallaxe	difference of sight; parallax	calque of Greek *parallaxis*, difference between true and apparent place (al-Ḥajjāj, *Majisṭī*, f. 92a; *Mafātīḥ*, p. 244)	van Dalen, p. 556
+The calendar and the astronomical tables	بيوت	buyūt	domus; elbuiut	Häuser	houses	the twelve mundane astrological houses (*Mafātīḥ*, p. 246; al-Battānī *Zīj* Ch. 35)	van Dalen, p. 554
+The calendar and the astronomical tables	مطرح الشعاع	maṭraḥ al-shuʿāʿ	radiatio	Strahlenwerfung	radiation; projection of the rays	astrological projection of aspect rays along the ecliptic; called *ilqāʾ al-shuʿāʿ* (“casting rays”) in al-Battānī *Zīj* Ch. 54	Suter's glossary

@@ -121,7 +121,7 @@ def render(blocks, rows):
 
 PREAMBLE = r"""\documentclass[11pt]{article}
 \usepackage[a4paper,top=25mm,bottom=25mm,left=30mm,right=40mm,marginparwidth=22mm]{geometry}
-\usepackage{fontspec,polyglossia,bigfoot,perpage}
+\usepackage{fontspec,polyglossia,bigfoot,perpage,longtable,array}
 \setmainlanguage{english}\setotherlanguage{arabic}
 \setmainfont{Linux Libertine O}[Ligatures=TeX]
 \newfontfamily\arabicfont{Amiri}[Script=Arabic]
@@ -143,11 +143,28 @@ PREAMBLE = r"""\documentclass[11pt]{article}
 translator's notes are lettered. They record where the translation follows a correction of the print, with the
 evidence; where the print's figure is kept and the computation gives another; and the readings that stay unresolved.
 The corrections rest on the critical notes of the transcription (\texttt{../critical\_findings.tsv}), which check the
-figures by the arithmetic of the calendar and by F. de Blois's account of the manuscript. Words in square brackets are
-supplied. AI-translated (Claude Opus 5.5 at effort max), 2026; no person has proofread it. Dedicated to the public domain (CC0 1.0).}
+figures by the arithmetic of the calendar and by F. de Blois's account of the manuscript. Words in square brackets are supplied.
+
+AI-translated by Anthropic Claude Opus 5.5 at effort max, with primary-Arabic glossary provenance and cross-work lexical alignment by Google Gemini 4 Carbon at high effort (December 2026). Generated under the coordination of Floris Alderliefste.}
 \bigskip
 
 """
+
+def glossary_tex():
+    lines = [l.split("\t") for l in (HERE / "glossary.tsv").read_text(encoding="utf-8").splitlines()[1:] if l.strip()]
+    out = [
+        r"\clearpage\noindent{\large\bfseries Glossary and Primary References\par}\medskip",
+        r"{\footnotesize\setlength{\parindent}{0pt}\begin{longtable}{@{}>{\raggedright}p{34mm}>{\raggedright}p{32mm}>{\raggedright\arraybackslash}p{68mm}@{}}",
+        r"\textbf{Arabic / Translit.} & \textbf{English} & \textbf{Meaning and primary/scholarly references} \\[3pt]\endhead"
+    ]
+    for ar, tr, en, note, ref in lines:
+        out.append(
+            r"\textarabic{" + ar + r"}\newline\textit{" + inline(tr) + r"} & \textbf{" + inline(en) + r"} & " +
+            inline(note) + r" \textit{Ref.:} " + inline(ref) + r" \\[3pt]"
+        )
+    out.append(r"\end{longtable}}")
+    return "\n".join(out)
+
 END = r"\end{document}" + "\n"
 
 
@@ -180,7 +197,7 @@ def main():
             errors.append(f"footnote {k}: {keys.count(k)} texts, {calls.count(k)} calls")
     if errors:
         raise SystemExit("\n".join(errors))
-    tex = render(blocks, rows)
+    tex = render(blocks, rows).replace(END, "\n" + glossary_tex() + "\n" + END)
     (HERE / "calendar_en.tex").write_text(tex, encoding="utf-8", newline="\n")
     with open(HERE / "alignment.tsv", "w", encoding="utf-8", newline="\n") as f:
         f.write("block\tkind\tfirst_anchor\tlast_anchor\tlines\twords\n")

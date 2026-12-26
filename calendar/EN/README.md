@@ -17,10 +17,11 @@ Read [calendar_en.pdf](calendar_en.pdf) (7 pages).
 |---|---|
 | `text_en.txt` | the English, block by block, with the lines each block translates and the notes |
 | `build_calendar_en.py` | checks the coverage and writes `calendar_en.tex`, `calendar_en.pdf` and `alignment.tsv` |
+| `glossary.tsv` | technical terms with Arabic, transliteration, English, notes, and primary/scholarly references |
 | `alignment.tsv` | every block with its first and last line, the number of lines and of words |
 | `calendar_en.pdf` | the English translation |
 
 ## Credits
 
 - Muḥammad ibn Mūsā al-Khwārizmī: the treatise (9th century). The Hyderabad edition (Dāʾirat al-Maʿārif al-ʿUthmāniyya, 1947) names no editor; its text is in the public domain.
-- The translation: AI-translated (Claude Opus 5.5 at effort max), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).
+- The translation: AI-translated (Claude Opus 5.5 at effort max), 2026. Dedicated to the public domain (CC0 1.0).

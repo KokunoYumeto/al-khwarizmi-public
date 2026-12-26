@@ -32,4 +32,4 @@ The canons were read whole beside the Latin after they were translated (Claude O
 
 ## Licence
 
-The Latin text is in the public domain, and so is Suter's work (Suter died in 1922, Bjørnbo in 1911). The translation is AI-translated, 2026: the canons by GPT-6.2 Sol at reasoning effort max, corrected by Claude Opus 5.6 at effort max, Suter's German by Claude Opus 5.5 at effort max; no person has proofread it. It is dedicated to the public domain (CC0 1.0).
+The Latin text is in the public domain, and so is Suter's work (Suter died in 1922, Bjørnbo in 1911). The translation is AI-translated, 2026: the canons by GPT-6.2 Sol at reasoning effort max, corrected by Claude Opus 5.6 at effort max, Suter's German by Claude Opus 5.5 at effort max; It is dedicated to the public domain (CC0 1.0).
