@@ -1,6 +1,6 @@
 # al-Khwārizmī: Arithmetic, Algebra, Astronomical Tables
 
-One book with three works of al-Khwārizmī (fl. c. 820), in the languages in which they have come down to us and in English, with the older editions and studies that opened them to modern readers. 907 pages.
+One book with three works of al-Khwārizmī (fl. c. 820), in the languages in which they have come down to us and in English, with the older editions and studies that opened them to modern readers. 908 pages.
 
 **[Read the PDF](al-khwarizmi_ar_la_de_en.pdf)**
 
@@ -14,7 +14,7 @@ One book with three works of al-Khwārizmī (fl. c. 820), in the languages in wh
 | | the Latin of Gerard of Cremona after Libri (1838), with an English translation | Latin 207, English 224 |
 | | Julius Ruska, *Zur ältesten arabischen Algebra und Rechenkunst* (1917), with an English translation | German 242, English 313 |
 | Astronomical tables | the 37 chapters of rules and the 116 tables in the Latin of Adelard of Bath, after Maslama of Córdoba, with the introduction and commentary of Heinrich Suter (1914), and an English translation | Latin 384, German 532, English 632 |
-| Appendix | notes on the text of the arithmetic, corrected misprints, a glossary in Arabic, Latin, German and English with references, numbers and signs, Rosen’s English beside ours with the instruction to the translator, sources and credits | 873–907 |
+| Appendix | notes on the text of the arithmetic, corrected misprints, a glossary in Arabic, Latin, German and English with references, numbers and signs, Rosen’s English beside ours with the instruction to the translator, sources and credits | 873–908 |
 
 The numbers in the margins are the pages of the old prints; each opens the same page in the other language.
 
